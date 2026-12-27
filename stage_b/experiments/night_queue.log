@@ -1,0 +1,202 @@
+=================================================
+NIGHT QUEUE STARTED: 2026-07-15 20:28:29
+Queue: no_lstm res_2 encoder_4 tiny alpha_03 alpha_09 alpha_10 combo_light combo_full
+=================================================
+
+>>> [20:28:30] starting: no_lstm
+epoch 1/10  loss=0.00876 (kd=0.00435 hard=0.01903) [451s]
+epoch 2/10  loss=0.00496 (kd=0.00256 hard=0.01056) [208s]
+epoch 3/10  loss=0.00465 (kd=0.00242 hard=0.00987) [182s]
+epoch 4/10  loss=0.00447 (kd=0.00230 hard=0.00952) [186s]
+epoch 5/10  loss=0.00430 (kd=0.00219 hard=0.00921) [183s]
+epoch 6/10  loss=0.00415 (kd=0.00209 hard=0.00896) [187s]
+epoch 7/10  loss=0.00400 (kd=0.00198 hard=0.00871) [180s]
+epoch 8/10  loss=0.00386 (kd=0.00188 hard=0.00847) [187s]
+epoch 9/10  loss=0.00372 (kd=0.00177 hard=0.00827) [183s]
+epoch 10/10  loss=0.00359 (kd=0.00168 hard=0.00805) [186s]
+=== RESULTS ===
+  "compression_ratio": 4.42,
+  "speedup": 7.48,
+logged as experiment #007 in EXPERIMENT_LOG.md
+<<< [21:04:35] finished: no_lstm
+
+>>> [21:04:35] starting: res_2
+epoch 1/10  loss=0.01164 (kd=0.00630 hard=0.02409) [266s]
+epoch 2/10  loss=0.00487 (kd=0.00245 hard=0.01054) [204s]
+epoch 3/10  loss=0.00424 (kd=0.00204 hard=0.00939) [198s]
+epoch 4/10  loss=0.00404 (kd=0.00187 hard=0.00911) [193s]
+epoch 5/10  loss=0.00386 (kd=0.00174 hard=0.00882) [192s]
+epoch 6/10  loss=0.00374 (kd=0.00165 hard=0.00861) [192s]
+epoch 7/10  loss=0.00363 (kd=0.00156 hard=0.00844) [191s]
+epoch 8/10  loss=0.00350 (kd=0.00147 hard=0.00824) [190s]
+epoch 9/10  loss=0.00338 (kd=0.00139 hard=0.00804) [191s]
+epoch 10/10  loss=0.00326 (kd=0.00130 hard=0.00783) [210s]
+=== RESULTS ===
+  "compression_ratio": 4.43,
+  "speedup": 5.33,
+logged as experiment #008 in EXPERIMENT_LOG.md
+<<< [21:38:57] finished: res_2
+
+>>> [21:38:57] starting: encoder_4
+epoch 1/10  loss=0.00806 (kd=0.00404 hard=0.01746) [294s]
+epoch 2/10  loss=0.00406 (kd=0.00190 hard=0.00909) [216s]
+epoch 3/10  loss=0.00358 (kd=0.00158 hard=0.00825) [217s]
+epoch 4/10  loss=0.00335 (kd=0.00140 hard=0.00788) [217s]
+epoch 5/10  loss=0.00311 (kd=0.00128 hard=0.00737) [211s]
+epoch 6/10  loss=0.00304 (kd=0.00124 hard=0.00725) [220s]
+epoch 7/10  loss=0.00301 (kd=0.00121 hard=0.00719) [221s]
+epoch 8/10  loss=0.00297 (kd=0.00119 hard=0.00713) [220s]
+epoch 9/10  loss=0.00294 (kd=0.00117 hard=0.00709) [220s]
+epoch 10/10  loss=0.00292 (kd=0.00115 hard=0.00706) [218s]
+=== RESULTS ===
+  "compression_ratio": 5.56,
+  "speedup": 6.31,
+logged as experiment #009 in EXPERIMENT_LOG.md
+<<< [22:17:10] finished: encoder_4
+
+>>> [22:17:11] starting: tiny
+epoch 1/10  loss=0.01432 (kd=0.00762 hard=0.02998) [296s]
+epoch 2/10  loss=0.00531 (kd=0.00266 hard=0.01148) [210s]
+epoch 3/10  loss=0.00485 (kd=0.00236 hard=0.01065) [209s]
+epoch 4/10  loss=0.00453 (kd=0.00218 hard=0.01002) [208s]
+epoch 5/10  loss=0.00436 (kd=0.00206 hard=0.00974) [207s]
+epoch 6/10  loss=0.00421 (kd=0.00197 hard=0.00943) [207s]
+epoch 7/10  loss=0.00406 (kd=0.00186 hard=0.00917) [207s]
+epoch 8/10  loss=0.00387 (kd=0.00176 hard=0.00880) [208s]
+epoch 9/10  loss=0.00373 (kd=0.00167 hard=0.00855) [209s]
+epoch 10/10  loss=0.00358 (kd=0.00156 hard=0.00830) [206s]
+=== RESULTS ===
+  "compression_ratio": 16.1,
+  "speedup": 5.5,
+logged as experiment #010 in EXPERIMENT_LOG.md
+<<< [22:53:54] finished: tiny
+
+>>> [22:53:59] starting: alpha_03
+epoch 1/10  loss=0.01441 (kd=0.00569 hard=0.01814) [307s]
+epoch 2/10  loss=0.00684 (kd=0.00350 hard=0.00827) [217s]
+epoch 3/10  loss=0.00634 (kd=0.00344 hard=0.00759) [218s]
+epoch 4/10  loss=0.00607 (kd=0.00338 hard=0.00722) [218s]
+epoch 5/10  loss=0.00589 (kd=0.00333 hard=0.00698) [219s]
+epoch 6/10  loss=0.00570 (kd=0.00326 hard=0.00674) [217s]
+epoch 7/10  loss=0.00553 (kd=0.00320 hard=0.00653) [218s]
+epoch 8/10  loss=0.00534 (kd=0.00313 hard=0.00628) [219s]
+epoch 9/10  loss=0.00518 (kd=0.00305 hard=0.00609) [216s]
+epoch 10/10  loss=0.00502 (kd=0.00299 hard=0.00589) [218s]
+=== RESULTS ===
+  "compression_ratio": 4.11,
+  "speedup": 6.4,
+logged as experiment #011 in EXPERIMENT_LOG.md
+<<< [23:32:21] finished: alpha_03
+
+>>> [23:32:26] starting: alpha_09
+epoch 1/10  loss=0.00532 (kd=0.00373 hard=0.01958) [303s]
+epoch 2/10  loss=0.00270 (kd=0.00168 hard=0.01193) [217s]
+epoch 3/10  loss=0.00242 (kd=0.00143 hard=0.01135) [216s]
+epoch 4/10  loss=0.00226 (kd=0.00129 hard=0.01100) [218s]
+epoch 5/10  loss=0.00212 (kd=0.00117 hard=0.01072) [216s]
+epoch 6/10  loss=0.00201 (kd=0.00107 hard=0.01049) [216s]
+epoch 7/10  loss=0.00189 (kd=0.00096 hard=0.01028) [217s]
+epoch 8/10  loss=0.00179 (kd=0.00087 hard=0.01007) [217s]
+epoch 9/10  loss=0.00170 (kd=0.00079 hard=0.00989) [217s]
+epoch 10/10  loss=0.00162 (kd=0.00072 hard=0.00971) [217s]
+=== RESULTS ===
+  "compression_ratio": 4.11,
+  "speedup": 6.98,
+logged as experiment #012 in EXPERIMENT_LOG.md
+<<< [00:10:35] finished: alpha_09
+
+>>> [00:10:40] starting: alpha_10
+epoch 1/10  loss=0.00535 (kd=0.00535 hard=0.06068) [308s]
+epoch 2/10  loss=0.00224 (kd=0.00224 hard=0.02940) [222s]
+epoch 3/10  loss=0.00162 (kd=0.00162 hard=0.01864) [221s]
+epoch 4/10  loss=0.00129 (kd=0.00129 hard=0.01669) [220s]
+epoch 5/10  loss=0.00114 (kd=0.00114 hard=0.01704) [224s]
+epoch 6/10  loss=0.00103 (kd=0.00103 hard=0.01773) [202s]
+epoch 7/10  loss=0.00092 (kd=0.00092 hard=0.01818) [191s]
+epoch 8/10  loss=0.00082 (kd=0.00082 hard=0.01831) [194s]
+epoch 9/10  loss=0.00073 (kd=0.00073 hard=0.01887) [191s]
+epoch 10/10  loss=0.00064 (kd=0.00064 hard=0.01876) [196s]
+=== RESULTS ===
+  "compression_ratio": 4.11,
+  "speedup": 7.25,
+logged as experiment #013 in EXPERIMENT_LOG.md
+<<< [00:47:24] finished: alpha_10
+
+>>> [00:47:24] starting: combo_light
+epoch 1/10  loss=0.00910 (kd=0.00459 hard=0.01962) [267s]
+epoch 2/10  loss=0.00398 (kd=0.00193 hard=0.00875) [191s]
+epoch 3/10  loss=0.00358 (kd=0.00173 hard=0.00790) [195s]
+epoch 4/10  loss=0.00338 (kd=0.00161 hard=0.00751) [191s]
+epoch 5/10  loss=0.00323 (kd=0.00149 hard=0.00730) [195s]
+epoch 6/10  loss=0.00315 (kd=0.00141 hard=0.00722) [192s]
+epoch 7/10  loss=0.00307 (kd=0.00133 hard=0.00714) [194s]
+epoch 8/10  loss=0.00302 (kd=0.00126 hard=0.00713) [194s]
+epoch 9/10  loss=0.00300 (kd=0.00122 hard=0.00715) [191s]
+epoch 10/10  loss=0.00294 (kd=0.00117 hard=0.00707) [193s]
+=== RESULTS ===
+  "compression_ratio": 5.66,
+  "speedup": 7.31,
+logged as experiment #014 in EXPERIMENT_LOG.md
+<<< [01:21:16] finished: combo_light
+
+>>> [01:21:22] starting: combo_full
+epoch 1/15  loss=0.00466 (kd=0.00225 hard=0.01029) [1043s]
+epoch 2/15  loss=0.00305 (kd=0.00127 hard=0.00720) [961s]
+epoch 3/15  loss=0.00293 (kd=0.00116 hard=0.00706) [963s]
+epoch 4/15  loss=0.00288 (kd=0.00111 hard=0.00700) [967s]
+epoch 5/15  loss=0.00284 (kd=0.00107 hard=0.00696) [961s]
+epoch 6/15  loss=0.00281 (kd=0.00104 hard=0.00692) [958s]
+epoch 7/15  loss=0.00279 (kd=0.00103 hard=0.00690) [962s]
+epoch 8/15  loss=0.00278 (kd=0.00101 hard=0.00690) [959s]
+epoch 9/15  loss=0.00276 (kd=0.00100 hard=0.00688) [957s]
+epoch 10/15  loss=0.00275 (kd=0.00099 hard=0.00687) [957s]
+epoch 11/15  loss=0.00275 (kd=0.00099 hard=0.00686) [964s]
+epoch 12/15  loss=0.00274 (kd=0.00098 hard=0.00686) [962s]
+epoch 13/15  loss=0.00274 (kd=0.00097 hard=0.00685) [958s]
+epoch 14/15  loss=0.00273 (kd=0.00097 hard=0.00684) [958s]
+epoch 15/15  loss=0.00273 (kd=0.00097 hard=0.00684) [955s]
+=== RESULTS ===
+  "compression_ratio": 5.66,
+  "speedup": 6.31,
+logged as experiment #015 in EXPERIMENT_LOG.md
+<<< [05:23:16] finished: combo_full
+
+=================================================
+NIGHT QUEUE COMPLETE: 2026-07-16 05:23:16
+=================================================
+
+>>> [05:25:21] starting extra run: combo_light_att
+epoch 1/10  loss=0.00643 (kd=0.00297 hard=0.01449) [261s]
+epoch 2/10  loss=0.00366 (kd=0.00164 hard=0.00838) [192s]
+epoch 3/10  loss=0.00333 (kd=0.00142 hard=0.00777) [190s]
+epoch 4/10  loss=0.00321 (kd=0.00134 hard=0.00756) [193s]
+epoch 5/10  loss=0.00311 (kd=0.00127 hard=0.00738) [187s]
+epoch 6/10  loss=0.00305 (kd=0.00124 hard=0.00727) [197s]
+epoch 7/10  loss=0.00301 (kd=0.00121 hard=0.00720) [185s]
+epoch 8/10  loss=0.00298 (kd=0.00120 hard=0.00714) [192s]
+epoch 9/10  loss=0.00295 (kd=0.00118 hard=0.00709) [188s]
+epoch 10/10  loss=0.00294 (kd=0.00117 hard=0.00706) [196s]
+=== RESULTS ===
+  "compression_ratio": 5.56,
+  "speedup": 7.35,
+logged as experiment #016 in EXPERIMENT_LOG.md
+<<< [05:59:00] finished extra run: combo_light_att
+ALL RUNS DONE (incl. extra)
+
+>>> [06:01:22] starting extra run 2: res_1
+epoch 1/10  loss=0.00732 (kd=0.00369 hard=0.01580) [255s]
+epoch 2/10  loss=0.00436 (kd=0.00218 hard=0.00946) [186s]
+epoch 3/10  loss=0.00406 (kd=0.00194 hard=0.00903) [185s]
+epoch 4/10  loss=0.00384 (kd=0.00174 hard=0.00876) [188s]
+epoch 5/10  loss=0.00369 (kd=0.00161 hard=0.00854) [185s]
+epoch 6/10  loss=0.00354 (kd=0.00150 hard=0.00829) [192s]
+epoch 7/10  loss=0.00343 (kd=0.00142 hard=0.00813) [184s]
+epoch 8/10  loss=0.00328 (kd=0.00131 hard=0.00787) [192s]
+epoch 9/10  loss=0.00316 (kd=0.00124 hard=0.00766) [183s]
+epoch 10/10  loss=0.00308 (kd=0.00118 hard=0.00753) [191s]
+=== RESULTS ===
+  "compression_ratio": 4.8,
+  "speedup": 7.18,
+logged as experiment #017 in EXPERIMENT_LOG.md
+<<< [06:34:18] finished: res_1
+NIGHT SESSION FULLY COMPLETE

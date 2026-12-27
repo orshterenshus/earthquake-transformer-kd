@@ -1,0 +1,50 @@
+{
+  "teacher|0.1": {
+    "geofon_recall": 0.503,
+    "stead_noise_false_alarm": 0.5088
+  },
+  "teacher|0.2": {
+    "geofon_recall": 0.503,
+    "stead_noise_false_alarm": 0.5088
+  },
+  "teacher|0.3": {
+    "geofon_recall": 0.503,
+    "stead_noise_false_alarm": 0.5075
+  },
+  "teacher|0.5": {
+    "geofon_recall": 0.501,
+    "stead_noise_false_alarm": 0.505
+  },
+  "#055|0.1": {
+    "geofon_recall": 0.061,
+    "stead_noise_false_alarm": 0.0025
+  },
+  "#055|0.2": {
+    "geofon_recall": 0.06,
+    "stead_noise_false_alarm": 0.0025
+  },
+  "#055|0.3": {
+    "geofon_recall": 0.06,
+    "stead_noise_false_alarm": 0.0025
+  },
+  "#055|0.5": {
+    "geofon_recall": 0.06,
+    "stead_noise_false_alarm": 0.0025
+  },
+  "#050|0.1": {
+    "geofon_recall": 0.083,
+    "stead_noise_false_alarm": 0.0025
+  },
+  "#050|0.2": {
+    "geofon_recall": 0.083,
+    "stead_noise_false_alarm": 0.0025
+  },
+  "#050|0.3": {
+    "geofon_recall": 0.081,
+    "stead_noise_false_alarm": 0.0025
+  },
+  "#050|0.5": {
+    "geofon_recall": 0.081,
+    "stead_noise_false_alarm": 0.0025
+  }
+}

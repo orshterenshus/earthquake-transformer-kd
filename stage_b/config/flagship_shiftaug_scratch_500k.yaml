@@ -1,0 +1,41 @@
+experiment_name: flagship_shiftaug_scratch_500k
+notes: 'From-scratch run of the #053 recipe (no init_from): 61K student, corrected teacher,
+  STEAD 500K x 12 epochs, shift augmentation (roll p=0.8), alpha [det 0.7, P 0.3, S 0.7],
+  on noise traces P and S learn from labels only, cosine LR 1e-3 -> 1e-5. Checks that #053''s
+  results do not depend on starting from #050.'
+teacher:
+  model_path: models/teacher/EqT_original_model.h5
+  repo_path: null
+student:
+  encoder:
+    filters: [8, 16, 16, 32]
+    kernels: [11, 9, 7, 7]
+  residual_blocks: 2
+  residual_filters: 32
+  residual_kernel: 3
+  bilstm_units: 16
+  attention_heads: 1
+  bottleneck_channels: 16
+  dropout: 0.1
+data:
+  dataset: STEAD
+  n_train: 500000
+  n_val: 10000
+  batch_size: 32
+  window: 6000
+  label_sigma: 10
+  seed: 42
+  augment_shift: 0.8
+training:
+  epochs: 12
+  learning_rate: 0.001
+  lr_end: 0.00001
+  alpha: [0.7, 0.3, 0.7]
+  noise_labels_only: [false, true, true]
+  loss_weights: [0.02, 0.4, 0.58]
+evaluation:
+  detection_threshold: 0.3
+  latency_batch: 100
+  latency_runs: 5
+output:
+  dir: experiments

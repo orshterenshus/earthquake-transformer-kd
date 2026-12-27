@@ -1,0 +1,50 @@
+{
+  "T teacher": {
+    "P": {
+      "mae": 22.1,
+      "median": 0.0,
+      "within100": 97.2,
+      "n_over_1s": 2,
+      "mae_excl_over_1s": 17.1
+    },
+    "S": {
+      "mae": 83.8,
+      "median": 35.0,
+      "within100": 80.6,
+      "n_over_1s": 1,
+      "mae_excl_over_1s": 81.7
+    }
+  },
+  "#049": {
+    "P": {
+      "mae": 22.4,
+      "median": 0.0,
+      "within100": 97.1,
+      "n_over_1s": 4,
+      "mae_excl_over_1s": 17.4
+    },
+    "S": {
+      "mae": 149.6,
+      "median": 30.0,
+      "within100": 79.9,
+      "n_over_1s": 11,
+      "mae_excl_over_1s": 78.0
+    }
+  },
+  "#050 fine-tuned": {
+    "P": {
+      "mae": 15.2,
+      "median": 0.0,
+      "within100": 97.9,
+      "n_over_1s": 1,
+      "mae_excl_over_1s": 14.0
+    },
+    "S": {
+      "mae": 126.9,
+      "median": 30.0,
+      "within100": 80.1,
+      "n_over_1s": 9,
+      "mae_excl_over_1s": 75.1
+    }
+  }
+}

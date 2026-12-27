@@ -1,0 +1,105 @@
+{
+  "model": "experiments/flagship_v2_res2/student_model.h5",
+  "student_params": 60659,
+  "domains": {
+    "STEAD": {
+      "domain": "USA (broadband)",
+      "labeled": true,
+      "teacher": {
+        "detection_recall": 1.0,
+        "P_mae_ms": 34.8,
+        "S_mae_ms": 151.7
+      },
+      "student": {
+        "detection_recall": 1.0,
+        "P_mae_ms": 36.5,
+        "S_mae_ms": 102.9
+      }
+    },
+    "Iquique": {
+      "domain": "Chile",
+      "labeled": true,
+      "teacher": {
+        "detection_recall": 1.0,
+        "P_mae_ms": 610.8,
+        "S_mae_ms": 791.5
+      },
+      "student": {
+        "detection_recall": 0.9972,
+        "P_mae_ms": 518.0,
+        "S_mae_ms": 985.2
+      }
+    },
+    "ETHZ": {
+      "domain": "Switzerland",
+      "labeled": true,
+      "teacher": {
+        "detection_recall": 1.0,
+        "P_mae_ms": 487.2,
+        "S_mae_ms": 293.6
+      },
+      "student": {
+        "detection_recall": 0.9969,
+        "P_mae_ms": 2770.7,
+        "S_mae_ms": 1165.2
+      }
+    },
+    "GEOFON": {
+      "domain": "Global",
+      "labeled": true,
+      "teacher": {
+        "detection_recall": 1.0,
+        "P_mae_ms": 10600.8,
+        "S_mae_ms": 250.0
+      },
+      "student": {
+        "detection_recall": 1.0,
+        "P_mae_ms": 19947.7,
+        "S_mae_ms": 329.7
+      }
+    },
+    "InstanceCounts": {
+      "domain": "Italy",
+      "labeled": true,
+      "teacher": {
+        "detection_recall": 1.0,
+        "P_mae_ms": 754.2,
+        "S_mae_ms": 707.1
+      },
+      "student": {
+        "detection_recall": 0.9899,
+        "P_mae_ms": 882.4,
+        "S_mae_ms": 1478.6
+      }
+    },
+    "K-NET": {
+      "domain": "Japan (strong-motion)",
+      "labeled": false,
+      "teacher": {
+        "detection_rate": 1.0,
+        "mean_peak_prob": 0.9999
+      },
+      "student": {
+        "detection_rate": 1.0,
+        "mean_peak_prob": 0.9901
+      },
+      "agreement_mse": {
+        "det": 0.071405,
+        "P": 0.001136,
+        "S": 0.00028
+      }
+    }
+  },
+  "cross_domain_combined": {
+    "teacher": {
+      "P_mae_ms": 3113.25,
+      "S_mae_ms": 510.55,
+      "detection_recall": 1.0
+    },
+    "student": {
+      "P_mae_ms": 6029.7,
+      "S_mae_ms": 989.67,
+      "detection_recall": 1.0
+    }
+  }
+}

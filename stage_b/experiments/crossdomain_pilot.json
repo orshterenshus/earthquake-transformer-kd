@@ -1,0 +1,187 @@
+{
+  "STEAD": {
+    "n_events": 656,
+    "teacher": {
+      "detection_recall": 1.0,
+      "P": {
+        "n": 656,
+        "median_ms": 0.0,
+        "mae_ms": 27.7,
+        "within_100ms_pct": 96.5,
+        "within_500ms_pct": 98.2
+      },
+      "S": {
+        "n": 656,
+        "median_ms": 40.0,
+        "mae_ms": 145.8,
+        "within_100ms_pct": 78.5,
+        "within_500ms_pct": 96.3
+      }
+    },
+    "pilot_shiftaug_100k": {
+      "detection_recall": 1.0,
+      "P": {
+        "n": 656,
+        "median_ms": 10.0,
+        "mae_ms": 28.4,
+        "within_100ms_pct": 95.7,
+        "within_500ms_pct": 98.5
+      },
+      "S": {
+        "n": 656,
+        "median_ms": 30.0,
+        "mae_ms": 140.4,
+        "within_100ms_pct": 79.6,
+        "within_500ms_pct": 95.1
+      }
+    }
+  },
+  "Iquique": {
+    "n_events": 795,
+    "teacher": {
+      "detection_recall": 1.0,
+      "P": {
+        "n": 795,
+        "median_ms": 270.0,
+        "mae_ms": 337.2,
+        "within_100ms_pct": 21.0,
+        "within_500ms_pct": 78.5
+      },
+      "S": {
+        "n": 673,
+        "median_ms": 180.0,
+        "mae_ms": 620.3,
+        "within_100ms_pct": 29.7,
+        "within_500ms_pct": 77.0
+      }
+    },
+    "pilot_shiftaug_100k": {
+      "detection_recall": 0.9874,
+      "P": {
+        "n": 795,
+        "median_ms": 110.0,
+        "mae_ms": 417.7,
+        "within_100ms_pct": 48.7,
+        "within_500ms_pct": 87.9
+      },
+      "S": {
+        "n": 673,
+        "median_ms": 190.0,
+        "mae_ms": 486.8,
+        "within_100ms_pct": 30.2,
+        "within_500ms_pct": 77.6
+      }
+    }
+  },
+  "ETHZ": {
+    "n_events": 759,
+    "teacher": {
+      "detection_recall": 1.0,
+      "P": {
+        "n": 759,
+        "median_ms": 180.0,
+        "mae_ms": 446.7,
+        "within_100ms_pct": 36.2,
+        "within_500ms_pct": 91.3
+      },
+      "S": {
+        "n": 406,
+        "median_ms": 40.0,
+        "mae_ms": 779.6,
+        "within_100ms_pct": 74.6,
+        "within_500ms_pct": 94.6
+      }
+    },
+    "pilot_shiftaug_100k": {
+      "detection_recall": 0.9697,
+      "P": {
+        "n": 759,
+        "median_ms": 30.0,
+        "mae_ms": 483.7,
+        "within_100ms_pct": 78.5,
+        "within_500ms_pct": 95.3
+      },
+      "S": {
+        "n": 406,
+        "median_ms": 40.0,
+        "mae_ms": 521.1,
+        "within_100ms_pct": 74.4,
+        "within_500ms_pct": 93.8
+      }
+    }
+  },
+  "GEOFON": {
+    "n_events": 798,
+    "teacher": {
+      "detection_recall": 1.0,
+      "P": {
+        "n": 798,
+        "median_ms": 1755.0,
+        "mae_ms": 5665.9,
+        "within_100ms_pct": 5.0,
+        "within_500ms_pct": 23.3
+      },
+      "S": {
+        "n": 9,
+        "median_ms": 180.0,
+        "mae_ms": 581.1,
+        "within_100ms_pct": 33.3,
+        "within_500ms_pct": 66.7
+      }
+    },
+    "pilot_shiftaug_100k": {
+      "detection_recall": 0.1416,
+      "P": {
+        "n": 798,
+        "median_ms": 8890.0,
+        "mae_ms": 27674.1,
+        "within_100ms_pct": 3.6,
+        "within_500ms_pct": 12.9
+      },
+      "S": {
+        "n": 9,
+        "median_ms": 570.0,
+        "mae_ms": 683.3,
+        "within_100ms_pct": 11.1,
+        "within_500ms_pct": 44.4
+      }
+    }
+  },
+  "InstanceCounts": {
+    "n_events": 800,
+    "teacher": {
+      "detection_recall": 0.9988,
+      "P": {
+        "n": 800,
+        "median_ms": 230.0,
+        "mae_ms": 889.0,
+        "within_100ms_pct": 30.9,
+        "within_500ms_pct": 81.4
+      },
+      "S": {
+        "n": 510,
+        "median_ms": 90.0,
+        "mae_ms": 1248.9,
+        "within_100ms_pct": 53.9,
+        "within_500ms_pct": 87.6
+      }
+    },
+    "pilot_shiftaug_100k": {
+      "detection_recall": 0.8962,
+      "P": {
+        "n": 800,
+        "median_ms": 60.0,
+        "mae_ms": 1202.2,
+        "within_100ms_pct": 62.5,
+        "within_500ms_pct": 84.9
+      },
+      "S": {
+        "n": 510,
+        "median_ms": 90.0,
+        "mae_ms": 999.8,
+        "within_100ms_pct": 52.9,
+        "within_500ms_pct": 86.3
+      }
+    }
+  }
+}

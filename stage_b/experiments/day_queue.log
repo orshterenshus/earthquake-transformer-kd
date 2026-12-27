@@ -1,0 +1,65 @@
+DAY QUEUE STARTED: 2026-07-16 10:37:41 — combo_att_res1 res_2_rerun alpha_03_rerun
+>>> [10:37:41] starting: combo_att_res1
+epoch 1/10  loss=0.00869 (kd=0.00446 hard=0.01856) [268s]
+epoch 2/10  loss=0.00370 (kd=0.00180 hard=0.00812) [196s]
+epoch 3/10  loss=0.00339 (kd=0.00148 hard=0.00783) [187s]
+epoch 4/10  loss=0.00325 (kd=0.00136 hard=0.00764) [198s]
+epoch 5/10  loss=0.00318 (kd=0.00132 hard=0.00753) [185s]
+epoch 6/10  loss=0.00312 (kd=0.00127 hard=0.00744) [185s]
+epoch 7/10  loss=0.00308 (kd=0.00124 hard=0.00737) [185s]
+epoch 8/10  loss=0.00304 (kd=0.00121 hard=0.00730) [185s]
+epoch 9/10  loss=0.00301 (kd=0.00119 hard=0.00725) [185s]
+epoch 10/10  loss=0.00296 (kd=0.00115 hard=0.00719) [196s]
+logged as experiment #018 in EXPERIMENT_LOG.md
+<<< [11:11:12] finished: combo_att_res1
+>>> [11:11:12] starting: res_2_rerun
+epoch 1/10  loss=0.00824 (kd=0.00415 hard=0.01776) [280s]
+epoch 2/10  loss=0.00453 (kd=0.00229 hard=0.00975) [200s]
+epoch 3/10  loss=0.00414 (kd=0.00199 hard=0.00915) [200s]
+epoch 4/10  loss=0.00393 (kd=0.00180 hard=0.00892) [215s]
+epoch 5/10  loss=0.00376 (kd=0.00165 hard=0.00869) [236s]
+epoch 6/10  loss=0.00361 (kd=0.00154 hard=0.00844) [229s]
+epoch 7/10  loss=0.00348 (kd=0.00145 hard=0.00824) [218s]
+epoch 8/10  loss=0.00337 (kd=0.00138 hard=0.00800) [201s]
+epoch 9/10  loss=0.00324 (kd=0.00127 hard=0.00782) [192s]
+epoch 10/10  loss=0.00313 (kd=0.00120 hard=0.00763) [197s]
+logged as experiment #019 in EXPERIMENT_LOG.md
+<<< [11:47:51] finished: res_2_rerun
+>>> [11:47:51] starting: alpha_03_rerun
+epoch 1/10  loss=0.01400 (kd=0.00547 hard=0.01766) [273s]
+epoch 2/10  loss=0.00683 (kd=0.00349 hard=0.00825) [197s]
+epoch 3/10  loss=0.00637 (kd=0.00344 hard=0.00763) [225s]
+epoch 4/10  loss=0.00611 (kd=0.00338 hard=0.00728) [213s]
+epoch 5/10  loss=0.00588 (kd=0.00332 hard=0.00698) [189s]
+epoch 6/10  loss=0.00569 (kd=0.00326 hard=0.00673) [208s]
+epoch 7/10  loss=0.00553 (kd=0.00319 hard=0.00653) [222s]
+epoch 8/10  loss=0.00533 (kd=0.00311 hard=0.00629) [221s]
+epoch 9/10  loss=0.00518 (kd=0.00304 hard=0.00609) [224s]
+epoch 10/10  loss=0.00501 (kd=0.00298 hard=0.00588) [220s]
+logged as experiment #020 in EXPERIMENT_LOG.md
+<<< [12:24:59] finished: alpha_03_rerun
+DAY QUEUE COMPLETE: 12:24:59
+>>> [12:25:26] starting: flagship_full (FINAL FLAGSHIP)
+epoch 1/20  loss=0.00395 (kd=0.00172 hard=0.00914) [1196s]
+epoch 2/20  loss=0.00297 (kd=0.00116 hard=0.00720) [1114s]
+epoch 3/20  loss=0.00287 (kd=0.00108 hard=0.00705) [1105s]
+epoch 4/20  loss=0.00282 (kd=0.00105 hard=0.00697) [1099s]
+epoch 5/20  loss=0.00280 (kd=0.00102 hard=0.00694) [1096s]
+epoch 6/20  loss=0.00278 (kd=0.00101 hard=0.00691) [1098s]
+epoch 7/20  loss=0.00277 (kd=0.00100 hard=0.00689) [1096s]
+epoch 8/20  loss=0.00275 (kd=0.00099 hard=0.00687) [1097s]
+epoch 9/20  loss=0.00275 (kd=0.00098 hard=0.00686) [1096s]
+epoch 10/20  loss=0.00274 (kd=0.00098 hard=0.00685) [1101s]
+epoch 11/20  loss=0.00124 (kd=0.00045 hard=0.00308) [1048s]
+epoch 12/20  loss=0.00001 (kd=0.00002 hard=0.00000) [1008s]
+epoch 13/20  loss=0.00001 (kd=0.00002 hard=0.00000) [1009s]
+epoch 14/20  loss=0.00001 (kd=0.00002 hard=0.00000) [1002s]
+epoch 15/20  loss=0.00001 (kd=0.00002 hard=0.00000) [1003s]
+epoch 16/20  loss=0.00001 (kd=0.00002 hard=0.00000) [1008s]
+epoch 17/20  loss=0.00001 (kd=0.00002 hard=0.00000) [1014s]
+epoch 18/20  loss=0.00001 (kd=0.00002 hard=0.00000) [1082s]
+epoch 19/20  loss=0.00001 (kd=0.00002 hard=0.00000) [923s]
+epoch 20/20  loss=0.00001 (kd=0.00002 hard=0.00000) [925s]
+logged as experiment #021 in EXPERIMENT_LOG.md
+<<< [18:18:04] finished: flagship_full
+FLAGSHIP DONE

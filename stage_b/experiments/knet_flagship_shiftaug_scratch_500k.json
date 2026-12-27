@@ -1,0 +1,33 @@
+{
+  "stead": {
+    "teacher": {
+      "detection_recall": 1.0,
+      "P_mae_ms": 27.5,
+      "S_mae_ms": 139.2
+    },
+    "student": {
+      "detection_recall": 1.0,
+      "P_mae_ms": 43.1,
+      "S_mae_ms": 161.8
+    }
+  },
+  "knet": {
+    "teacher": {
+      "detection_rate": 1.0,
+      "mean_peak_prob": 0.9999
+    },
+    "student": {
+      "detection_rate": 1.0,
+      "mean_peak_prob": 0.9964
+    },
+    "agreement_mse": {
+      "det": 0.060153,
+      "P": 0.001881,
+      "S": 9e-05
+    }
+  },
+  "n_records": {
+    "stead": 900,
+    "knet": 900
+  }
+}

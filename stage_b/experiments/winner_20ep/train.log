@@ -1,0 +1,309 @@
+=== 1/4 Loading teacher ===
+teacher parameters: 373,495 (frozen)
+=== 2/4 Building student ===
+student parameters: 67,123 (5.6x smaller)
+=== 3/4 Loading data ===
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 20,000 train / 2,000 val (seeded shuffle)
+=== 4/4 KD training ===
+KD training: 20 epochs x 625 steps (batch 32, alpha=0.7)
+2026-07-17 06:28:16.786073: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+  epoch 1/20 step 50/625 loss=0.06993
+  epoch 1/20 step 100/625 loss=0.03878
+  epoch 1/20 step 150/625 loss=0.02804
+  epoch 1/20 step 200/625 loss=0.02248
+  epoch 1/20 step 250/625 loss=0.01905
+  epoch 1/20 step 300/625 loss=0.01671
+  epoch 1/20 step 350/625 loss=0.01501
+  epoch 1/20 step 400/625 loss=0.01370
+  epoch 1/20 step 450/625 loss=0.01269
+  epoch 1/20 step 500/625 loss=0.01186
+  epoch 1/20 step 550/625 loss=0.01117
+  epoch 1/20 step 600/625 loss=0.01058
+epoch 1/20  loss=0.01033 (kd=0.00545 hard=0.02172) [263s]
+  epoch 2/20 step 50/625 loss=0.00397
+  epoch 2/20 step 100/625 loss=0.00395
+  epoch 2/20 step 150/625 loss=0.00399
+  epoch 2/20 step 200/625 loss=0.00397
+  epoch 2/20 step 250/625 loss=0.00392
+  epoch 2/20 step 300/625 loss=0.00389
+  epoch 2/20 step 350/625 loss=0.00387
+  epoch 2/20 step 400/625 loss=0.00386
+  epoch 2/20 step 450/625 loss=0.00384
+  epoch 2/20 step 500/625 loss=0.00382
+  epoch 2/20 step 550/625 loss=0.00381
+  epoch 2/20 step 600/625 loss=0.00379
+epoch 2/20  loss=0.00378 (kd=0.00180 hard=0.00839) [196s]
+  epoch 3/20 step 50/625 loss=0.00351
+  epoch 3/20 step 100/625 loss=0.00350
+  epoch 3/20 step 150/625 loss=0.00346
+  epoch 3/20 step 200/625 loss=0.00346
+  epoch 3/20 step 250/625 loss=0.00345
+  epoch 3/20 step 300/625 loss=0.00344
+  epoch 3/20 step 350/625 loss=0.00344
+  epoch 3/20 step 400/625 loss=0.00343
+  epoch 3/20 step 450/625 loss=0.00343
+  epoch 3/20 step 500/625 loss=0.00342
+  epoch 3/20 step 550/625 loss=0.00341
+  epoch 3/20 step 600/625 loss=0.00341
+epoch 3/20  loss=0.00340 (kd=0.00148 hard=0.00788) [189s]
+  epoch 4/20 step 50/625 loss=0.00324
+  epoch 4/20 step 100/625 loss=0.00325
+  epoch 4/20 step 150/625 loss=0.00328
+  epoch 4/20 step 200/625 loss=0.00326
+  epoch 4/20 step 250/625 loss=0.00325
+  epoch 4/20 step 300/625 loss=0.00324
+  epoch 4/20 step 350/625 loss=0.00323
+  epoch 4/20 step 400/625 loss=0.00323
+  epoch 4/20 step 450/625 loss=0.00324
+  epoch 4/20 step 500/625 loss=0.00322
+  epoch 4/20 step 550/625 loss=0.00320
+  epoch 4/20 step 600/625 loss=0.00320
+epoch 4/20  loss=0.00320 (kd=0.00133 hard=0.00756) [193s]
+  epoch 5/20 step 50/625 loss=0.00320
+  epoch 5/20 step 100/625 loss=0.00317
+  epoch 5/20 step 150/625 loss=0.00315
+  epoch 5/20 step 200/625 loss=0.00315
+  epoch 5/20 step 250/625 loss=0.00314
+  epoch 5/20 step 300/625 loss=0.00313
+  epoch 5/20 step 350/625 loss=0.00313
+  epoch 5/20 step 400/625 loss=0.00313
+  epoch 5/20 step 450/625 loss=0.00312
+  epoch 5/20 step 500/625 loss=0.00311
+  epoch 5/20 step 550/625 loss=0.00311
+  epoch 5/20 step 600/625 loss=0.00311
+epoch 5/20  loss=0.00311 (kd=0.00128 hard=0.00740) [192s]
+  epoch 6/20 step 50/625 loss=0.00303
+  epoch 6/20 step 100/625 loss=0.00304
+  epoch 6/20 step 150/625 loss=0.00307
+  epoch 6/20 step 200/625 loss=0.00307
+  epoch 6/20 step 250/625 loss=0.00307
+  epoch 6/20 step 300/625 loss=0.00306
+  epoch 6/20 step 350/625 loss=0.00306
+  epoch 6/20 step 400/625 loss=0.00305
+  epoch 6/20 step 450/625 loss=0.00304
+  epoch 6/20 step 500/625 loss=0.00304
+  epoch 6/20 step 550/625 loss=0.00304
+  epoch 6/20 step 600/625 loss=0.00305
+epoch 6/20  loss=0.00304 (kd=0.00123 hard=0.00727) [197s]
+  epoch 7/20 step 50/625 loss=0.00303
+  epoch 7/20 step 100/625 loss=0.00302
+  epoch 7/20 step 150/625 loss=0.00303
+  epoch 7/20 step 200/625 loss=0.00302
+  epoch 7/20 step 250/625 loss=0.00302
+  epoch 7/20 step 300/625 loss=0.00302
+  epoch 7/20 step 350/625 loss=0.00302
+  epoch 7/20 step 400/625 loss=0.00302
+  epoch 7/20 step 450/625 loss=0.00302
+  epoch 7/20 step 500/625 loss=0.00302
+  epoch 7/20 step 550/625 loss=0.00302
+  epoch 7/20 step 600/625 loss=0.00301
+epoch 7/20  loss=0.00301 (kd=0.00121 hard=0.00722) [195s]
+  epoch 8/20 step 50/625 loss=0.00301
+  epoch 8/20 step 100/625 loss=0.00301
+  epoch 8/20 step 150/625 loss=0.00300
+  epoch 8/20 step 200/625 loss=0.00300
+  epoch 8/20 step 250/625 loss=0.00299
+  epoch 8/20 step 300/625 loss=0.00300
+  epoch 8/20 step 350/625 loss=0.00298
+  epoch 8/20 step 400/625 loss=0.00297
+  epoch 8/20 step 450/625 loss=0.00297
+  epoch 8/20 step 500/625 loss=0.00297
+  epoch 8/20 step 550/625 loss=0.00296
+  epoch 8/20 step 600/625 loss=0.00297
+epoch 8/20  loss=0.00297 (kd=0.00118 hard=0.00715) [193s]
+  epoch 9/20 step 50/625 loss=0.00296
+  epoch 9/20 step 100/625 loss=0.00294
+  epoch 9/20 step 150/625 loss=0.00293
+  epoch 9/20 step 200/625 loss=0.00293
+  epoch 9/20 step 250/625 loss=0.00294
+  epoch 9/20 step 300/625 loss=0.00294
+  epoch 9/20 step 350/625 loss=0.00293
+  epoch 9/20 step 400/625 loss=0.00293
+  epoch 9/20 step 450/625 loss=0.00293
+  epoch 9/20 step 500/625 loss=0.00293
+  epoch 9/20 step 550/625 loss=0.00293
+  epoch 9/20 step 600/625 loss=0.00294
+epoch 9/20  loss=0.00294 (kd=0.00116 hard=0.00710) [198s]
+  epoch 10/20 step 50/625 loss=0.00287
+  epoch 10/20 step 100/625 loss=0.00289
+  epoch 10/20 step 150/625 loss=0.00292
+  epoch 10/20 step 200/625 loss=0.00293
+  epoch 10/20 step 250/625 loss=0.00292
+  epoch 10/20 step 300/625 loss=0.00292
+  epoch 10/20 step 350/625 loss=0.00292
+  epoch 10/20 step 400/625 loss=0.00292
+  epoch 10/20 step 450/625 loss=0.00292
+  epoch 10/20 step 500/625 loss=0.00293
+  epoch 10/20 step 550/625 loss=0.00292
+  epoch 10/20 step 600/625 loss=0.00292
+epoch 10/20  loss=0.00292 (kd=0.00115 hard=0.00706) [192s]
+  epoch 11/20 step 50/625 loss=0.00295
+  epoch 11/20 step 100/625 loss=0.00292
+  epoch 11/20 step 150/625 loss=0.00293
+  epoch 11/20 step 200/625 loss=0.00291
+  epoch 11/20 step 250/625 loss=0.00292
+  epoch 11/20 step 300/625 loss=0.00292
+  epoch 11/20 step 350/625 loss=0.00292
+  epoch 11/20 step 400/625 loss=0.00291
+  epoch 11/20 step 450/625 loss=0.00290
+  epoch 11/20 step 500/625 loss=0.00291
+  epoch 11/20 step 550/625 loss=0.00291
+  epoch 11/20 step 600/625 loss=0.00291
+epoch 11/20  loss=0.00290 (kd=0.00114 hard=0.00703) [199s]
+  epoch 12/20 step 50/625 loss=0.00285
+  epoch 12/20 step 100/625 loss=0.00288
+  epoch 12/20 step 150/625 loss=0.00290
+  epoch 12/20 step 200/625 loss=0.00291
+  epoch 12/20 step 250/625 loss=0.00288
+  epoch 12/20 step 300/625 loss=0.00288
+  epoch 12/20 step 350/625 loss=0.00288
+  epoch 12/20 step 400/625 loss=0.00289
+  epoch 12/20 step 450/625 loss=0.00288
+  epoch 12/20 step 500/625 loss=0.00288
+  epoch 12/20 step 550/625 loss=0.00289
+  epoch 12/20 step 600/625 loss=0.00289
+epoch 12/20  loss=0.00289 (kd=0.00113 hard=0.00700) [190s]
+  epoch 13/20 step 50/625 loss=0.00286
+  epoch 13/20 step 100/625 loss=0.00282
+  epoch 13/20 step 150/625 loss=0.00283
+  epoch 13/20 step 200/625 loss=0.00284
+  epoch 13/20 step 250/625 loss=0.00286
+  epoch 13/20 step 300/625 loss=0.00286
+  epoch 13/20 step 350/625 loss=0.00287
+  epoch 13/20 step 400/625 loss=0.00288
+  epoch 13/20 step 450/625 loss=0.00288
+  epoch 13/20 step 500/625 loss=0.00288
+  epoch 13/20 step 550/625 loss=0.00288
+  epoch 13/20 step 600/625 loss=0.00287
+epoch 13/20  loss=0.00287 (kd=0.00111 hard=0.00699) [197s]
+  epoch 14/20 step 50/625 loss=0.00288
+  epoch 14/20 step 100/625 loss=0.00284
+  epoch 14/20 step 150/625 loss=0.00284
+  epoch 14/20 step 200/625 loss=0.00285
+  epoch 14/20 step 250/625 loss=0.00285
+  epoch 14/20 step 300/625 loss=0.00286
+  epoch 14/20 step 350/625 loss=0.00286
+  epoch 14/20 step 400/625 loss=0.00286
+  epoch 14/20 step 450/625 loss=0.00287
+  epoch 14/20 step 500/625 loss=0.00287
+  epoch 14/20 step 550/625 loss=0.00286
+  epoch 14/20 step 600/625 loss=0.00286
+epoch 14/20  loss=0.00286 (kd=0.00110 hard=0.00698) [190s]
+  epoch 15/20 step 50/625 loss=0.00291
+  epoch 15/20 step 100/625 loss=0.00290
+  epoch 15/20 step 150/625 loss=0.00290
+  epoch 15/20 step 200/625 loss=0.00288
+  epoch 15/20 step 250/625 loss=0.00287
+  epoch 15/20 step 300/625 loss=0.00286
+  epoch 15/20 step 350/625 loss=0.00285
+  epoch 15/20 step 400/625 loss=0.00285
+  epoch 15/20 step 450/625 loss=0.00284
+  epoch 15/20 step 500/625 loss=0.00285
+  epoch 15/20 step 550/625 loss=0.00284
+  epoch 15/20 step 600/625 loss=0.00285
+epoch 15/20  loss=0.00285 (kd=0.00109 hard=0.00695) [196s]
+  epoch 16/20 step 50/625 loss=0.00281
+  epoch 16/20 step 100/625 loss=0.00281
+  epoch 16/20 step 150/625 loss=0.00285
+  epoch 16/20 step 200/625 loss=0.00284
+  epoch 16/20 step 250/625 loss=0.00286
+  epoch 16/20 step 300/625 loss=0.00285
+  epoch 16/20 step 350/625 loss=0.00286
+  epoch 16/20 step 400/625 loss=0.00285
+  epoch 16/20 step 450/625 loss=0.00285
+  epoch 16/20 step 500/625 loss=0.00285
+  epoch 16/20 step 550/625 loss=0.00285
+  epoch 16/20 step 600/625 loss=0.00285
+epoch 16/20  loss=0.00284 (kd=0.00109 hard=0.00695) [192s]
+  epoch 17/20 step 50/625 loss=0.00280
+  epoch 17/20 step 100/625 loss=0.00282
+  epoch 17/20 step 150/625 loss=0.00283
+  epoch 17/20 step 200/625 loss=0.00282
+  epoch 17/20 step 250/625 loss=0.00283
+  epoch 17/20 step 300/625 loss=0.00282
+  epoch 17/20 step 350/625 loss=0.00282
+  epoch 17/20 step 400/625 loss=0.00282
+  epoch 17/20 step 450/625 loss=0.00282
+  epoch 17/20 step 500/625 loss=0.00282
+  epoch 17/20 step 550/625 loss=0.00282
+  epoch 17/20 step 600/625 loss=0.00282
+epoch 17/20  loss=0.00283 (kd=0.00107 hard=0.00691) [194s]
+  epoch 18/20 step 50/625 loss=0.00284
+  epoch 18/20 step 100/625 loss=0.00285
+  epoch 18/20 step 150/625 loss=0.00284
+  epoch 18/20 step 200/625 loss=0.00282
+  epoch 18/20 step 250/625 loss=0.00283
+  epoch 18/20 step 300/625 loss=0.00282
+  epoch 18/20 step 350/625 loss=0.00282
+  epoch 18/20 step 400/625 loss=0.00282
+  epoch 18/20 step 450/625 loss=0.00282
+  epoch 18/20 step 500/625 loss=0.00282
+  epoch 18/20 step 550/625 loss=0.00281
+  epoch 18/20 step 600/625 loss=0.00281
+epoch 18/20  loss=0.00281 (kd=0.00107 hard=0.00688) [195s]
+  epoch 19/20 step 50/625 loss=0.00278
+  epoch 19/20 step 100/625 loss=0.00278
+  epoch 19/20 step 150/625 loss=0.00277
+  epoch 19/20 step 200/625 loss=0.00279
+  epoch 19/20 step 250/625 loss=0.00281
+  epoch 19/20 step 300/625 loss=0.00281
+  epoch 19/20 step 350/625 loss=0.00281
+  epoch 19/20 step 400/625 loss=0.00280
+  epoch 19/20 step 450/625 loss=0.00281
+  epoch 19/20 step 500/625 loss=0.00281
+  epoch 19/20 step 550/625 loss=0.00281
+  epoch 19/20 step 600/625 loss=0.00281
+epoch 19/20  loss=0.00281 (kd=0.00106 hard=0.00689) [195s]
+  epoch 20/20 step 50/625 loss=0.00281
+  epoch 20/20 step 100/625 loss=0.00278
+  epoch 20/20 step 150/625 loss=0.00281
+  epoch 20/20 step 200/625 loss=0.00282
+  epoch 20/20 step 250/625 loss=0.00280
+  epoch 20/20 step 300/625 loss=0.00282
+  epoch 20/20 step 350/625 loss=0.00281
+  epoch 20/20 step 400/625 loss=0.00281
+  epoch 20/20 step 450/625 loss=0.00280
+  epoch 20/20 step 500/625 loss=0.00280
+  epoch 20/20 step 550/625 loss=0.00280
+  epoch 20/20 step 600/625 loss=0.00280
+epoch 20/20  loss=0.00280 (kd=0.00106 hard=0.00688) [192s]
+Saved student -> experiments\winner_20ep\student_model.h5
+
+=== RESULTS ===
+{
+  "teacher": {
+    "parameters": 373495,
+    "file_mb": 4.85,
+    "batch_sec": 1.0449,
+    "per_trace_ms": 10.449,
+    "detection_recall": 1.0,
+    "pick_mae_ms": {
+      "P": 32.8,
+      "S": 156.5
+    }
+  },
+  "student": {
+    "parameters": 67123,
+    "file_mb": 0.44,
+    "batch_sec": 0.1547,
+    "per_trace_ms": 1.547,
+    "detection_recall": 1.0,
+    "pick_mae_ms": {
+      "P": 48.9,
+      "S": 132.5
+    }
+  },
+  "compression_ratio": 5.56,
+  "speedup": 6.75,
+  "teacher_student_agreement_mse": {
+    "det": 0.028434,
+    "P": 0.000294,
+    "S": 0.000179
+  }
+}
+
+full report -> experiments\winner_20ep\evaluation.json
+logged as experiment #034 in EXPERIMENT_LOG.md

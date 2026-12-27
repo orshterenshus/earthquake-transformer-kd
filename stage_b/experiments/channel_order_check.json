@@ -1,0 +1,38 @@
+{
+  "teacher_ZNE": {
+    "recall@0.3": 1.0,
+    "recall@0.5": 1.0,
+    "false_alarm@0.3": 0.5288,
+    "false_alarm@0.5": 0.5175,
+    "false_alarm@0.9": 0.3937,
+    "P_mae_ms": 30.2,
+    "S_mae_ms": 168.9
+  },
+  "student_ZNE": {
+    "recall@0.3": 1.0,
+    "recall@0.5": 1.0,
+    "false_alarm@0.3": 0.455,
+    "false_alarm@0.5": 0.0725,
+    "false_alarm@0.9": 0.0013,
+    "P_mae_ms": 22.3,
+    "S_mae_ms": 95.1
+  },
+  "teacher_ENZ": {
+    "recall@0.3": 1.0,
+    "recall@0.5": 1.0,
+    "false_alarm@0.3": 0.5312,
+    "false_alarm@0.5": 0.5275,
+    "false_alarm@0.9": 0.465,
+    "P_mae_ms": 21.5,
+    "S_mae_ms": 91.5
+  },
+  "student_ENZ": {
+    "recall@0.3": 1.0,
+    "recall@0.5": 1.0,
+    "false_alarm@0.3": 0.4587,
+    "false_alarm@0.5": 0.0788,
+    "false_alarm@0.9": 0.0025,
+    "P_mae_ms": 34.3,
+    "S_mae_ms": 168.3
+  }
+}

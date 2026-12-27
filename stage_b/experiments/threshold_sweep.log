@@ -1,0 +1,32 @@
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+2026-07-19 16:43:15.808107: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+
+=== student ===
+  thr=0.1: P=0.639 R=1.000 F1=0.780 FA=0.564
+  thr=0.2: P=0.647 R=1.000 F1=0.786 FA=0.545
+  thr=0.3: P=0.676 R=1.000 F1=0.806 FA=0.480
+  thr=0.4: P=0.741 R=1.000 F1=0.851 FA=0.350
+  thr=0.5: P=0.933 R=1.000 F1=0.966 FA=0.071
+  thr=0.6: P=0.993 R=1.000 F1=0.996 FA=0.007
+  thr=0.7: P=0.994 R=1.000 F1=0.997 FA=0.006
+  thr=0.8: P=0.996 R=1.000 F1=0.998 FA=0.004
+  thr=0.9: P=0.999 R=1.000 F1=0.999 FA=0.001
+  BEST F1: thr=0.9 (P=0.9988 R=1.0 F1=0.9994)
+
+=== teacher ===
+  thr=0.1: P=0.639 R=1.000 F1=0.780 FA=0.564
+  thr=0.2: P=0.640 R=1.000 F1=0.780 FA=0.562
+  thr=0.3: P=0.640 R=1.000 F1=0.780 FA=0.562
+  thr=0.4: P=0.640 R=1.000 F1=0.781 FA=0.561
+  thr=0.5: P=0.649 R=1.000 F1=0.787 FA=0.540
+  thr=0.6: P=0.656 R=1.000 F1=0.792 FA=0.524
+  thr=0.7: P=0.663 R=1.000 F1=0.798 FA=0.507
+  thr=0.8: P=0.676 R=1.000 F1=0.807 FA=0.479
+  thr=0.9: P=0.702 R=1.000 F1=0.825 FA=0.425
+  BEST F1: thr=0.9 (P=0.7018 R=1.0 F1=0.8247)
+
+saved -> experiments/threshold_sweep.json

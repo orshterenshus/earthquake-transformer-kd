@@ -28,10 +28,22 @@ probability curves of the original EQTransformer **teacher** model.
 ## Repository Structure
 | Path | Description |
 |------|-------------|
-| `docs/` | Project book and presentation |
-| `notebooks/` | Experiments (baseline EQTransformer validation) |
-| `results/` | Experiment outputs and figures |
-| `requirements.txt` | Python dependencies |
+| `stage_b/` | Phase B: the distillation framework, trained models, results and findings |
+| `docs/` | Phase A project book and presentation |
+| `EQTransformer test run/` | Phase A baseline run of the original EQTransformer |
+
+## Phase B: results
+The submitted model (#055) has **60,659 parameters**, 6.16x fewer than the original, and is about
+1.7x faster on CPU. On regions it never saw in training (Chile, Switzerland, Italy, Japan) it detects
+99.5-100% of events. Its main weakness is distant (teleseismic) events: 74% detected at threshold 0.3,
+and 57% when the training was repeated.
+
+- Start here: [`stage_b/README.md`](stage_b/README.md)
+- Install and run the demo: [`stage_b/INSTALL.md`](stage_b/INSTALL.md)
+- Findings: [English](stage_b/FINDINGS.md) · [Hebrew](stage_b/FINDINGS_HE.md) · [how the research progressed (Hebrew)](stage_b/STORY_HE.md)
+- Submitted model: [`student_model.h5`](stage_b/experiments/flagship_shiftaug_scratch_500k/student_model.h5)
+- [Summary deck](stage_b/docs/project_summary_deck_he.pdf) · [explainer video](stage_b/docs/system_explainer_he.mp4) (Hebrew)
+- Live demo: https://eqt-live-6nkkumst7q-uc.a.run.app
 
 ## Baseline Experiment (Phase A)
 A validation run of the pretrained EQTransformer on 100 STEAD sample recordings:
@@ -43,5 +55,5 @@ A validation run of the pretrained EQTransformer on 100 STEAD sample recordings:
 Python · TensorFlow / Keras · EQTransformer · Google Colab · Git
 
 ## Status
-🚧 Phase A (research proposal). Compression and distillation experiments
-will be implemented in Phase B.
+Phase A and the Phase B framework, experiments and submitted model are complete.
+Open: repeating the ablations and the alpha sweep with shift augmentation.

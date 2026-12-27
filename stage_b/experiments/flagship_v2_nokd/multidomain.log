@@ -1,0 +1,121 @@
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+teacher 373,495 | student 60,659
+
+=== STEAD (USA (broadband)) ===
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+2026-07-18 09:22:35.819509: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 32.3,
+    "S_mae_ms": 143.5
+  },
+  "student": {
+    "detection_recall": 0.9984,
+    "P_mae_ms": 61.5,
+    "S_mae_ms": 143.0
+  }
+}
+
+=== Iquique (Chile) ===
+Loading SeisBench dataset 'Iquique' (downloads on first use)...
+  13,400 traces available -> 10 train / 10 val (seeded shuffle)
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 629.9,
+    "S_mae_ms": 926.3
+  },
+  "student": {
+    "detection_recall": 0.9539,
+    "P_mae_ms": 420.3,
+    "S_mae_ms": 700.8
+  }
+}
+
+=== ETHZ (Switzerland) ===
+Loading SeisBench dataset 'ETHZ' (downloads on first use)...
+  36,743 traces available -> 10 train / 10 val (seeded shuffle)
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 418.8,
+    "S_mae_ms": 199.8
+  },
+  "student": {
+    "detection_recall": 0.7845,
+    "P_mae_ms": 4224.6,
+    "S_mae_ms": 1083.1
+  }
+}
+
+=== GEOFON (Global) ===
+Loading SeisBench dataset 'GEOFON' (downloads on first use)...
+  275,274 traces available -> 10 train / 10 val (seeded shuffle)
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 10419.9,
+    "S_mae_ms": 248.0
+  },
+  "student": {
+    "detection_recall": 0.7333,
+    "P_mae_ms": 19895.9,
+    "S_mae_ms": 248.3
+  }
+}
+
+=== InstanceCounts (Italy) ===
+Loading SeisBench dataset 'InstanceCounts' (downloads on first use)...
+  1,159,249 traces available -> 10 train / 10 val (seeded shuffle)
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 853.8,
+    "S_mae_ms": 824.0
+  },
+  "student": {
+    "detection_recall": 0.8728,
+    "P_mae_ms": 1216.5,
+    "S_mae_ms": 1255.4
+  }
+}
+
+=== K-NET (Japan, unlabeled) ===
+K-NET: 942 complete records (of 942 groups) in E:\seisbench\knet_extracted\selecteddata\knet\ascii
+{
+  "domain": "Japan (strong-motion)",
+  "labeled": false,
+  "teacher": {
+    "detection_rate": 1.0,
+    "mean_peak_prob": 0.9998
+  },
+  "student": {
+    "detection_rate": 0.9925,
+    "mean_peak_prob": 0.9763
+  },
+  "agreement_mse": {
+    "det": 0.277037,
+    "P": 0.001712,
+    "S": 0.000469
+  }
+}
+
+=== CROSS-DOMAIN COMBINED (macro-avg over unseen labeled domains) ===
+{
+  "teacher": {
+    "P_mae_ms": 3080.6,
+    "S_mae_ms": 549.52,
+    "detection_recall": 1.0
+  },
+  "student": {
+    "P_mae_ms": 6439.33,
+    "S_mae_ms": 821.9,
+    "detection_recall": 0.84
+  }
+}
+
+Saved generalization table -> experiments/generalization_flagship_v2_nokd.json

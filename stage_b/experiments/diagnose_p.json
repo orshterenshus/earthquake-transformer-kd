@@ -1,0 +1,47 @@
+{
+  "label_width_samples": 23.0,
+  "teacher (corrected)": {
+    "P_within_100ms_pct": 97.2,
+    "median_signed_err_ms": 0.0,
+    "mean_signed_err_ms_good_picks": 2.2,
+    "bad_picks": 22,
+    "bad_early_pct": 40.9,
+    "bad_near_S_pct": 0.0,
+    "peak_height_median": 0.947,
+    "curve_width_median_samples": 21.0,
+    "agrees_with_teacher_peak_pct": 100.0
+  },
+  "#039 old teacher": {
+    "P_within_100ms_pct": 97.1,
+    "median_signed_err_ms": 0.0,
+    "mean_signed_err_ms_good_picks": 0.4,
+    "bad_picks": 23,
+    "bad_early_pct": 30.4,
+    "bad_near_S_pct": 0.0,
+    "peak_height_median": 0.984,
+    "curve_width_median_samples": 22.0,
+    "agrees_with_teacher_peak_pct": 98.2
+  },
+  "#046 corrected": {
+    "P_within_100ms_pct": 89.8,
+    "median_signed_err_ms": 0.0,
+    "mean_signed_err_ms_good_picks": 1.0,
+    "bad_picks": 82,
+    "bad_early_pct": 56.1,
+    "bad_near_S_pct": 0.0,
+    "peak_height_median": 0.937,
+    "curve_width_median_samples": 23.0,
+    "agrees_with_teacher_peak_pct": 88.0
+  },
+  "#047 corrected": {
+    "P_within_100ms_pct": 89.2,
+    "median_signed_err_ms": 0.0,
+    "mean_signed_err_ms_good_picks": -1.8,
+    "bad_picks": 86,
+    "bad_early_pct": 51.2,
+    "bad_near_S_pct": 0.0,
+    "peak_height_median": 0.954,
+    "curve_width_median_samples": 23.0,
+    "agrees_with_teacher_peak_pct": 88.1
+  }
+}

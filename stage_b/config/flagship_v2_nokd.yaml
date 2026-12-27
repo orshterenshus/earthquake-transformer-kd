@@ -1,0 +1,49 @@
+experiment_name: flagship_v2_nokd
+notes: 'Full-scale KD control: IDENTICAL to flagship_v2 (61K winner, STEAD 100K/20ep,
+  seed 42) but alpha=0.0 — no distillation, hard labels only. The v2-vs-this delta
+  is the definitive full-scale measurement of KD''s contribution on the final model.
+  Closes the screening-scale-only gap of #003-vs-#005.'
+teacher:
+  model_path: models/teacher/EqT_original_model.h5
+  repo_path: null
+student:
+  encoder:
+    filters:
+    - 8
+    - 16
+    - 16
+    - 32
+    kernels:
+    - 11
+    - 9
+    - 7
+    - 7
+  residual_blocks: 2
+  residual_filters: 32
+  residual_kernel: 3
+  bilstm_units: 16
+  attention_heads: 1
+  bottleneck_channels: 16
+  dropout: 0.1
+data:
+  dataset: STEAD
+  n_train: 100000
+  n_val: 10000
+  batch_size: 32
+  window: 6000
+  label_sigma: 10
+  seed: 42
+training:
+  epochs: 20
+  learning_rate: 0.001
+  alpha: 0.0
+  loss_weights:
+  - 0.02
+  - 0.4
+  - 0.58
+evaluation:
+  detection_threshold: 0.3
+  latency_batch: 100
+  latency_runs: 5
+output:
+  dir: experiments

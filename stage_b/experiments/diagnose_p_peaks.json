@@ -1,0 +1,34 @@
+{
+  "T teacher": {
+    "bad": 22,
+    "bad: curve at true P (median)": 0.443,
+    "bad: >=2 peaks pct": 36.4,
+    "all: >=2 peaks pct": 1.5,
+    "true P has a peak>=0.3 within 100ms pct": 99.1,
+    "bad: abs err ms median": 300.0
+  },
+  "#039": {
+    "bad": 23,
+    "bad: curve at true P (median)": 0.4,
+    "bad: >=2 peaks pct": 17.4,
+    "all: >=2 peaks pct": 1.4,
+    "true P has a peak>=0.3 within 100ms pct": 98.6,
+    "bad: abs err ms median": 290.0
+  },
+  "#046": {
+    "bad": 82,
+    "bad: curve at true P (median)": 0.387,
+    "bad: >=2 peaks pct": 2.4,
+    "all: >=2 peaks pct": 0.5,
+    "true P has a peak>=0.3 within 100ms pct": 96.4,
+    "bad: abs err ms median": 190.0
+  },
+  "#047": {
+    "bad": 86,
+    "bad: curve at true P (median)": 0.385,
+    "bad: >=2 peaks pct": 0.0,
+    "all: >=2 peaks pct": 0.0,
+    "true P has a peak>=0.3 within 100ms pct": 94.5,
+    "bad: abs err ms median": 200.0
+  }
+}

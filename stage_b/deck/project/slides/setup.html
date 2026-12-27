@@ -1,0 +1,12 @@
+<section id="setup">
+<p class="eyebrow">מה בנינו</p>
+<h2>מורה מוקפא, תלמיד קטן, והפסד שמשלב את שניהם</h2>
+<div class="cards">
+<div class="card"><h3>המורה</h3><p class="txt">EQTransformer המקורי (Mousavi et al., 2020), מוקפא. שלוש עקומות: זיהוי, P ו-S, על חלון של 60 שנ׳ × 3 ערוצים.</p></div>
+<div class="card"><h3>התלמיד</h3><p class="txt">אותו קלט ופלט, מוקטן: מקודד של 4 שלבים, 2 בלוקים שיוריים, BiLSTM של 16, ראש attention אחד.</p></div>
+<div class="card"><h3>הנתונים</h3><p class="txt">אימון רק על STEAD (ארה״ב). בדיקה על STEAD מופרד ועל צ׳ילה, שווייץ, גלובלי, איטליה ויפן.</p></div>
+<div class="card"><h3>ההפסד</h3><p class="txt">70% חיקוי עקומות המורה (MSE) + 30% תוויות אמת (BCE). משקלות ענפים 0.02 / 0.4 / 0.58.</p></div>
+</div>
+<p class="small">מסגרת מבוססת קונפיגורציה: כל ריצה נרשמת אוטומטית ביומן. 50 ריצות מתועדות. TensorFlow 2.10, RTX 3090, SeisBench.</p>
+<aside>להדגיש שהתוצר הוא גם מסגרת: kd_framework עם teacher, student, data, distiller, evaluate ו-logbook. כל ניסוי הוא קובץ yaml, וכל ריצה נכנסת אוטומטית ל-EXPERIMENT_LOG.md עם ארכיטקטורה, דיוק ויעילות.</aside>
+</section>

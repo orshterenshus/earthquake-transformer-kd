@@ -1,0 +1,51 @@
+{
+  "student_model": "experiments/pilot_shiftaug_100k/student_model.h5",
+  "det|0.3|teacher": {
+    "recall": 1.0,
+    "false_alarm": 0.5312
+  },
+  "det|0.3|student": {
+    "recall": 1.0,
+    "false_alarm": 0.0138
+  },
+  "det|0.5|teacher": {
+    "recall": 1.0,
+    "false_alarm": 0.5312
+  },
+  "det|0.5|student": {
+    "recall": 1.0,
+    "false_alarm": 0.0088
+  },
+  "P|S|0.3|teacher": {
+    "recall": 1.0,
+    "false_alarm": 0.5062
+  },
+  "P|S|0.3|student": {
+    "recall": 0.9988,
+    "false_alarm": 0.0037
+  },
+  "P|S|0.5|teacher": {
+    "recall": 1.0,
+    "false_alarm": 0.5038
+  },
+  "P|S|0.5|student": {
+    "recall": 0.9988,
+    "false_alarm": 0.0037
+  },
+  "P&S|0.3|teacher": {
+    "recall": 0.9463,
+    "false_alarm": 0.3
+  },
+  "P&S|0.3|student": {
+    "recall": 0.9587,
+    "false_alarm": 0.0013
+  },
+  "P&S|0.5|teacher": {
+    "recall": 0.9463,
+    "false_alarm": 0.2875
+  },
+  "P&S|0.5|student": {
+    "recall": 0.9587,
+    "false_alarm": 0.0013
+  }
+}

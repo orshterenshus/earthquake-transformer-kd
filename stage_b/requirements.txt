@@ -1,0 +1,25 @@
+# EQT-KD framework — Python dependencies
+# Tested on Python 3.9, Windows 11, NVIDIA RTX 3090.
+#
+# GPU note: TensorFlow 2.10 is the last version with native Windows GPU support.
+# For GPU, also install (via conda-forge, not pip): cudatoolkit=11.2 cudnn=8.1
+#     conda install -c conda-forge cudatoolkit=11.2 cudnn=8.1
+# NumPy must stay <1.24 for TF 2.10 compatibility.
+
+tensorflow==2.10.1
+numpy==1.23.5
+scipy==1.13.1
+pandas==2.3.3
+h5py==3.14.0
+matplotlib==3.9.4
+PyYAML==6.0.3
+obspy==1.4.2
+
+# Datasets (SeisBench). Version 0.8.0 works on Python 3.9 for reading the cache.
+# NOTE: on Windows, SeisBench's auto-downloader is broken (builds URLs with a
+# backslash). Download datasets with a Python 3.11 helper env + seisbench>=0.12
+# using seisbench.util.download_http directly into the cache, then read here.
+seisbench==0.8.0
+
+# Indirect (obspy -> sqlalchemy): 3.2.5 has no Python 3.9 Windows wheel and fails to build.
+greenlet==3.2.4

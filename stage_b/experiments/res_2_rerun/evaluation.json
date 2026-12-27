@@ -1,0 +1,31 @@
+{
+  "teacher": {
+    "parameters": 373495,
+    "file_mb": 4.85,
+    "batch_sec": 1.086,
+    "per_trace_ms": 10.86,
+    "detection_recall": 1.0,
+    "pick_mae_ms": {
+      "P": 44.5,
+      "S": 149.3
+    }
+  },
+  "student": {
+    "parameters": 84339,
+    "file_mb": 0.51,
+    "batch_sec": 0.1621,
+    "per_trace_ms": 1.621,
+    "detection_recall": 1.0,
+    "pick_mae_ms": {
+      "P": 46.4,
+      "S": 1069.8
+    }
+  },
+  "compression_ratio": 4.43,
+  "speedup": 6.7,
+  "teacher_student_agreement_mse": {
+    "det": 0.036747,
+    "P": 0.000361,
+    "S": 0.000275
+  }
+}

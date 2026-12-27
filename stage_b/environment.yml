@@ -1,0 +1,14 @@
+# Conda environment for the EQT-KD framework (tested: Windows 11, Python 3.9, RTX 3090).
+#   conda env create -f environment.yml
+#   conda activate eqt-kd
+# CPU-only machines: the same file works; TensorFlow falls back to CPU.
+name: eqt-kd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - cudatoolkit=11.2   # GPU only; harmless without an NVIDIA GPU
+  - cudnn=8.1          # GPU only
+  - pip
+  - pip:
+      - -r requirements.txt

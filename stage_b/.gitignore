@@ -1,0 +1,33 @@
+# --- Datasets (never commit — download via SeisBench) ---
+# STEAD/Iquique/ETHZ/GEOFON/INSTANCE live in the SeisBench cache (E:/D:/F: drives),
+# not in the repo. K-NET raw files too.
+*.hdf5
+*.mseed
+knet_raw/
+knet_extracted/
+datasets/
+
+# --- Large model / experiment artifacts ---
+# Keep the code + configs + logs; skip heavy per-run outputs.
+experiments/*/*.tflite
+experiments/*/figures/
+experiments/*/prediction_probabilities.hdf5
+
+# Keep these lightweight result files (do NOT ignore):
+#   experiments/*/evaluation.json, *.log, generalization_*.json, etc.
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*.bak
+_*.txt
+demo_output.png
+experiments/*/ckpt/

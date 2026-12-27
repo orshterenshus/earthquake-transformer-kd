@@ -1,0 +1,331 @@
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\seisbench\__init__.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+2026-12-17 15:53:56,352 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  1,265,657 traces available -> 500,000 train / 10,000 val (seeded shuffle)
+2026-12-17 15:53:58.138020: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-17 15:53:58.598208: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 21684 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3090, pci bus id: 0000:01:00.0, compute capability: 8.6
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_3 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_4 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\keras\initializers\initializers_v2.py:120: UserWarning: The initializer VarianceScaling is unseeded and being called multiple times, which will return identical values  each time (even if the initializer is unseeded). Please update your code to provide a seed to the initializer, or avoid using the same initalizer instance more than once.
+  warnings.warn(
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+2026-12-17 15:54:04.256982: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-12-17 15:54:05.333711: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:54:05.335773: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:54:05.336039: W tensorflow/stream_executor/gpu/asm_compiler.cc:80] Couldn't get ptxas version string: INTERNAL: Couldn't invoke ptxas.exe --version
+2026-12-17 15:54:05.338723: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-ba7c-7628-662d4b984bae1" "-o" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-ba7c-7628-662d4b984bdfc" "-arch=sm_86" "--warn-on-spills"'
+2026-12-17 15:54:05.339542: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] INTERNAL: Failed to launch ptxas
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-12-17 15:54:06.076267: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+teacher {"as_stored": {"P": {"median_ms": 0.0, "mae_ms": 22.1, "within_100ms_pct": 97.2, "within_500ms_pct": 98.9, "pred_on_round_100_pct": 93.4}, "S": {"median_ms": 35.0, "mae_ms": 83.8, "within_100ms_pct": 80.5, "within_500ms_pct": 98.0, "pred_on_round_100_pct": 1.0}}, "rolled": {"P": {"median_ms": 60.0, "mae_ms": 168.1, "within_100ms_pct": 64.6, "within_500ms_pct": 93.8, "pred_on_round_100_pct": 26.8}, "S": {"median_ms": 40.0, "mae_ms": 132.7, "within_100ms_pct": 80.2, "within_500ms_pct": 97.8, "pred_on_round_100_pct": 1.1}}}
+flagship_shiftaug_scratch_500k_rep2 {"as_stored": {"P": {"median_ms": 10.0, "mae_ms": 44.3, "within_100ms_pct": 90.5, "within_500ms_pct": 98.8, "pred_on_round_100_pct": 16.5}, "S": {"median_ms": 30.0, "mae_ms": 99.0, "within_100ms_pct": 80.4, "within_500ms_pct": 97.9, "pred_on_round_100_pct": 0.6}}, "rolled": {"P": {"median_ms": 20.0, "mae_ms": 43.3, "within_100ms_pct": 91.0, "within_500ms_pct": 99.0, "pred_on_round_100_pct": 1.1}, "S": {"median_ms": 30.0, "mae_ms": 96.3, "within_100ms_pct": 80.4, "within_500ms_pct": 98.0, "pred_on_round_100_pct": 0.9}}}
+flagship_shiftaug_scratch_500k {"as_stored": {"P": {"median_ms": 10.0, "mae_ms": 62.7, "within_100ms_pct": 90.6, "within_500ms_pct": 98.8, "pred_on_round_100_pct": 18.9}, "S": {"median_ms": 30.0, "mae_ms": 127.9, "within_100ms_pct": 79.9, "within_500ms_pct": 97.8, "pred_on_round_100_pct": 0.6}}, "rolled": {"P": {"median_ms": 20.0, "mae_ms": 44.3, "within_100ms_pct": 91.4, "within_500ms_pct": 99.0, "pred_on_round_100_pct": 1.2}, "S": {"median_ms": 30.0, "mae_ms": 100.7, "within_100ms_pct": 80.5, "within_500ms_pct": 98.0, "pred_on_round_100_pct": 1.0}}}
+labels 80.0 1.0
+saved -> experiments/shift_robustness_flagship_shiftaug_scratch_500k_rep2.json
+2026-12-17 15:54:34.095738: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-17 15:54:34.589600: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 21684 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3090, pci bus id: 0000:01:00.0, compute capability: 8.6
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_3 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_4 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\keras\initializers\initializers_v2.py:120: UserWarning: The initializer VarianceScaling is unseeded and being called multiple times, which will return identical values  each time (even if the initializer is unseeded). Please update your code to provide a seed to the initializer, or avoid using the same initalizer instance more than once.
+  warnings.warn(
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\seisbench\__init__.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+2026-12-17 15:54:45,309 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+2026-12-17 15:54:47.606925: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-12-17 15:54:48.451061: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:54:48.453119: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:54:48.453374: W tensorflow/stream_executor/gpu/asm_compiler.cc:80] Couldn't get ptxas version string: INTERNAL: Couldn't invoke ptxas.exe --version
+2026-12-17 15:54:48.457478: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-cc0-23508-662d4bc16a5fb" "-o" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-cc0-23508-662d4bc16ae0e" "-arch=sm_86" "--warn-on-spills"'
+2026-12-17 15:54:48.458269: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] INTERNAL: Failed to launch ptxas
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-12-17 15:54:49.366466: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+STEAD teacher {"detection_recall": 1.0, "P": {"n": 656, "median_ms": 0.0, "mae_ms": 27.7, "within_100ms_pct": 96.5, "within_500ms_pct": 98.2}, "S": {"n": 656, "median_ms": 40.0, "mae_ms": 145.8, "within_100ms_pct": 78.5, "within_500ms_pct": 96.3}}
+STEAD flagship_shiftaug_scratch_500k_rep2 {"detection_recall": 1.0, "P": {"n": 656, "median_ms": 10.0, "mae_ms": 46.8, "within_100ms_pct": 90.2, "within_500ms_pct": 98.3}, "S": {"n": 656, "median_ms": 30.0, "mae_ms": 133.1, "within_100ms_pct": 81.4, "within_500ms_pct": 95.7}}
+STEAD flagship_shiftaug_scratch_500k {"detection_recall": 1.0, "P": {"n": 656, "median_ms": 20.0, "mae_ms": 42.1, "within_100ms_pct": 91.3, "within_500ms_pct": 98.9}, "S": {"n": 656, "median_ms": 30.0, "mae_ms": 134.2, "within_100ms_pct": 79.4, "within_500ms_pct": 95.6}}
+Loading SeisBench dataset 'Iquique' (downloads on first use)...
+2026-12-17 15:55:00,814 | seisbench | WARNING | Check available storage and memory before downloading and general use of Iquique dataset. Dataset size: waveforms.hdf5 ~5Gb, metadata.csv ~2.6Mb
+2026-12-17 15:55:00,868 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  13,400 traces available -> 10 train / 10 val (seeded shuffle)
+Iquique teacher {"detection_recall": 1.0, "P": {"n": 795, "median_ms": 270.0, "mae_ms": 337.2, "within_100ms_pct": 21.0, "within_500ms_pct": 78.5}, "S": {"n": 673, "median_ms": 180.0, "mae_ms": 620.3, "within_100ms_pct": 29.7, "within_500ms_pct": 77.0}}
+Iquique flagship_shiftaug_scratch_500k_rep2 {"detection_recall": 1.0, "P": {"n": 795, "median_ms": 80.0, "mae_ms": 185.5, "within_100ms_pct": 61.4, "within_500ms_pct": 91.8}, "S": {"n": 673, "median_ms": 200.0, "mae_ms": 560.1, "within_100ms_pct": 29.4, "within_500ms_pct": 77.9}}
+Iquique flagship_shiftaug_scratch_500k {"detection_recall": 1.0, "P": {"n": 795, "median_ms": 80.0, "mae_ms": 202.8, "within_100ms_pct": 61.4, "within_500ms_pct": 92.5}, "S": {"n": 673, "median_ms": 210.0, "mae_ms": 583.9, "within_100ms_pct": 29.7, "within_500ms_pct": 75.9}}
+Loading SeisBench dataset 'ETHZ' (downloads on first use)...
+2026-12-17 15:55:14,156 | seisbench | WARNING | Check available storage and memory before downloading and general use of ETHZ dataset. Dataset size: waveforms.hdf5 ~22Gb, metadata.csv ~13Mb
+2026-12-17 15:55:14,298 | seisbench | WARNING | Data set contains mixed sampling rate, but no sampling rate was specified for the dataset.get_waveforms will return mixed sampling rate waveforms.
+2026-12-17 15:55:14,307 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  36,743 traces available -> 10 train / 10 val (seeded shuffle)
+ETHZ teacher {"detection_recall": 1.0, "P": {"n": 759, "median_ms": 180.0, "mae_ms": 446.7, "within_100ms_pct": 36.2, "within_500ms_pct": 91.3}, "S": {"n": 406, "median_ms": 40.0, "mae_ms": 779.6, "within_100ms_pct": 74.6, "within_500ms_pct": 94.6}}
+ETHZ flagship_shiftaug_scratch_500k_rep2 {"detection_recall": 0.9987, "P": {"n": 759, "median_ms": 20.0, "mae_ms": 163.1, "within_100ms_pct": 84.7, "within_500ms_pct": 97.2}, "S": {"n": 406, "median_ms": 40.0, "mae_ms": 567.1, "within_100ms_pct": 72.2, "within_500ms_pct": 93.6}}
+ETHZ flagship_shiftaug_scratch_500k {"detection_recall": 0.9987, "P": {"n": 759, "median_ms": 20.0, "mae_ms": 237.0, "within_100ms_pct": 85.4, "within_500ms_pct": 95.4}, "S": {"n": 406, "median_ms": 40.0, "mae_ms": 689.1, "within_100ms_pct": 72.2, "within_500ms_pct": 92.6}}
+Loading SeisBench dataset 'GEOFON' (downloads on first use)...
+2026-12-17 15:55:31,712 | seisbench | WARNING | Data set contains mixed sampling rate, but no sampling rate was specified for the dataset.get_waveforms will return mixed sampling rate waveforms.
+2026-12-17 15:55:31,798 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  275,274 traces available -> 10 train / 10 val (seeded shuffle)
+GEOFON teacher {"detection_recall": 1.0, "P": {"n": 798, "median_ms": 1755.0, "mae_ms": 5665.9, "within_100ms_pct": 5.0, "within_500ms_pct": 23.3}, "S": {"n": 9, "median_ms": 180.0, "mae_ms": 581.1, "within_100ms_pct": 33.3, "within_500ms_pct": 66.7}}
+GEOFON flagship_shiftaug_scratch_500k_rep2 {"detection_recall": 0.5714, "P": {"n": 798, "median_ms": 3320.0, "mae_ms": 16193.4, "within_100ms_pct": 6.4, "within_500ms_pct": 21.3}, "S": {"n": 9, "median_ms": 300.0, "mae_ms": 590.0, "within_100ms_pct": 11.1, "within_500ms_pct": 55.6}}
+GEOFON flagship_shiftaug_scratch_500k {"detection_recall": 0.7368, "P": {"n": 798, "median_ms": 2610.0, "mae_ms": 7758.9, "within_100ms_pct": 6.6, "within_500ms_pct": 20.6}, "S": {"n": 9, "median_ms": 290.0, "mae_ms": 591.1, "within_100ms_pct": 22.2, "within_500ms_pct": 55.6}}
+Loading SeisBench dataset 'InstanceCounts' (downloads on first use)...
+2026-12-17 15:55:55,929 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  1,159,249 traces available -> 10 train / 10 val (seeded shuffle)
+InstanceCounts teacher {"detection_recall": 0.9988, "P": {"n": 800, "median_ms": 230.0, "mae_ms": 889.0, "within_100ms_pct": 30.9, "within_500ms_pct": 81.4}, "S": {"n": 510, "median_ms": 90.0, "mae_ms": 1248.9, "within_100ms_pct": 53.9, "within_500ms_pct": 87.6}}
+InstanceCounts flagship_shiftaug_scratch_500k_rep2 {"detection_recall": 0.995, "P": {"n": 800, "median_ms": 40.0, "mae_ms": 511.3, "within_100ms_pct": 69.4, "within_500ms_pct": 86.0}, "S": {"n": 510, "median_ms": 100.0, "mae_ms": 925.7, "within_100ms_pct": 53.5, "within_500ms_pct": 87.1}}
+InstanceCounts flagship_shiftaug_scratch_500k {"detection_recall": 0.995, "P": {"n": 800, "median_ms": 40.0, "mae_ms": 756.1, "within_100ms_pct": 68.8, "within_500ms_pct": 86.0}, "S": {"n": 510, "median_ms": 100.0, "mae_ms": 1171.2, "within_100ms_pct": 52.0, "within_500ms_pct": 87.5}}
+saved -> experiments/crossdomain_flagship_shiftaug_scratch_500k_rep2.json
+2026-12-17 15:56:13.123925: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-17 15:56:13.546959: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 21684 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3090, pci bus id: 0000:01:00.0, compute capability: 8.6
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_3 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_4 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\keras\initializers\initializers_v2.py:120: UserWarning: The initializer VarianceScaling is unseeded and being called multiple times, which will return identical values  each time (even if the initializer is unseeded). Please update your code to provide a seed to the initializer, or avoid using the same initalizer instance more than once.
+  warnings.warn(
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\seisbench\__init__.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+2026-12-17 15:56:23,568 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+test set: 800 events + 800 noise traces
+2026-12-17 15:56:24.605010: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-12-17 15:56:25.399512: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:56:25.401488: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:56:25.401744: W tensorflow/stream_executor/gpu/asm_compiler.cc:80] Couldn't get ptxas version string: INTERNAL: Couldn't invoke ptxas.exe --version
+2026-12-17 15:56:25.405874: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-44a8-45152-662d4c1ddf6d0" "-o" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-44a8-45152-662d4c1ddfe39" "-arch=sm_86" "--warn-on-spills"'
+2026-12-17 15:56:25.406750: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] INTERNAL: Failed to launch ptxas
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-12-17 15:56:26.280071: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+
+teacher: {
+  "precision": 0.6531,
+  "recall": 1.0,
+  "f1": 0.7901,
+  "false_alarm_rate": 0.5312,
+  "P_mae_ms": 22.1,
+  "S_mae_ms": 83.8,
+  "P_within_100ms_pct": 97.2,
+  "P_within_500ms_pct": 98.9,
+  "S_within_100ms_pct": 80.5,
+  "S_within_500ms_pct": 98.0
+}
+
+student: {
+  "precision": 0.6557,
+  "recall": 1.0,
+  "f1": 0.7921,
+  "false_alarm_rate": 0.525,
+  "P_mae_ms": 44.3,
+  "S_mae_ms": 99.0,
+  "P_within_100ms_pct": 90.5,
+  "P_within_500ms_pct": 98.8,
+  "S_within_100ms_pct": 80.4,
+  "S_within_500ms_pct": 97.9
+}
+
+CPU latency benchmark (batch of 100)...
+  teacher: 13.32 ms/trace (CPU)
+  student: 7.22 ms/trace (CPU)
+
+saved -> experiments/accuracy_flagship_shiftaug_scratch_500k_rep2.json
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\seisbench\__init__.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+2026-12-17 15:57:09,872 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  1,265,657 traces available -> 500,000 train / 10,000 val (seeded shuffle)
+2026-12-17 15:57:10.061571: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-17 15:57:10.560539: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 21684 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3090, pci bus id: 0000:01:00.0, compute capability: 8.6
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_3 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_4 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\keras\initializers\initializers_v2.py:120: UserWarning: The initializer VarianceScaling is unseeded and being called multiple times, which will return identical values  each time (even if the initializer is unseeded). Please update your code to provide a seed to the initializer, or avoid using the same initalizer instance more than once.
+  warnings.warn(
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+2026-12-17 15:57:15.107200: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-12-17 15:57:15.823017: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:57:15.824987: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:57:15.825248: W tensorflow/stream_executor/gpu/asm_compiler.cc:80] Couldn't get ptxas version string: INTERNAL: Couldn't invoke ptxas.exe --version
+2026-12-17 15:57:15.829349: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-ad28-47084-662d4c4df5e03" "-o" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-ad28-47084-662d4c4df65f1" "-arch=sm_86" "--warn-on-spills"'
+2026-12-17 15:57:15.830123: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] INTERNAL: Failed to launch ptxas
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-12-17 15:57:16.498403: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+rule=det det_thr=0.3 teacher: {'recall': 1.0, 'false_alarm': 0.5312}
+rule=det det_thr=0.3 student: {'recall': 1.0, 'false_alarm': 0.525}
+rule=det det_thr=0.5 teacher: {'recall': 1.0, 'false_alarm': 0.5312}
+rule=det det_thr=0.5 student: {'recall': 1.0, 'false_alarm': 0.2825}
+rule=P|S det_thr=0.3 teacher: {'recall': 1.0, 'false_alarm': 0.5075}
+rule=P|S det_thr=0.3 student: {'recall': 0.9988, 'false_alarm': 0.0025}
+rule=P|S det_thr=0.5 teacher: {'recall': 1.0, 'false_alarm': 0.505}
+rule=P|S det_thr=0.5 student: {'recall': 0.9988, 'false_alarm': 0.0025}
+rule=P&S det_thr=0.3 teacher: {'recall': 0.9463, 'false_alarm': 0.3}
+rule=P&S det_thr=0.3 student: {'recall': 0.9663, 'false_alarm': 0.0013}
+rule=P&S det_thr=0.5 teacher: {'recall': 0.9463, 'false_alarm': 0.2875}
+rule=P&S det_thr=0.5 student: {'recall': 0.9663, 'false_alarm': 0.0013}
+saved -> experiments/eqt_style_detection_flagship_shiftaug_scratch_500k_rep2.json
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\seisbench\__init__.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+2026-12-17 15:57:51,959 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+2026-12-17 15:57:52.134585: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-17 15:57:52.560711: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 21684 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3090, pci bus id: 0000:01:00.0, compute capability: 8.6
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_3 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_4 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\keras\initializers\initializers_v2.py:120: UserWarning: The initializer VarianceScaling is unseeded and being called multiple times, which will return identical values  each time (even if the initializer is unseeded). Please update your code to provide a seed to the initializer, or avoid using the same initalizer instance more than once.
+  warnings.warn(
+2026-12-17 15:57:57.063771: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-12-17 15:57:57.712451: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:57:57.714488: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:57:57.714753: W tensorflow/stream_executor/gpu/asm_compiler.cc:80] Couldn't get ptxas version string: INTERNAL: Couldn't invoke ptxas.exe --version
+2026-12-17 15:57:57.718078: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-1624-45288-662d4c75e8c3a" "-o" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-1624-45288-662d4c75e8f86" "-arch=sm_86" "--warn-on-spills"'
+2026-12-17 15:57:57.718946: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] INTERNAL: Failed to launch ptxas
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-12-17 15:57:58.476013: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+
+=== student ===
+  thr=0.1: P=0.652 R=1.000 F1=0.789 FA=0.534
+  thr=0.2: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.3: P=0.656 R=1.000 F1=0.792 FA=0.525
+  thr=0.4: P=0.672 R=1.000 F1=0.804 FA=0.487
+  thr=0.5: P=0.774 R=1.000 F1=0.872 FA=0.292
+  thr=0.6: P=0.989 R=1.000 F1=0.994 FA=0.011
+  thr=0.7: P=0.994 R=1.000 F1=0.997 FA=0.006
+  thr=0.8: P=0.996 R=1.000 F1=0.998 FA=0.004
+  thr=0.9: P=0.996 R=0.999 F1=0.998 FA=0.004
+  BEST F1: thr=0.8 (P=0.9963 R=1.0 F1=0.9981)
+
+=== teacher ===
+  thr=0.1: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.2: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.3: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.4: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.5: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.6: P=0.654 R=1.000 F1=0.791 FA=0.529
+  thr=0.7: P=0.656 R=1.000 F1=0.792 FA=0.525
+  thr=0.8: P=0.660 R=1.000 F1=0.795 FA=0.515
+  thr=0.9: P=0.673 R=1.000 F1=0.804 FA=0.486
+  BEST F1: thr=0.9 (P=0.6728 R=1.0 F1=0.8044)
+
+saved -> experiments/threshold_sweep.json
+Loading models...
+2026-12-17 15:58:25.566730: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-17 15:58:26.040832: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 21684 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3090, pci bus id: 0000:01:00.0, compute capability: 8.6
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_1 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_2 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_3 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+WARNING:tensorflow:Layer lstm_4 will not use cuDNN kernels since it doesn't meet the criteria. It will use a generic GPU kernel as fallback when running on GPU.
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\keras\initializers\initializers_v2.py:120: UserWarning: The initializer VarianceScaling is unseeded and being called multiple times, which will return identical values  each time (even if the initializer is unseeded). Please update your code to provide a seed to the initializer, or avoid using the same initalizer instance more than once.
+  warnings.warn(
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+teacher 373,495 | student 60,659
+
+=== STEAD (in-domain) ===
+C:\Users\Or Shterenshus\.conda\envs\eqt\lib\site-packages\seisbench\__init__.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+2026-12-17 15:58:36,021 | seisbench | WARNING | Output component order not specified, defaulting to 'ZNE'.
+  1,265,657 traces available -> 500,000 train / 10,000 val (seeded shuffle)
+2026-12-17 15:58:36.955332: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-12-17 15:58:37.771774: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:58:37.773790: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-12-17 15:58:37.774051: W tensorflow/stream_executor/gpu/asm_compiler.cc:80] Couldn't get ptxas version string: INTERNAL: Couldn't invoke ptxas.exe --version
+2026-12-17 15:58:37.778283: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-900c-33996-662d4c9c1cddb" "-o" "C:\Users\ORSHTE~1\AppData\Local\Temp\/tempfile-DESKTOP-QR2HSDJ-900c-33996-662d4c9c1d6c1" "-arch=sm_86" "--warn-on-spills"'
+2026-12-17 15:58:37.779100: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] INTERNAL: Failed to launch ptxas
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-12-17 15:58:38.685771: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+teacher {'detection_recall': 1.0, 'P_mae_ms': 27.5, 'S_mae_ms': 139.2}
+student {'detection_recall': 1.0, 'P_mae_ms': 46.4, 'S_mae_ms': 132.2}
+
+=== K-NET (cross-domain) ===
+K-NET: 942 complete records (of 942 groups) in E:\seisbench\knet_extracted\selecteddata\knet\ascii
+teacher {'detection_rate': 1.0, 'mean_peak_prob': 0.9999}
+student {'detection_rate': 1.0, 'mean_peak_prob': 0.9962}
+
+=== 2x2 TABLE (saved to experiments/cross_domain_results.json) ===
+{
+  "stead": {
+    "teacher": {
+      "detection_recall": 1.0,
+      "P_mae_ms": 27.5,
+      "S_mae_ms": 139.2
+    },
+    "student": {
+      "detection_recall": 1.0,
+      "P_mae_ms": 46.4,
+      "S_mae_ms": 132.2
+    }
+  },
+  "knet": {
+    "teacher": {
+      "detection_rate": 1.0,
+      "mean_peak_prob": 0.9999
+    },
+    "student": {
+      "detection_rate": 1.0,
+      "mean_peak_prob": 0.9962
+    },
+    "agreement_mse": {
+      "det": 0.058109,
+      "P": 0.001878,
+      "S": 9.6e-05
+    }
+  },
+  "n_records": {
+    "stead": 900,
+    "knet": 900
+  }
+}

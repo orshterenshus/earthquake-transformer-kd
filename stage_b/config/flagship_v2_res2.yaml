@@ -1,0 +1,48 @@
+experiment_name: flagship_v2_res2
+notes: 'FINAL FLAGSHIP v2: win_res2 architecture (encoder_4 + attention + LSTM + res_2,
+  60.7K params, 6.16x compression) at 100K/20ep. Top screening candidate — validates
+  whether dropping a residual block beats the res_3 flagship at full scale.'
+teacher:
+  model_path: models/teacher/EqT_original_model.h5
+  repo_path: null
+student:
+  encoder:
+    filters:
+    - 8
+    - 16
+    - 16
+    - 32
+    kernels:
+    - 11
+    - 9
+    - 7
+    - 7
+  residual_blocks: 2
+  residual_filters: 32
+  residual_kernel: 3
+  bilstm_units: 16
+  attention_heads: 1
+  bottleneck_channels: 16
+  dropout: 0.1
+data:
+  dataset: STEAD
+  n_train: 100000
+  n_val: 10000
+  batch_size: 32
+  window: 6000
+  label_sigma: 10
+  seed: 42
+training:
+  epochs: 20
+  learning_rate: 0.001
+  alpha: 0.7
+  loss_weights:
+  - 0.02
+  - 0.4
+  - 0.58
+evaluation:
+  detection_threshold: 0.3
+  latency_batch: 100
+  latency_runs: 5
+output:
+  dir: experiments

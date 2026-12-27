@@ -1,0 +1,106 @@
+{
+  "label_P_on_round_100_pct": 80.0,
+  "rolled_label_P_on_round_100_pct": 1.0,
+  "teacher": {
+    "as_stored": {
+      "P": {
+        "median_ms": 0.0,
+        "mae_ms": 22.1,
+        "within_100ms_pct": 97.2,
+        "within_500ms_pct": 98.9,
+        "pred_on_round_100_pct": 93.4
+      },
+      "S": {
+        "median_ms": 35.0,
+        "mae_ms": 83.8,
+        "within_100ms_pct": 80.5,
+        "within_500ms_pct": 98.0,
+        "pred_on_round_100_pct": 1.0
+      }
+    },
+    "rolled": {
+      "P": {
+        "median_ms": 60.0,
+        "mae_ms": 166.9,
+        "within_100ms_pct": 64.8,
+        "within_500ms_pct": 93.9,
+        "pred_on_round_100_pct": 26.8
+      },
+      "S": {
+        "median_ms": 40.0,
+        "mae_ms": 132.7,
+        "within_100ms_pct": 80.2,
+        "within_500ms_pct": 97.8,
+        "pred_on_round_100_pct": 1.1
+      }
+    }
+  },
+  "flagship_shiftaug_500k": {
+    "as_stored": {
+      "P": {
+        "median_ms": 10.0,
+        "mae_ms": 22.4,
+        "within_100ms_pct": 96.8,
+        "within_500ms_pct": 99.4,
+        "pred_on_round_100_pct": 39.6
+      },
+      "S": {
+        "median_ms": 30.0,
+        "mae_ms": 96.7,
+        "within_100ms_pct": 79.9,
+        "within_500ms_pct": 97.6,
+        "pred_on_round_100_pct": 0.4
+      }
+    },
+    "rolled": {
+      "P": {
+        "median_ms": 20.0,
+        "mae_ms": 39.8,
+        "within_100ms_pct": 94.0,
+        "within_500ms_pct": 98.8,
+        "pred_on_round_100_pct": 1.5
+      },
+      "S": {
+        "median_ms": 30.0,
+        "mae_ms": 88.5,
+        "within_100ms_pct": 80.2,
+        "within_500ms_pct": 97.6,
+        "pred_on_round_100_pct": 0.8
+      }
+    }
+  },
+  "flagship_final_500k_finetune": {
+    "as_stored": {
+      "P": {
+        "median_ms": 0.0,
+        "mae_ms": 15.2,
+        "within_100ms_pct": 97.9,
+        "within_500ms_pct": 99.2,
+        "pred_on_round_100_pct": 85.8
+      },
+      "S": {
+        "median_ms": 30.0,
+        "mae_ms": 126.9,
+        "within_100ms_pct": 80.1,
+        "within_500ms_pct": 97.4,
+        "pred_on_round_100_pct": 0.9
+      }
+    },
+    "rolled": {
+      "P": {
+        "median_ms": 60.0,
+        "mae_ms": 530.7,
+        "within_100ms_pct": 66.4,
+        "within_500ms_pct": 93.5,
+        "pred_on_round_100_pct": 5.5
+      },
+      "S": {
+        "median_ms": 50.0,
+        "mae_ms": 135.0,
+        "within_100ms_pct": 77.1,
+        "within_500ms_pct": 96.6,
+        "pred_on_round_100_pct": 1.0
+      }
+    }
+  }
+}

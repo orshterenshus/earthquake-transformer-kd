@@ -1,0 +1,410 @@
+{
+  "GEOFON": {
+    "n_events": 798,
+    "recall_by_threshold": {
+      "teacher": {
+        "0.05": 1.0,
+        "0.1": 1.0,
+        "0.2": 1.0,
+        "0.3": 1.0,
+        "0.5": 0.93
+      },
+      "#055": {
+        "0.05": 1.0,
+        "0.1": 0.995,
+        "0.2": 0.921,
+        "0.3": 0.737,
+        "0.5": 0.289
+      },
+      "#050": {
+        "0.05": 1.0,
+        "0.1": 0.999,
+        "0.2": 0.991,
+        "0.3": 0.955,
+        "0.5": 0.694
+      }
+    },
+    "median_peak_prob": {
+      "teacher": 0.956,
+      "#055": 0.399,
+      "#050": 0.53
+    },
+    "#055_misses": 210,
+    "#055_misses_caught_by_#050": 206,
+    "feature_medians_hit_vs_miss": {
+      "magnitude": {
+        "hit": 5.29,
+        "miss": 5.67
+      },
+      "depth_km": {
+        "hit": 26.78,
+        "miss": 21.0
+      },
+      "distance_km": {
+        "hit": 5521.97,
+        "miss": 7609.67
+      },
+      "snr_db": {
+        "hit": 3.12,
+        "miss": 2.45
+      },
+      "p_position_s": {
+        "hit": 6.99,
+        "miss": 6.71
+      },
+      "has_s_in_window": {
+        "hit": 0.0,
+        "miss": 0.0
+      }
+    },
+    "recall_by_bin": {
+      "magnitude": {
+        "teacher": [
+          {
+            "magnitude": "0-4",
+            "n": 28,
+            "recall": 1.0
+          },
+          {
+            "magnitude": "4-5",
+            "n": 219,
+            "recall": 1.0
+          },
+          {
+            "magnitude": "5-6",
+            "n": 341,
+            "recall": 1.0
+          },
+          {
+            "magnitude": "6-10",
+            "n": 207,
+            "recall": 1.0
+          }
+        ],
+        "#055": [
+          {
+            "magnitude": "0-4",
+            "n": 28,
+            "recall": 0.964
+          },
+          {
+            "magnitude": "4-5",
+            "n": 219,
+            "recall": 0.744
+          },
+          {
+            "magnitude": "5-6",
+            "n": 341,
+            "recall": 0.777
+          },
+          {
+            "magnitude": "6-10",
+            "n": 207,
+            "recall": 0.628
+          }
+        ],
+        "#050": [
+          {
+            "magnitude": "0-4",
+            "n": 28,
+            "recall": 0.964
+          },
+          {
+            "magnitude": "4-5",
+            "n": 219,
+            "recall": 0.941
+          },
+          {
+            "magnitude": "5-6",
+            "n": 341,
+            "recall": 0.956
+          },
+          {
+            "magnitude": "6-10",
+            "n": 207,
+            "recall": 0.966
+          }
+        ]
+      },
+      "distance_km": {
+        "teacher": [
+          {
+            "distance_km": "0-1000",
+            "n": 64,
+            "recall": 1.0
+          },
+          {
+            "distance_km": "1000-3000",
+            "n": 108,
+            "recall": 1.0
+          },
+          {
+            "distance_km": "3000-6000",
+            "n": 216,
+            "recall": 1.0
+          },
+          {
+            "distance_km": "6000-20000",
+            "n": 393,
+            "recall": 1.0
+          }
+        ],
+        "#055": [
+          {
+            "distance_km": "0-1000",
+            "n": 64,
+            "recall": 0.984
+          },
+          {
+            "distance_km": "1000-3000",
+            "n": 108,
+            "recall": 0.852
+          },
+          {
+            "distance_km": "3000-6000",
+            "n": 216,
+            "recall": 0.745
+          },
+          {
+            "distance_km": "6000-20000",
+            "n": 393,
+            "recall": 0.656
+          }
+        ],
+        "#050": [
+          {
+            "distance_km": "0-1000",
+            "n": 64,
+            "recall": 1.0
+          },
+          {
+            "distance_km": "1000-3000",
+            "n": 108,
+            "recall": 0.972
+          },
+          {
+            "distance_km": "3000-6000",
+            "n": 216,
+            "recall": 0.954
+          },
+          {
+            "distance_km": "6000-20000",
+            "n": 393,
+            "recall": 0.941
+          }
+        ]
+      },
+      "snr_db": {
+        "teacher": [
+          {
+            "snr_db": "-50-3",
+            "n": 409,
+            "recall": 1.0
+          },
+          {
+            "snr_db": "3-6",
+            "n": 134,
+            "recall": 1.0
+          },
+          {
+            "snr_db": "6-10",
+            "n": 99,
+            "recall": 1.0
+          },
+          {
+            "snr_db": "10-20",
+            "n": 105,
+            "recall": 1.0
+          },
+          {
+            "snr_db": "20-100",
+            "n": 51,
+            "recall": 1.0
+          }
+        ],
+        "#055": [
+          {
+            "snr_db": "-50-3",
+            "n": 409,
+            "recall": 0.714
+          },
+          {
+            "snr_db": "3-6",
+            "n": 134,
+            "recall": 0.739
+          },
+          {
+            "snr_db": "6-10",
+            "n": 99,
+            "recall": 0.828
+          },
+          {
+            "snr_db": "10-20",
+            "n": 105,
+            "recall": 0.714
+          },
+          {
+            "snr_db": "20-100",
+            "n": 51,
+            "recall": 0.784
+          }
+        ],
+        "#050": [
+          {
+            "snr_db": "-50-3",
+            "n": 409,
+            "recall": 0.951
+          },
+          {
+            "snr_db": "3-6",
+            "n": 134,
+            "recall": 0.925
+          },
+          {
+            "snr_db": "6-10",
+            "n": 99,
+            "recall": 0.97
+          },
+          {
+            "snr_db": "10-20",
+            "n": 105,
+            "recall": 0.981
+          },
+          {
+            "snr_db": "20-100",
+            "n": 51,
+            "recall": 0.98
+          }
+        ]
+      },
+      "p_position_s": {
+        "teacher": [
+          {
+            "p_position_s": "5-10",
+            "n": 796,
+            "recall": 1.0
+          },
+          {
+            "p_position_s": "30-60",
+            "n": 2,
+            "recall": 1.0
+          }
+        ],
+        "#055": [
+          {
+            "p_position_s": "5-10",
+            "n": 796,
+            "recall": 0.736
+          },
+          {
+            "p_position_s": "30-60",
+            "n": 2,
+            "recall": 1.0
+          }
+        ],
+        "#050": [
+          {
+            "p_position_s": "5-10",
+            "n": 796,
+            "recall": 0.955
+          },
+          {
+            "p_position_s": "30-60",
+            "n": 2,
+            "recall": 1.0
+          }
+        ]
+      }
+    }
+  },
+  "STEAD_S": {
+    "n_with_s": 656,
+    "n_error_over_500ms": {
+      "teacher": 24,
+      "#055": 29,
+      "#050": 28
+    },
+    "mae_ms": {
+      "teacher": 145.8,
+      "#055": 134.2,
+      "#050": 137.1
+    },
+    "mae_ms_without_over_500ms": {
+      "teacher": 68.8,
+      "#055": 63.4,
+      "#050": 64.4
+    },
+    "share_of_total_error_from_over_500ms": {
+      "teacher": 0.545,
+      "#055": 0.548,
+      "#050": 0.55
+    },
+    "#055_big_also_big_for_teacher": 22,
+    "median_distance_km": {
+      "#055_big": 84.7,
+      "#055_ok": 40.7
+    },
+    "median_magnitude": {
+      "#055_big": 3.0,
+      "#055_ok": 1.4
+    },
+    "median_snr_db": {
+      "#055_big": 17.5,
+      "#055_ok": 18.7
+    },
+    "#055_big_by_distance": [
+      {
+        "distance_km": "0-20",
+        "n": 171,
+        "recall": 0.012
+      },
+      {
+        "distance_km": "20-50",
+        "n": 192,
+        "recall": 0.016
+      },
+      {
+        "distance_km": "50-100",
+        "n": 209,
+        "recall": 0.053
+      },
+      {
+        "distance_km": "100-200",
+        "n": 62,
+        "recall": 0.161
+      },
+      {
+        "distance_km": "200-400",
+        "n": 22,
+        "recall": 0.136
+      }
+    ],
+    "teacher_big_by_distance": [
+      {
+        "distance_km": "0-20",
+        "n": 171,
+        "recall": 0.012
+      },
+      {
+        "distance_km": "20-50",
+        "n": 192,
+        "recall": 0.016
+      },
+      {
+        "distance_km": "50-100",
+        "n": 209,
+        "recall": 0.029
+      },
+      {
+        "distance_km": "100-200",
+        "n": 62,
+        "recall": 0.161
+      },
+      {
+        "distance_km": "200-400",
+        "n": 22,
+        "recall": 0.136
+      }
+    ]
+  }
+}

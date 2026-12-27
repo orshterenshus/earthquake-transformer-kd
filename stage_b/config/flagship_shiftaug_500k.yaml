@@ -1,0 +1,43 @@
+experiment_name: flagship_shiftaug_500k
+notes: 'New recipe at full scale, fine-tuned from #050 on 500K for 4 epochs (pilots #051, #052): (1) shift
+  augmentation (roll, p=0.8) so P cannot be picked from STEAD''s round-position prior,
+  (2) P branch leans on labels (alpha [0.7, 0.3, 0.7]) because the teacher itself snaps P
+  to round positions, (3) on noise traces only the P and S branches learn from labels alone; detection keeps the teacher (pilot A gated all three and lost cross-domain detection: GEOFON 95% -> 14%), (4) cosine LR 3e-4 -> 1e-5.
+  Judged on rolled held-out STEAD and window-corrected cross-domain data.'
+teacher:
+  model_path: models/teacher/EqT_original_model.h5
+  repo_path: null
+student:
+  encoder:
+    filters: [8, 16, 16, 32]
+    kernels: [11, 9, 7, 7]
+  residual_blocks: 2
+  residual_filters: 32
+  residual_kernel: 3
+  bilstm_units: 16
+  attention_heads: 1
+  bottleneck_channels: 16
+  dropout: 0.1
+data:
+  dataset: STEAD
+  n_train: 500000
+  n_val: 10000
+  batch_size: 32
+  window: 6000
+  label_sigma: 10
+  seed: 42
+  augment_shift: 0.8
+training:
+  init_from: experiments/flagship_final_500k_finetune/student_model.h5
+  epochs: 4
+  learning_rate: 0.0003
+  lr_end: 0.00001
+  alpha: [0.7, 0.3, 0.7]
+  noise_labels_only: [false, true, true]
+  loss_weights: [0.02, 0.4, 0.58]
+evaluation:
+  detection_threshold: 0.3
+  latency_batch: 100
+  latency_runs: 5
+output:
+  dir: experiments

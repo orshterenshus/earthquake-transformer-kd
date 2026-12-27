@@ -1,0 +1,52 @@
+Loading models...
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+teacher 373,495 | student 60,659
+
+=== STEAD (in-domain) ===
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 100,000 train / 10,000 val (seeded shuffle)
+2026-07-17 16:13:00.299375: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+teacher {'detection_recall': 1.0, 'P_mae_ms': 22.3, 'S_mae_ms': 173.2}
+student {'detection_recall': 1.0, 'P_mae_ms': 21.9, 'S_mae_ms': 144.9}
+
+=== K-NET (cross-domain) ===
+K-NET: 942 complete records (of 942 groups) in E:\seisbench\knet_extracted\selecteddata\knet\ascii
+teacher {'detection_rate': 1.0, 'mean_peak_prob': 0.9999}
+student {'detection_rate': 1.0, 'mean_peak_prob': 0.9897}
+
+=== 2x2 TABLE (saved to experiments/cross_domain_results.json) ===
+{
+  "stead": {
+    "teacher": {
+      "detection_recall": 1.0,
+      "P_mae_ms": 22.3,
+      "S_mae_ms": 173.2
+    },
+    "student": {
+      "detection_recall": 1.0,
+      "P_mae_ms": 21.9,
+      "S_mae_ms": 144.9
+    }
+  },
+  "knet": {
+    "teacher": {
+      "detection_rate": 1.0,
+      "mean_peak_prob": 0.9999
+    },
+    "student": {
+      "detection_rate": 1.0,
+      "mean_peak_prob": 0.9897
+    },
+    "agreement_mse": {
+      "det": 0.068262,
+      "P": 0.001112,
+      "S": 0.000298
+    }
+  },
+  "n_records": {
+    "stead": 900,
+    "knet": 900
+  }
+}

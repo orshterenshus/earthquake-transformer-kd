@@ -1,0 +1,52 @@
+{
+  "teacher_legacy (ZNE, stochastic) [#001-#045]": {
+    "recall@0.3": 1.0,
+    "false_alarm@0.3": 0.5288,
+    "false_alarm@0.5": 0.5162,
+    "false_alarm@0.9": 0.3825,
+    "P_mae_ms": 64.7,
+    "S_mae_ms": 163.4,
+    "P_within_100ms_pct": 95.5,
+    "S_within_100ms_pct": 67.5
+  },
+  "teacher ZNE, deterministic": {
+    "recall@0.3": 1.0,
+    "false_alarm@0.3": 0.5312,
+    "false_alarm@0.5": 0.5238,
+    "false_alarm@0.9": 0.4125,
+    "P_mae_ms": 35.8,
+    "S_mae_ms": 162.4,
+    "P_within_100ms_pct": 96.6,
+    "S_within_100ms_pct": 67.9
+  },
+  "teacher ENZ, stochastic": {
+    "recall@0.3": 1.0,
+    "false_alarm@0.3": 0.5312,
+    "false_alarm@0.5": 0.5288,
+    "false_alarm@0.9": 0.4437,
+    "P_mae_ms": 21.2,
+    "S_mae_ms": 94.0,
+    "P_within_100ms_pct": 97.5,
+    "S_within_100ms_pct": 79.1
+  },
+  "teacher_fixed (ENZ, deterministic)": {
+    "recall@0.3": 1.0,
+    "false_alarm@0.3": 0.5312,
+    "false_alarm@0.5": 0.5312,
+    "false_alarm@0.9": 0.4838,
+    "P_mae_ms": 22.1,
+    "S_mae_ms": 83.8,
+    "P_within_100ms_pct": 97.2,
+    "S_within_100ms_pct": 80.6
+  },
+  "student (flagship_final_500k)": {
+    "recall@0.3": 1.0,
+    "false_alarm@0.3": 0.455,
+    "false_alarm@0.5": 0.0725,
+    "false_alarm@0.9": 0.0013,
+    "P_mae_ms": 22.3,
+    "S_mae_ms": 95.1,
+    "P_within_100ms_pct": 97.4,
+    "S_within_100ms_pct": 80.2
+  }
+}

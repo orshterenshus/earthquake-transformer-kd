@@ -1,0 +1,72 @@
+{
+  "label_P_on_round_100_pct": 80.0,
+  "rolled_label_P_on_round_100_pct": 1.0,
+  "teacher": {
+    "as_stored": {
+      "P": {
+        "median_ms": 0.0,
+        "mae_ms": 22.1,
+        "within_100ms_pct": 97.2,
+        "within_500ms_pct": 98.9,
+        "pred_on_round_100_pct": 93.4
+      },
+      "S": {
+        "median_ms": 35.0,
+        "mae_ms": 83.8,
+        "within_100ms_pct": 80.5,
+        "within_500ms_pct": 98.0,
+        "pred_on_round_100_pct": 1.0
+      }
+    },
+    "rolled": {
+      "P": {
+        "median_ms": 60.0,
+        "mae_ms": 168.1,
+        "within_100ms_pct": 64.6,
+        "within_500ms_pct": 93.8,
+        "pred_on_round_100_pct": 26.8
+      },
+      "S": {
+        "median_ms": 40.0,
+        "mae_ms": 132.7,
+        "within_100ms_pct": 80.2,
+        "within_500ms_pct": 97.8,
+        "pred_on_round_100_pct": 1.1
+      }
+    }
+  },
+  "pilot_shiftaug_c_100k": {
+    "as_stored": {
+      "P": {
+        "median_ms": 0.0,
+        "mae_ms": 30.1,
+        "within_100ms_pct": 96.0,
+        "within_500ms_pct": 98.9,
+        "pred_on_round_100_pct": 54.4
+      },
+      "S": {
+        "median_ms": 30.0,
+        "mae_ms": 97.4,
+        "within_100ms_pct": 80.4,
+        "within_500ms_pct": 97.5,
+        "pred_on_round_100_pct": 1.0
+      }
+    },
+    "rolled": {
+      "P": {
+        "median_ms": 20.0,
+        "mae_ms": 49.2,
+        "within_100ms_pct": 89.9,
+        "within_500ms_pct": 98.9,
+        "pred_on_round_100_pct": 2.8
+      },
+      "S": {
+        "median_ms": 30.0,
+        "mae_ms": 98.3,
+        "within_100ms_pct": 80.1,
+        "within_500ms_pct": 97.6,
+        "pred_on_round_100_pct": 1.1
+      }
+    }
+  }
+}

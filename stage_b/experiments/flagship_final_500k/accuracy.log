@@ -1,0 +1,39 @@
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+test set: 800 events + 800 noise traces
+2026-07-19 10:21:41.440120: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+
+teacher: {
+  "precision": 0.6395,
+  "recall": 1.0,
+  "f1": 0.7801,
+  "false_alarm_rate": 0.5637,
+  "P_mae_ms": 23.8,
+  "S_mae_ms": 169.4,
+  "P_within_100ms_pct": 96.4,
+  "P_within_500ms_pct": 98.6,
+  "S_within_100ms_pct": 68.5,
+  "S_within_500ms_pct": 94.4
+}
+
+student: {
+  "precision": 0.6757,
+  "recall": 1.0,
+  "f1": 0.8065,
+  "false_alarm_rate": 0.48,
+  "P_mae_ms": 27.0,
+  "S_mae_ms": 85.6,
+  "P_within_100ms_pct": 96.8,
+  "P_within_500ms_pct": 98.9,
+  "S_within_100ms_pct": 81.4,
+  "S_within_500ms_pct": 96.9
+}
+
+CPU latency benchmark (batch of 100)...
+  teacher: 18.64 ms/trace (CPU)
+  student: 10.73 ms/trace (CPU)
+
+saved -> experiments/accuracy_flagship_final_500k.json

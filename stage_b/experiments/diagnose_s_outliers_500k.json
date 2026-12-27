@@ -1,0 +1,32 @@
+{
+  "T teacher": {
+    "n": 800,
+    "mae": 83.8,
+    "median": 35.0,
+    "within100": 80.5,
+    "n_over_1s": 1,
+    "n_over_3s": 0,
+    "mae_excl_over_1s": 81.7,
+    "sum_err_from_over_1s_pct": 2.6
+  },
+  "#044 old teacher": {
+    "n": 800,
+    "mae": 95.1,
+    "median": 40.0,
+    "within100": 80.2,
+    "n_over_1s": 3,
+    "n_over_3s": 1,
+    "mae_excl_over_1s": 80.9,
+    "sum_err_from_over_1s_pct": 15.3
+  },
+  "#049 corrected": {
+    "n": 800,
+    "mae": 149.6,
+    "median": 30.0,
+    "within100": 79.9,
+    "n_over_1s": 11,
+    "n_over_3s": 4,
+    "mae_excl_over_1s": 78.0,
+    "sum_err_from_over_1s_pct": 48.5
+  }
+}

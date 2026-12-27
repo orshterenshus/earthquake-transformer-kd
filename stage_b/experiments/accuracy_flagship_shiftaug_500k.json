@@ -1,0 +1,32 @@
+{
+  "student_model": "experiments/flagship_shiftaug_500k/student_model.h5",
+  "n_events": 800,
+  "n_noise": 800,
+  "det_threshold": 0.3,
+  "teacher": {
+    "precision": 0.6531,
+    "recall": 1.0,
+    "f1": 0.7901,
+    "false_alarm_rate": 0.5312,
+    "P_mae_ms": 22.1,
+    "S_mae_ms": 83.8,
+    "P_within_100ms_pct": 97.2,
+    "P_within_500ms_pct": 98.9,
+    "S_within_100ms_pct": 80.5,
+    "S_within_500ms_pct": 98.0,
+    "cpu_ms_per_trace": 12.45
+  },
+  "student": {
+    "precision": 0.6563,
+    "recall": 1.0,
+    "f1": 0.7925,
+    "false_alarm_rate": 0.5238,
+    "P_mae_ms": 22.4,
+    "S_mae_ms": 96.7,
+    "P_within_100ms_pct": 96.8,
+    "P_within_500ms_pct": 99.4,
+    "S_within_100ms_pct": 79.9,
+    "S_within_500ms_pct": 97.6,
+    "cpu_ms_per_trace": 7.34
+  }
+}

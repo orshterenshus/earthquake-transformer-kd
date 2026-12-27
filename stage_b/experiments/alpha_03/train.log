@@ -1,0 +1,179 @@
+=== 1/4 Loading teacher ===
+teacher parameters: 373,495 (frozen)
+=== 2/4 Building student ===
+student parameters: 90,803 (4.1x smaller)
+=== 3/4 Loading data ===
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 20,000 train / 2,000 val (seeded shuffle)
+=== 4/4 KD training ===
+KD training: 10 epochs x 625 steps (batch 32, alpha=0.3)
+2026-07-15 22:55:39.069166: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+  epoch 1/10 step 50/625 loss=0.07802
+  epoch 1/10 step 100/625 loss=0.04563
+  epoch 1/10 step 150/625 loss=0.03395
+  epoch 1/10 step 200/625 loss=0.02793
+  epoch 1/10 step 250/625 loss=0.02414
+  epoch 1/10 step 300/625 loss=0.02153
+  epoch 1/10 step 350/625 loss=0.01966
+  epoch 1/10 step 400/625 loss=0.01823
+  epoch 1/10 step 450/625 loss=0.01712
+  epoch 1/10 step 500/625 loss=0.01616
+  epoch 1/10 step 550/625 loss=0.01537
+  epoch 1/10 step 600/625 loss=0.01470
+epoch 1/10  loss=0.01441 (kd=0.00569 hard=0.01814) [307s]
+  epoch 2/10 step 50/625 loss=0.00707
+  epoch 2/10 step 100/625 loss=0.00704
+  epoch 2/10 step 150/625 loss=0.00707
+  epoch 2/10 step 200/625 loss=0.00708
+  epoch 2/10 step 250/625 loss=0.00703
+  epoch 2/10 step 300/625 loss=0.00699
+  epoch 2/10 step 350/625 loss=0.00697
+  epoch 2/10 step 400/625 loss=0.00696
+  epoch 2/10 step 450/625 loss=0.00693
+  epoch 2/10 step 500/625 loss=0.00691
+  epoch 2/10 step 550/625 loss=0.00689
+  epoch 2/10 step 600/625 loss=0.00685
+epoch 2/10  loss=0.00684 (kd=0.00350 hard=0.00827) [217s]
+  epoch 3/10 step 50/625 loss=0.00636
+  epoch 3/10 step 100/625 loss=0.00650
+  epoch 3/10 step 150/625 loss=0.00646
+  epoch 3/10 step 200/625 loss=0.00642
+  epoch 3/10 step 250/625 loss=0.00641
+  epoch 3/10 step 300/625 loss=0.00641
+  epoch 3/10 step 350/625 loss=0.00641
+  epoch 3/10 step 400/625 loss=0.00638
+  epoch 3/10 step 450/625 loss=0.00637
+  epoch 3/10 step 500/625 loss=0.00636
+  epoch 3/10 step 550/625 loss=0.00636
+  epoch 3/10 step 600/625 loss=0.00636
+epoch 3/10  loss=0.00634 (kd=0.00344 hard=0.00759) [218s]
+  epoch 4/10 step 50/625 loss=0.00623
+  epoch 4/10 step 100/625 loss=0.00617
+  epoch 4/10 step 150/625 loss=0.00614
+  epoch 4/10 step 200/625 loss=0.00612
+  epoch 4/10 step 250/625 loss=0.00616
+  epoch 4/10 step 300/625 loss=0.00613
+  epoch 4/10 step 350/625 loss=0.00611
+  epoch 4/10 step 400/625 loss=0.00613
+  epoch 4/10 step 450/625 loss=0.00611
+  epoch 4/10 step 500/625 loss=0.00610
+  epoch 4/10 step 550/625 loss=0.00608
+  epoch 4/10 step 600/625 loss=0.00607
+epoch 4/10  loss=0.00607 (kd=0.00338 hard=0.00722) [218s]
+  epoch 5/10 step 50/625 loss=0.00594
+  epoch 5/10 step 100/625 loss=0.00597
+  epoch 5/10 step 150/625 loss=0.00596
+  epoch 5/10 step 200/625 loss=0.00596
+  epoch 5/10 step 250/625 loss=0.00595
+  epoch 5/10 step 300/625 loss=0.00594
+  epoch 5/10 step 350/625 loss=0.00594
+  epoch 5/10 step 400/625 loss=0.00593
+  epoch 5/10 step 450/625 loss=0.00593
+  epoch 5/10 step 500/625 loss=0.00591
+  epoch 5/10 step 550/625 loss=0.00590
+  epoch 5/10 step 600/625 loss=0.00589
+epoch 5/10  loss=0.00589 (kd=0.00333 hard=0.00698) [219s]
+  epoch 6/10 step 50/625 loss=0.00573
+  epoch 6/10 step 100/625 loss=0.00565
+  epoch 6/10 step 150/625 loss=0.00571
+  epoch 6/10 step 200/625 loss=0.00571
+  epoch 6/10 step 250/625 loss=0.00571
+  epoch 6/10 step 300/625 loss=0.00570
+  epoch 6/10 step 350/625 loss=0.00572
+  epoch 6/10 step 400/625 loss=0.00572
+  epoch 6/10 step 450/625 loss=0.00572
+  epoch 6/10 step 500/625 loss=0.00571
+  epoch 6/10 step 550/625 loss=0.00570
+  epoch 6/10 step 600/625 loss=0.00570
+epoch 6/10  loss=0.00570 (kd=0.00326 hard=0.00674) [217s]
+  epoch 7/10 step 50/625 loss=0.00562
+  epoch 7/10 step 100/625 loss=0.00559
+  epoch 7/10 step 150/625 loss=0.00562
+  epoch 7/10 step 200/625 loss=0.00562
+  epoch 7/10 step 250/625 loss=0.00562
+  epoch 7/10 step 300/625 loss=0.00560
+  epoch 7/10 step 350/625 loss=0.00559
+  epoch 7/10 step 400/625 loss=0.00558
+  epoch 7/10 step 450/625 loss=0.00558
+  epoch 7/10 step 500/625 loss=0.00558
+  epoch 7/10 step 550/625 loss=0.00555
+  epoch 7/10 step 600/625 loss=0.00554
+epoch 7/10  loss=0.00553 (kd=0.00320 hard=0.00653) [218s]
+  epoch 8/10 step 50/625 loss=0.00544
+  epoch 8/10 step 100/625 loss=0.00550
+  epoch 8/10 step 150/625 loss=0.00546
+  epoch 8/10 step 200/625 loss=0.00542
+  epoch 8/10 step 250/625 loss=0.00544
+  epoch 8/10 step 300/625 loss=0.00540
+  epoch 8/10 step 350/625 loss=0.00538
+  epoch 8/10 step 400/625 loss=0.00539
+  epoch 8/10 step 450/625 loss=0.00538
+  epoch 8/10 step 500/625 loss=0.00537
+  epoch 8/10 step 550/625 loss=0.00535
+  epoch 8/10 step 600/625 loss=0.00533
+epoch 8/10  loss=0.00534 (kd=0.00313 hard=0.00628) [219s]
+  epoch 9/10 step 50/625 loss=0.00531
+  epoch 9/10 step 100/625 loss=0.00528
+  epoch 9/10 step 150/625 loss=0.00524
+  epoch 9/10 step 200/625 loss=0.00524
+  epoch 9/10 step 250/625 loss=0.00523
+  epoch 9/10 step 300/625 loss=0.00522
+  epoch 9/10 step 350/625 loss=0.00523
+  epoch 9/10 step 400/625 loss=0.00522
+  epoch 9/10 step 450/625 loss=0.00521
+  epoch 9/10 step 500/625 loss=0.00519
+  epoch 9/10 step 550/625 loss=0.00518
+  epoch 9/10 step 600/625 loss=0.00518
+epoch 9/10  loss=0.00518 (kd=0.00305 hard=0.00609) [216s]
+  epoch 10/10 step 50/625 loss=0.00520
+  epoch 10/10 step 100/625 loss=0.00513
+  epoch 10/10 step 150/625 loss=0.00510
+  epoch 10/10 step 200/625 loss=0.00505
+  epoch 10/10 step 250/625 loss=0.00504
+  epoch 10/10 step 300/625 loss=0.00504
+  epoch 10/10 step 350/625 loss=0.00505
+  epoch 10/10 step 400/625 loss=0.00505
+  epoch 10/10 step 450/625 loss=0.00504
+  epoch 10/10 step 500/625 loss=0.00504
+  epoch 10/10 step 550/625 loss=0.00502
+  epoch 10/10 step 600/625 loss=0.00502
+epoch 10/10  loss=0.00502 (kd=0.00299 hard=0.00589) [218s]
+Saved student -> experiments\alpha_03\student_model.h5
+
+=== RESULTS ===
+{
+  "teacher": {
+    "parameters": 373495,
+    "file_mb": 4.85,
+    "batch_sec": 1.1684,
+    "per_trace_ms": 11.684,
+    "detection_recall": 1.0,
+    "pick_mae_ms": {
+      "P": 33.0,
+      "S": 153.5
+    }
+  },
+  "student": {
+    "parameters": 90803,
+    "file_mb": 0.55,
+    "batch_sec": 0.1826,
+    "per_trace_ms": 1.826,
+    "detection_recall": 1.0,
+    "pick_mae_ms": {
+      "P": 657.7,
+      "S": 521.0
+    }
+  },
+  "compression_ratio": 4.11,
+  "speedup": 6.4,
+  "teacher_student_agreement_mse": {
+    "det": 0.114131,
+    "P": 0.000449,
+    "S": 0.000407
+  }
+}
+
+full report -> experiments\alpha_03\evaluation.json
+logged as experiment #011 in EXPERIMENT_LOG.md

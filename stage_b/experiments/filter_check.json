@@ -1,0 +1,42 @@
+{
+  "teacher_unfiltered": {
+    "recall@0.3": 1.0,
+    "false_alarm@0.3": 0.5312,
+    "false_alarm@0.5": 0.5312,
+    "false_alarm@0.9": 0.4863,
+    "P_mae_ms": 22.1,
+    "S_mae_ms": 83.8,
+    "P_within_100ms_pct": 97.2,
+    "S_within_100ms_pct": 80.5
+  },
+  "student_unfiltered": {
+    "recall@0.3": 1.0,
+    "false_alarm@0.3": 0.455,
+    "false_alarm@0.5": 0.0725,
+    "false_alarm@0.9": 0.0013,
+    "P_mae_ms": 22.3,
+    "S_mae_ms": 95.1,
+    "P_within_100ms_pct": 97.4,
+    "S_within_100ms_pct": 80.2
+  },
+  "teacher_bandpass_1-45Hz": {
+    "recall@0.3": 1.0,
+    "false_alarm@0.3": 0.5312,
+    "false_alarm@0.5": 0.5312,
+    "false_alarm@0.9": 0.4888,
+    "P_mae_ms": 22.1,
+    "S_mae_ms": 84.7,
+    "P_within_100ms_pct": 97.1,
+    "S_within_100ms_pct": 79.8
+  },
+  "student_bandpass_1-45Hz": {
+    "recall@0.3": 1.0,
+    "false_alarm@0.3": 0.46,
+    "false_alarm@0.5": 0.08,
+    "false_alarm@0.9": 0.0037,
+    "P_mae_ms": 22.5,
+    "S_mae_ms": 93.0,
+    "P_within_100ms_pct": 97.0,
+    "S_within_100ms_pct": 80.0
+  }
+}

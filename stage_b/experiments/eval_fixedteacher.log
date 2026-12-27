@@ -1,0 +1,243 @@
+>>> [02:36:06] eval_accuracy on flagship_v2_res2
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+test set: 800 events + 800 noise traces
+2026-10-08 02:36:21.639368: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+
+teacher: {
+  "precision": 0.6531,
+  "recall": 1.0,
+  "f1": 0.7901,
+  "false_alarm_rate": 0.5312,
+  "P_mae_ms": 22.1,
+  "S_mae_ms": 83.8,
+  "P_within_100ms_pct": 97.2,
+  "P_within_500ms_pct": 98.9,
+  "S_within_100ms_pct": 80.5,
+  "S_within_500ms_pct": 98.0
+}
+
+student: {
+  "precision": 0.682,
+  "recall": 1.0,
+  "f1": 0.8109,
+  "false_alarm_rate": 0.4662,
+  "P_mae_ms": 32.3,
+  "S_mae_ms": 122.2,
+  "P_within_100ms_pct": 97.1,
+  "P_within_500ms_pct": 98.8,
+  "S_within_100ms_pct": 77.4,
+  "S_within_500ms_pct": 96.8
+}
+
+CPU latency benchmark (batch of 100)...
+  teacher: 12.46 ms/trace (CPU)
+  student: 7.25 ms/trace (CPU)
+
+saved -> experiments/accuracy_flagship_v2_res2.json
+>>> [02:36:56] eval_accuracy on flagship_v2_res2_fixedteacher
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+test set: 800 events + 800 noise traces
+2026-10-08 02:37:11.049849: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+
+teacher: {
+  "precision": 0.6531,
+  "recall": 1.0,
+  "f1": 0.7901,
+  "false_alarm_rate": 0.5312,
+  "P_mae_ms": 22.1,
+  "S_mae_ms": 83.8,
+  "P_within_100ms_pct": 97.2,
+  "P_within_500ms_pct": 98.9,
+  "S_within_100ms_pct": 80.5,
+  "S_within_500ms_pct": 98.0
+}
+
+student: {
+  "precision": 0.659,
+  "recall": 1.0,
+  "f1": 0.7944,
+  "false_alarm_rate": 0.5175,
+  "P_mae_ms": 52.2,
+  "S_mae_ms": 105.2,
+  "P_within_100ms_pct": 89.8,
+  "P_within_500ms_pct": 98.6,
+  "S_within_100ms_pct": 80.5,
+  "S_within_500ms_pct": 97.1
+}
+
+CPU latency benchmark (batch of 100)...
+  teacher: 12.60 ms/trace (CPU)
+  student: 7.28 ms/trace (CPU)
+
+saved -> experiments/accuracy_flagship_v2_res2_fixedteacher.json
+>>> [02:37:47] eqt_style_detection on flagship_v2_res2
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 500,000 train / 10,000 val (seeded shuffle)
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+2026-10-08 02:38:01.755911: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+rule=det det_thr=0.3 teacher: {'recall': 1.0, 'false_alarm': 0.5312}
+rule=det det_thr=0.3 student: {'recall': 1.0, 'false_alarm': 0.4625}
+rule=det det_thr=0.5 teacher: {'recall': 1.0, 'false_alarm': 0.5312}
+rule=det det_thr=0.5 student: {'recall': 1.0, 'false_alarm': 0.05}
+rule=P|S det_thr=0.3 teacher: {'recall': 1.0, 'false_alarm': 0.5062}
+rule=P|S det_thr=0.3 student: {'recall': 1.0, 'false_alarm': 0.0037}
+rule=P|S det_thr=0.5 teacher: {'recall': 1.0, 'false_alarm': 0.5038}
+rule=P|S det_thr=0.5 student: {'recall': 0.9988, 'false_alarm': 0.0025}
+rule=P&S det_thr=0.3 teacher: {'recall': 0.9463, 'false_alarm': 0.3}
+rule=P&S det_thr=0.3 student: {'recall': 0.9513, 'false_alarm': 0.0}
+rule=P&S det_thr=0.5 teacher: {'recall': 0.9463, 'false_alarm': 0.2863}
+rule=P&S det_thr=0.5 student: {'recall': 0.9513, 'false_alarm': 0.0}
+saved -> experiments/eqt_style_detection_flagship_v2_res2.json
+>>> [02:38:34] eqt_style_detection on flagship_v2_res2_fixedteacher
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 500,000 train / 10,000 val (seeded shuffle)
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+2026-10-08 02:38:48.559992: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+rule=det det_thr=0.3 teacher: {'recall': 1.0, 'false_alarm': 0.5312}
+rule=det det_thr=0.3 student: {'recall': 1.0, 'false_alarm': 0.5162}
+rule=det det_thr=0.5 teacher: {'recall': 1.0, 'false_alarm': 0.5312}
+rule=det det_thr=0.5 student: {'recall': 1.0, 'false_alarm': 0.2562}
+rule=P|S det_thr=0.3 teacher: {'recall': 1.0, 'false_alarm': 0.5062}
+rule=P|S det_thr=0.3 student: {'recall': 0.9988, 'false_alarm': 0.02}
+rule=P|S det_thr=0.5 teacher: {'recall': 1.0, 'false_alarm': 0.5038}
+rule=P|S det_thr=0.5 student: {'recall': 0.9988, 'false_alarm': 0.0088}
+rule=P&S det_thr=0.3 teacher: {'recall': 0.9463, 'false_alarm': 0.3}
+rule=P&S det_thr=0.3 student: {'recall': 0.955, 'false_alarm': 0.0013}
+rule=P&S det_thr=0.5 teacher: {'recall': 0.9463, 'false_alarm': 0.2863}
+rule=P&S det_thr=0.5 student: {'recall': 0.955, 'false_alarm': 0.0013}
+saved -> experiments/eqt_style_detection_flagship_v2_res2_fixedteacher.json
+>>> [02:39:16] eval_multidomain on flagship_v2_res2_fixedteacher
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+teacher 373,495 | student 60,659
+
+=== STEAD (USA (broadband)) ===
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+2026-10-08 02:39:31.288249: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 27.8,
+    "S_mae_ms": 144.2
+  },
+  "student": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 44.6,
+    "S_mae_ms": 137.8
+  }
+}
+
+=== Iquique (Chile) ===
+Loading SeisBench dataset 'Iquique' (downloads on first use)...
+  13,400 traces available -> 10 train / 10 val (seeded shuffle)
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 655.6,
+    "S_mae_ms": 750.6
+  },
+  "student": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 696.4,
+    "S_mae_ms": 593.0
+  }
+}
+
+=== ETHZ (Switzerland) ===
+Loading SeisBench dataset 'ETHZ' (downloads on first use)...
+  36,743 traces available -> 10 train / 10 val (seeded shuffle)
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 399.3,
+    "S_mae_ms": 208.8
+  },
+  "student": {
+    "detection_recall": 0.9969,
+    "P_mae_ms": 3829.6,
+    "S_mae_ms": 377.0
+  }
+}
+
+=== GEOFON (Global) ===
+Loading SeisBench dataset 'GEOFON' (downloads on first use)...
+  275,274 traces available -> 10 train / 10 val (seeded shuffle)
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 9512.3,
+    "S_mae_ms": 223.0
+  },
+  "student": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 23301.8,
+    "S_mae_ms": 280.7
+  }
+}
+
+=== InstanceCounts (Italy) ===
+Loading SeisBench dataset 'InstanceCounts' (downloads on first use)...
+  1,159,249 traces available -> 10 train / 10 val (seeded shuffle)
+{
+  "teacher": {
+    "detection_recall": 1.0,
+    "P_mae_ms": 791.7,
+    "S_mae_ms": 875.7
+  },
+  "student": {
+    "detection_recall": 0.9981,
+    "P_mae_ms": 3155.0,
+    "S_mae_ms": 777.5
+  }
+}
+
+=== K-NET (Japan, unlabeled) ===
+K-NET: 942 complete records (of 942 groups) in E:\seisbench\knet_extracted\selecteddata\knet\ascii
+{
+  "domain": "Japan (strong-motion)",
+  "labeled": false,
+  "teacher": {
+    "detection_rate": 1.0,
+    "mean_peak_prob": 0.9999
+  },
+  "student": {
+    "detection_rate": 1.0,
+    "mean_peak_prob": 0.9979
+  },
+  "agreement_mse": {
+    "det": 0.061304,
+    "P": 0.001767,
+    "S": 0.000126
+  }
+}
+
+=== CROSS-DOMAIN COMBINED (macro-avg over unseen labeled domains) ===
+{
+  "teacher": {
+    "P_mae_ms": 2839.72,
+    "S_mae_ms": 514.53,
+    "detection_recall": 1.0
+  },
+  "student": {
+    "P_mae_ms": 7745.7,
+    "S_mae_ms": 507.05,
+    "detection_recall": 1.0
+  }
+}
+
+Saved generalization table -> experiments/generalization_flagship_v2_res2_fixedteacher.json
+FIXEDTEACHER EVAL COMPLETE

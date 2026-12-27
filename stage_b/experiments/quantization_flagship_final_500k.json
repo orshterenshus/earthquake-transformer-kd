@@ -1,0 +1,24 @@
+{
+  "student_model": "experiments/flagship_final_500k/student_model.h5",
+  "keras_h5_mb": 0.393,
+  "variants": {
+    "fp32": {
+      "mb": 2.312,
+      "P_mae_ms": 24.0,
+      "S_mae_ms": 169.6,
+      "detection_recall": 1.0
+    },
+    "fp16": {
+      "mb": 2.208,
+      "P_mae_ms": 24.5,
+      "S_mae_ms": 169.5,
+      "detection_recall": 1.0
+    },
+    "int8_dynamic": {
+      "mb": 2.153,
+      "P_mae_ms": 22.6,
+      "S_mae_ms": 168.9,
+      "detection_recall": 1.0
+    }
+  }
+}

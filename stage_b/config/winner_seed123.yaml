@@ -1,0 +1,48 @@
+experiment_name: winner_seed123
+notes: 'Reliability: winner architecture, seed=123. With the default-seed runs this
+  gives mean+/-std of the winner at screening scale, quantifying run-to-run variance
+  for the thesis.'
+teacher:
+  model_path: models/teacher/EqT_original_model.h5
+  repo_path: null
+student:
+  encoder:
+    filters:
+    - 8
+    - 16
+    - 16
+    - 32
+    kernels:
+    - 11
+    - 9
+    - 7
+    - 7
+  residual_blocks: 3
+  residual_filters: 32
+  residual_kernel: 3
+  bilstm_units: 16
+  attention_heads: 1
+  bottleneck_channels: 16
+  dropout: 0.1
+data:
+  dataset: STEAD
+  n_train: 20000
+  n_val: 2000
+  batch_size: 32
+  window: 6000
+  label_sigma: 10
+  seed: 123
+training:
+  epochs: 10
+  learning_rate: 0.001
+  alpha: 0.7
+  loss_weights:
+  - 0.02
+  - 0.4
+  - 0.58
+evaluation:
+  detection_threshold: 0.3
+  latency_batch: 100
+  latency_runs: 5
+output:
+  dir: experiments

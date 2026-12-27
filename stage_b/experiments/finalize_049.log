@@ -1,0 +1,150 @@
+>>> [13:15:23] threshold_sweep on flagship_final_500k_fixedteacher
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+2026-10-25 13:15:51.457137: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+
+=== student ===
+  thr=0.1: P=0.654 R=1.000 F1=0.790 FA=0.530
+  thr=0.2: P=0.655 R=1.000 F1=0.791 FA=0.527
+  thr=0.3: P=0.657 R=1.000 F1=0.793 FA=0.522
+  thr=0.4: P=0.662 R=1.000 F1=0.797 FA=0.510
+  thr=0.5: P=0.727 R=1.000 F1=0.842 FA=0.375
+  thr=0.6: P=0.985 R=1.000 F1=0.993 FA=0.015
+  thr=0.7: P=0.996 R=0.999 F1=0.998 FA=0.004
+  thr=0.8: P=0.999 R=0.998 F1=0.998 FA=0.001
+  thr=0.9: P=0.999 R=0.998 F1=0.998 FA=0.001
+  BEST F1: thr=0.9 (P=0.9987 R=0.9975 F1=0.9981)
+
+=== teacher ===
+  thr=0.1: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.2: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.3: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.4: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.5: P=0.653 R=1.000 F1=0.790 FA=0.531
+  thr=0.6: P=0.654 R=1.000 F1=0.791 FA=0.529
+  thr=0.7: P=0.656 R=1.000 F1=0.792 FA=0.525
+  thr=0.8: P=0.660 R=1.000 F1=0.795 FA=0.515
+  thr=0.9: P=0.673 R=1.000 F1=0.804 FA=0.486
+  BEST F1: thr=0.9 (P=0.6728 R=1.0 F1=0.8044)
+
+saved -> experiments/threshold_sweep.json
+>>> [13:16:26] quantize on flagship_final_500k_fixedteacher
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 40). These functions will not be directly callable after loading.
+2026-10-25 13:16:59.259190: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:362] Ignored output_format.
+2026-10-25 13:16:59.259269: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:365] Ignored drop_control_dependency.
+2026-10-25 13:16:59.260798: I tensorflow/cc/saved_model/reader.cc:45] Reading SavedModel from: C:\Users\ORSHTE~1\AppData\Local\Temp\tmpcjx2__e2
+2026-10-25 13:16:59.306920: I tensorflow/cc/saved_model/reader.cc:89] Reading meta graph with tags { serve }
+2026-10-25 13:16:59.307011: I tensorflow/cc/saved_model/reader.cc:130] Reading SavedModel debug info (if present) from: C:\Users\ORSHTE~1\AppData\Local\Temp\tmpcjx2__e2
+2026-10-25 13:16:59.501581: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:354] MLIR V1 optimization pass is not enabled
+2026-10-25 13:16:59.521206: I tensorflow/cc/saved_model/loader.cc:229] Restoring SavedModel bundle.
+2026-10-25 13:16:59.884418: I tensorflow/cc/saved_model/loader.cc:213] Running initialization op on SavedModel bundle at path: C:\Users\ORSHTE~1\AppData\Local\Temp\tmpcjx2__e2
+2026-10-25 13:17:00.139539: I tensorflow/cc/saved_model/loader.cc:305] SavedModel load for tags { serve }; Status: success: OK. Took 878738 microseconds.
+2026-10-25 13:17:00.771429: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:268] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+Details:
+	tf.TensorListReserve(tensor<2xi32>, tensor<i32>) -> (tensor<!tf_type.variant<tensor<?x16xf32>>>) : {device = ""}
+	tf.TensorListSetItem(tensor<!tf_type.variant<tensor<?x16xf32>>>, tensor<i32>, tensor<?x16xf32>) -> (tensor<!tf_type.variant<tensor<?x16xf32>>>) : {device = ""}
+	tf.TensorListStack(tensor<!tf_type.variant<tensor<?x16xf32>>>, tensor<2xi32>) -> (tensor<?x?x16xf32>) : {device = "", num_elements = -1 : i64}
+See instructions: https://www.tensorflow.org/lite/guide/ops_select
+
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 40). These functions will not be directly callable after loading.
+2026-10-25 13:17:31.329908: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:362] Ignored output_format.
+2026-10-25 13:17:31.329982: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:365] Ignored drop_control_dependency.
+2026-10-25 13:17:31.330121: I tensorflow/cc/saved_model/reader.cc:45] Reading SavedModel from: C:\Users\ORSHTE~1\AppData\Local\Temp\tmpnx4sd8y0
+2026-10-25 13:17:31.367215: I tensorflow/cc/saved_model/reader.cc:89] Reading meta graph with tags { serve }
+2026-10-25 13:17:31.367303: I tensorflow/cc/saved_model/reader.cc:130] Reading SavedModel debug info (if present) from: C:\Users\ORSHTE~1\AppData\Local\Temp\tmpnx4sd8y0
+2026-10-25 13:17:31.516861: I tensorflow/cc/saved_model/loader.cc:229] Restoring SavedModel bundle.
+2026-10-25 13:17:31.828182: I tensorflow/cc/saved_model/loader.cc:213] Running initialization op on SavedModel bundle at path: C:\Users\ORSHTE~1\AppData\Local\Temp\tmpnx4sd8y0
+2026-10-25 13:17:32.065296: I tensorflow/cc/saved_model/loader.cc:305] SavedModel load for tags { serve }; Status: success: OK. Took 735166 microseconds.
+Details:
+	tf.TensorListReserve(tensor<2xi32>, tensor<i32>) -> (tensor<!tf_type.variant<tensor<?x16xf32>>>) : {device = ""}
+	tf.TensorListSetItem(tensor<!tf_type.variant<tensor<?x16xf32>>>, tensor<i32>, tensor<?x16xf32>) -> (tensor<!tf_type.variant<tensor<?x16xf32>>>) : {device = ""}
+	tf.TensorListStack(tensor<!tf_type.variant<tensor<?x16xf32>>>, tensor<2xi32>) -> (tensor<?x?x16xf32>) : {device = "", num_elements = -1 : i64}
+See instructions: https://www.tensorflow.org/lite/guide/ops_select
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 40). These functions will not be directly callable after loading.
+2026-10-25 13:18:03.688530: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:362] Ignored output_format.
+2026-10-25 13:18:03.688608: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:365] Ignored drop_control_dependency.
+2026-10-25 13:18:03.688768: I tensorflow/cc/saved_model/reader.cc:45] Reading SavedModel from: C:\Users\ORSHTE~1\AppData\Local\Temp\tmpxgabczzk
+2026-10-25 13:18:03.727128: I tensorflow/cc/saved_model/reader.cc:89] Reading meta graph with tags { serve }
+2026-10-25 13:18:03.727203: I tensorflow/cc/saved_model/reader.cc:130] Reading SavedModel debug info (if present) from: C:\Users\ORSHTE~1\AppData\Local\Temp\tmpxgabczzk
+2026-10-25 13:18:03.899308: I tensorflow/cc/saved_model/loader.cc:229] Restoring SavedModel bundle.
+2026-10-25 13:18:04.214045: I tensorflow/cc/saved_model/loader.cc:213] Running initialization op on SavedModel bundle at path: C:\Users\ORSHTE~1\AppData\Local\Temp\tmpxgabczzk
+2026-10-25 13:18:04.462950: I tensorflow/cc/saved_model/loader.cc:305] SavedModel load for tags { serve }; Status: success: OK. Took 774175 microseconds.
+Details:
+	tf.TensorListReserve(tensor<2xi32>, tensor<i32>) -> (tensor<!tf_type.variant<tensor<?x16xf32>>>) : {device = ""}
+	tf.TensorListSetItem(tensor<!tf_type.variant<tensor<?x16xf32>>>, tensor<i32>, tensor<?x16xf32>) -> (tensor<!tf_type.variant<tensor<?x16xf32>>>) : {device = ""}
+	tf.TensorListStack(tensor<!tf_type.variant<tensor<?x16xf32>>>, tensor<2xi32>) -> (tensor<?x?x16xf32>) : {device = "", num_elements = -1 : i64}
+See instructions: https://www.tensorflow.org/lite/guide/ops_select
+{
+  "student_model": "experiments/flagship_final_500k_fixedteacher/student_model.h5",
+  "keras_h5_mb": 0.393,
+  "variants": {
+    "fp32": {
+      "mb": 2.312,
+      "P_mae_ms": 27.1,
+      "S_mae_ms": 177.3,
+      "detection_recall": 1.0
+    },
+    "fp16": {
+      "mb": 2.208,
+      "P_mae_ms": 27.1,
+      "S_mae_ms": 177.3,
+      "detection_recall": 1.0
+    },
+    "int8_dynamic": {
+      "mb": 2.153,
+      "P_mae_ms": 25.8,
+      "S_mae_ms": 173.2,
+      "detection_recall": 1.0
+    }
+  }
+}
+
+saved -> experiments\quantization_flagship_final_500k_fixedteacher.json
+>>> [13:20:15] eval_accuracy on flagship_final_500k_fixedteacher
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+  1,265,657 traces available -> 10 train / 10 val (seeded shuffle)
+test set: 800 events + 800 noise traces
+2026-10-25 13:20:31.394084: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+Relying on driver to perform ptx compilation. 
+This message will be only logged once.
+
+teacher: {
+  "precision": 0.6531,
+  "recall": 1.0,
+  "f1": 0.7901,
+  "false_alarm_rate": 0.5312,
+  "P_mae_ms": 22.1,
+  "S_mae_ms": 83.8,
+  "P_within_100ms_pct": 97.2,
+  "P_within_500ms_pct": 98.9,
+  "S_within_100ms_pct": 80.5,
+  "S_within_500ms_pct": 98.0
+}
+
+student: {
+  "precision": 0.6568,
+  "recall": 1.0,
+  "f1": 0.7929,
+  "false_alarm_rate": 0.5225,
+  "P_mae_ms": 22.4,
+  "S_mae_ms": 149.6,
+  "P_within_100ms_pct": 97.1,
+  "P_within_500ms_pct": 98.6,
+  "S_within_100ms_pct": 79.9,
+  "S_within_500ms_pct": 97.1
+}
+
+CPU latency benchmark (batch of 100)...
+  teacher: 13.50 ms/trace (CPU)
+  student: 8.08 ms/trace (CPU)
+
+saved -> experiments/accuracy_flagship_final_500k_fixedteacher.json
+FINALIZE COMPLETE

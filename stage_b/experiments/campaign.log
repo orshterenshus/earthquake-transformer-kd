@@ -1,0 +1,286 @@
+==== CAMPAIGN STARTED: 07-16 22:13:34 ====
+>>> waiting for flagship_full to finish...
+>>> flagship_full done at 23:59:40
+>>> [23:59:40] K-NET cross-domain eval of flagship
+teacher 373,495 | student 67,123
+=== STEAD (in-domain) ===
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+teacher {'detection_recall': 1.0, 'P_mae_ms': 20.9, 'S_mae_ms': 177.3}
+student {'detection_recall': 1.0, 'P_mae_ms': 45.6, 'S_mae_ms': 142.0}
+=== K-NET (cross-domain) ===
+K-NET: 942 complete records (of 942 groups) in E:\seisbench\knet_extracted\selecteddata\knet\ascii
+teacher {'detection_rate': 1.0, 'mean_peak_prob': 0.9999}
+student {'detection_rate': 1.0, 'mean_peak_prob': 0.9958}
+    "teacher": {
+      "detection_recall": 1.0,
+    "student": {
+      "detection_recall": 1.0,
+    "teacher": {
+      "detection_rate": 1.0,
+    "student": {
+      "detection_rate": 1.0,
+>>> refinement queue: enc3 lstm8 lstm32 sigma20 sigma5 win_res2 attn2 resfilt24
+>>> [00:01:48] starting: enc3
+epoch 1/10  loss=0.00738 (kd=0.00347 hard=0.01649) [316s]
+epoch 2/10  loss=0.00393 (kd=0.00189 hard=0.00871) [232s]
+epoch 3/10  loss=0.00358 (kd=0.00166 hard=0.00806) [235s]
+epoch 4/10  loss=0.00337 (kd=0.00150 hard=0.00773) [235s]
+epoch 5/10  loss=0.00322 (kd=0.00137 hard=0.00755) [230s]
+epoch 6/10  loss=0.00316 (kd=0.00132 hard=0.00746) [234s]
+epoch 7/10  loss=0.00311 (kd=0.00128 hard=0.00736) [230s]
+epoch 8/10  loss=0.00308 (kd=0.00126 hard=0.00731) [232s]
+epoch 9/10  loss=0.00302 (kd=0.00122 hard=0.00722) [233s]
+epoch 10/10  loss=0.00299 (kd=0.00119 hard=0.00717) [231s]
+logged as experiment #023 in EXPERIMENT_LOG.md
+<<< [00:42:30] finished: enc3
+>>> [00:42:30] starting: lstm8
+epoch 1/10  loss=0.01143 (kd=0.00613 hard=0.02379) [305s]
+epoch 2/10  loss=0.00379 (kd=0.00180 hard=0.00844) [221s]
+epoch 3/10  loss=0.00348 (kd=0.00157 hard=0.00794) [221s]
+epoch 4/10  loss=0.00325 (kd=0.00139 hard=0.00761) [222s]
+epoch 5/10  loss=0.00314 (kd=0.00130 hard=0.00742) [221s]
+epoch 6/10  loss=0.00309 (kd=0.00127 hard=0.00735) [221s]
+epoch 7/10  loss=0.00305 (kd=0.00124 hard=0.00728) [198s]
+epoch 8/10  loss=0.00303 (kd=0.00122 hard=0.00724) [191s]
+epoch 9/10  loss=0.00299 (kd=0.00119 hard=0.00717) [199s]
+epoch 10/10  loss=0.00297 (kd=0.00118 hard=0.00714) [199s]
+logged as experiment #024 in EXPERIMENT_LOG.md
+<<< [01:19:40] finished: lstm8
+>>> [01:19:45] starting: lstm32
+epoch 1/10  loss=0.01198 (kd=0.00654 hard=0.02466) [273s]
+epoch 2/10  loss=0.00356 (kd=0.00159 hard=0.00817) [198s]
+epoch 3/10  loss=0.00323 (kd=0.00136 hard=0.00759) [192s]
+epoch 4/10  loss=0.00310 (kd=0.00126 hard=0.00738) [195s]
+epoch 5/10  loss=0.00303 (kd=0.00120 hard=0.00728) [191s]
+epoch 6/10  loss=0.00299 (kd=0.00118 hard=0.00720) [192s]
+epoch 7/10  loss=0.00294 (kd=0.00114 hard=0.00713) [192s]
+epoch 8/10  loss=0.00291 (kd=0.00112 hard=0.00708) [192s]
+epoch 9/10  loss=0.00288 (kd=0.00110 hard=0.00704) [192s]
+epoch 10/10  loss=0.00287 (kd=0.00110 hard=0.00702) [192s]
+logged as experiment #025 in EXPERIMENT_LOG.md
+<<< [01:53:45] finished: lstm32
+>>> [01:53:45] starting: sigma20
+epoch 1/10  loss=0.01061 (kd=0.00458 hard=0.02469) [268s]
+epoch 2/10  loss=0.00562 (kd=0.00225 hard=0.01348) [191s]
+epoch 3/10  loss=0.00508 (kd=0.00192 hard=0.01245) [191s]
+epoch 4/10  loss=0.00485 (kd=0.00179 hard=0.01198) [190s]
+epoch 5/10  loss=0.00471 (kd=0.00171 hard=0.01172) [189s]
+epoch 6/10  loss=0.00459 (kd=0.00163 hard=0.01150) [190s]
+epoch 7/10  loss=0.00452 (kd=0.00158 hard=0.01137) [190s]
+epoch 8/10  loss=0.00448 (kd=0.00156 hard=0.01127) [191s]
+epoch 9/10  loss=0.00443 (kd=0.00154 hard=0.01117) [190s]
+epoch 10/10  loss=0.00440 (kd=0.00152 hard=0.01112) [191s]
+logged as experiment #026 in EXPERIMENT_LOG.md
+<<< [02:27:19] finished: sigma20
+>>> [02:27:19] starting: sigma5
+epoch 1/10  loss=0.00607 (kd=0.00340 hard=0.01228) [265s]
+epoch 2/10  loss=0.00302 (kd=0.00170 hard=0.00610) [191s]
+epoch 3/10  loss=0.00279 (kd=0.00153 hard=0.00574) [190s]
+epoch 4/10  loss=0.00267 (kd=0.00141 hard=0.00561) [191s]
+epoch 5/10  loss=0.00259 (kd=0.00133 hard=0.00555) [190s]
+epoch 6/10  loss=0.00254 (kd=0.00127 hard=0.00549) [192s]
+epoch 7/10  loss=0.00249 (kd=0.00124 hard=0.00541) [191s]
+epoch 8/10  loss=0.00247 (kd=0.00122 hard=0.00539) [190s]
+epoch 9/10  loss=0.00244 (kd=0.00120 hard=0.00535) [192s]
+epoch 10/10  loss=0.00242 (kd=0.00118 hard=0.00532) [190s]
+logged as experiment #027 in EXPERIMENT_LOG.md
+<<< [03:00:52] finished: sigma5
+>>> [03:00:52] starting: win_res2
+epoch 1/10  loss=0.00761 (kd=0.00373 hard=0.01668) [264s]
+epoch 2/10  loss=0.00365 (kd=0.00173 hard=0.00814) [191s]
+epoch 3/10  loss=0.00330 (kd=0.00141 hard=0.00770) [191s]
+epoch 4/10  loss=0.00313 (kd=0.00129 hard=0.00742) [192s]
+epoch 5/10  loss=0.00306 (kd=0.00125 hard=0.00728) [189s]
+epoch 6/10  loss=0.00301 (kd=0.00121 hard=0.00721) [193s]
+epoch 7/10  loss=0.00297 (kd=0.00118 hard=0.00714) [189s]
+epoch 8/10  loss=0.00295 (kd=0.00116 hard=0.00712) [195s]
+epoch 9/10  loss=0.00293 (kd=0.00115 hard=0.00708) [189s]
+epoch 10/10  loss=0.00291 (kd=0.00113 hard=0.00704) [193s]
+logged as experiment #028 in EXPERIMENT_LOG.md
+<<< [03:34:28] finished: win_res2
+>>> [03:34:33] starting: attn2
+epoch 1/10  loss=0.00834 (kd=0.00411 hard=0.01819) [265s]
+epoch 2/10  loss=0.00365 (kd=0.00171 hard=0.00817) [190s]
+epoch 3/10  loss=0.00326 (kd=0.00140 hard=0.00759) [192s]
+epoch 4/10  loss=0.00313 (kd=0.00129 hard=0.00740) [189s]
+epoch 5/10  loss=0.00306 (kd=0.00124 hard=0.00730) [193s]
+epoch 6/10  loss=0.00300 (kd=0.00120 hard=0.00721) [191s]
+epoch 7/10  loss=0.00297 (kd=0.00118 hard=0.00716) [192s]
+epoch 8/10  loss=0.00294 (kd=0.00116 hard=0.00710) [190s]
+epoch 9/10  loss=0.00292 (kd=0.00114 hard=0.00708) [191s]
+epoch 10/10  loss=0.00291 (kd=0.00113 hard=0.00705) [188s]
+logged as experiment #029 in EXPERIMENT_LOG.md
+<<< [04:08:06] finished: attn2
+>>> [04:08:06] starting: resfilt24
+epoch 1/10  loss=0.00946 (kd=0.00467 hard=0.02064) [271s]
+epoch 2/10  loss=0.00389 (kd=0.00184 hard=0.00866) [194s]
+epoch 3/10  loss=0.00344 (kd=0.00152 hard=0.00792) [193s]
+epoch 4/10  loss=0.00322 (kd=0.00138 hard=0.00751) [192s]
+epoch 5/10  loss=0.00310 (kd=0.00128 hard=0.00734) [187s]
+epoch 6/10  loss=0.00305 (kd=0.00124 hard=0.00726) [194s]
+epoch 7/10  loss=0.00302 (kd=0.00122 hard=0.00722) [188s]
+epoch 8/10  loss=0.00297 (kd=0.00118 hard=0.00715) [190s]
+epoch 9/10  loss=0.00294 (kd=0.00116 hard=0.00710) [191s]
+epoch 10/10  loss=0.00292 (kd=0.00115 hard=0.00706) [193s]
+logged as experiment #030 in EXPERIMENT_LOG.md
+<<< [04:41:49] finished: resfilt24
+==== CAMPAIGN QUEUE COMPLETE: 04:41:49 ====
+==== PHASE 2 STARTED: 07-17 04:42:44 ====
+>>> [04:42:44] starting: winner_seed7
+epoch 1/10  loss=0.00828 (kd=0.00414 hard=0.01796) [313s]
+epoch 2/10  loss=0.00367 (kd=0.00170 hard=0.00827) [193s]
+epoch 3/10  loss=0.00338 (kd=0.00149 hard=0.00780) [188s]
+epoch 4/10  loss=0.00318 (kd=0.00137 hard=0.00742) [198s]
+epoch 5/10  loss=0.00309 (kd=0.00131 hard=0.00725) [187s]
+epoch 6/10  loss=0.00304 (kd=0.00127 hard=0.00718) [193s]
+epoch 7/10  loss=0.00299 (kd=0.00121 hard=0.00716) [188s]
+epoch 8/10  loss=0.00296 (kd=0.00117 hard=0.00712) [192s]
+epoch 9/10  loss=0.00293 (kd=0.00115 hard=0.00707) [187s]
+epoch 10/10  loss=0.00291 (kd=0.00113 hard=0.00704) [193s]
+logged as experiment #031 in EXPERIMENT_LOG.md
+<<< [05:17:16] finished: winner_seed7
+>>> [05:17:16] starting: winner_seed123
+epoch 1/10  loss=0.00894 (kd=0.00449 hard=0.01932) [317s]
+epoch 2/10  loss=0.00362 (kd=0.00167 hard=0.00816) [194s]
+epoch 3/10  loss=0.00329 (kd=0.00141 hard=0.00767) [194s]
+epoch 4/10  loss=0.00318 (kd=0.00133 hard=0.00748) [191s]
+epoch 5/10  loss=0.00310 (kd=0.00126 hard=0.00742) [194s]
+epoch 6/10  loss=0.00306 (kd=0.00122 hard=0.00734) [194s]
+epoch 7/10  loss=0.00301 (kd=0.00120 hard=0.00726) [191s]
+epoch 8/10  loss=0.00299 (kd=0.00117 hard=0.00722) [197s]
+epoch 9/10  loss=0.00296 (kd=0.00116 hard=0.00716) [191s]
+epoch 10/10  loss=0.00294 (kd=0.00114 hard=0.00712) [196s]
+logged as experiment #032 in EXPERIMENT_LOG.md
+<<< [05:52:15] finished: winner_seed123
+>>> [05:52:15] starting: winner_seed2024
+epoch 1/10  loss=0.00926 (kd=0.00467 hard=0.01996) [315s]
+epoch 2/10  loss=0.00384 (kd=0.00181 hard=0.00858) [188s]
+epoch 3/10  loss=0.00334 (kd=0.00144 hard=0.00778) [196s]
+epoch 4/10  loss=0.00318 (kd=0.00132 hard=0.00750) [189s]
+epoch 5/10  loss=0.00309 (kd=0.00127 hard=0.00735) [196s]
+epoch 6/10  loss=0.00304 (kd=0.00123 hard=0.00726) [189s]
+epoch 7/10  loss=0.00300 (kd=0.00120 hard=0.00720) [194s]
+epoch 8/10  loss=0.00297 (kd=0.00118 hard=0.00716) [189s]
+epoch 9/10  loss=0.00294 (kd=0.00116 hard=0.00710) [194s]
+epoch 10/10  loss=0.00292 (kd=0.00114 hard=0.00706) [192s]
+logged as experiment #033 in EXPERIMENT_LOG.md
+<<< [06:26:48] finished: winner_seed2024
+>>> [06:26:53] starting: winner_20ep
+epoch 1/20  loss=0.01033 (kd=0.00545 hard=0.02172) [263s]
+epoch 2/20  loss=0.00378 (kd=0.00180 hard=0.00839) [196s]
+epoch 3/20  loss=0.00340 (kd=0.00148 hard=0.00788) [189s]
+epoch 4/20  loss=0.00320 (kd=0.00133 hard=0.00756) [193s]
+epoch 5/20  loss=0.00311 (kd=0.00128 hard=0.00740) [192s]
+epoch 6/20  loss=0.00304 (kd=0.00123 hard=0.00727) [197s]
+epoch 7/20  loss=0.00301 (kd=0.00121 hard=0.00722) [195s]
+epoch 8/20  loss=0.00297 (kd=0.00118 hard=0.00715) [193s]
+epoch 9/20  loss=0.00294 (kd=0.00116 hard=0.00710) [198s]
+epoch 10/20  loss=0.00292 (kd=0.00115 hard=0.00706) [192s]
+epoch 11/20  loss=0.00290 (kd=0.00114 hard=0.00703) [199s]
+epoch 12/20  loss=0.00289 (kd=0.00113 hard=0.00700) [190s]
+epoch 13/20  loss=0.00287 (kd=0.00111 hard=0.00699) [197s]
+epoch 14/20  loss=0.00286 (kd=0.00110 hard=0.00698) [190s]
+epoch 15/20  loss=0.00285 (kd=0.00109 hard=0.00695) [196s]
+epoch 16/20  loss=0.00284 (kd=0.00109 hard=0.00695) [192s]
+epoch 17/20  loss=0.00283 (kd=0.00107 hard=0.00691) [194s]
+epoch 18/20  loss=0.00281 (kd=0.00107 hard=0.00688) [195s]
+epoch 19/20  loss=0.00281 (kd=0.00106 hard=0.00689) [195s]
+epoch 20/20  loss=0.00280 (kd=0.00106 hard=0.00688) [192s]
+logged as experiment #034 in EXPERIMENT_LOG.md
+<<< [07:33:13] finished: winner_20ep
+>>> [07:33:13] starting: enc_wide
+epoch 1/10  loss=0.00646 (kd=0.00305 hard=0.01441) [319s]
+epoch 2/10  loss=0.00346 (kd=0.00150 hard=0.00803) [242s]
+epoch 3/10  loss=0.00319 (kd=0.00133 hard=0.00754) [243s]
+epoch 4/10  loss=0.00307 (kd=0.00125 hard=0.00730) [242s]
+epoch 5/10  loss=0.00301 (kd=0.00122 hard=0.00719) [241s]
+epoch 6/10  loss=0.00296 (kd=0.00118 hard=0.00712) [244s]
+epoch 7/10  loss=0.00292 (kd=0.00116 hard=0.00704) [245s]
+epoch 8/10  loss=0.00291 (kd=0.00115 hard=0.00701) [243s]
+epoch 9/10  loss=0.00288 (kd=0.00112 hard=0.00697) [243s]
+epoch 10/10  loss=0.00288 (kd=0.00113 hard=0.00699) [243s]
+logged as experiment #035 in EXPERIMENT_LOG.md
+<<< [08:15:38] finished: enc_wide
+>>> [08:15:39] starting: sigma20_lstm32
+epoch 1/10  loss=0.00873 (kd=0.00349 hard=0.02093) [270s]
+epoch 2/10  loss=0.00522 (kd=0.00197 hard=0.01279) [197s]
+epoch 3/10  loss=0.00491 (kd=0.00177 hard=0.01222) [199s]
+epoch 4/10  loss=0.00470 (kd=0.00172 hard=0.01166) [194s]
+epoch 5/10  loss=0.00456 (kd=0.00164 hard=0.01135) [199s]
+epoch 6/10  loss=0.00445 (kd=0.00156 hard=0.01118) [192s]
+epoch 7/10  loss=0.00440 (kd=0.00153 hard=0.01109) [198s]
+epoch 8/10  loss=0.00435 (kd=0.00150 hard=0.01102) [195s]
+epoch 9/10  loss=0.00433 (kd=0.00148 hard=0.01097) [198s]
+epoch 10/10  loss=0.00430 (kd=0.00146 hard=0.01094) [192s]
+logged as experiment #036 in EXPERIMENT_LOG.md
+<<< [08:50:03] finished: sigma20_lstm32
+>>> [08:50:03] starting: attn2_sigma20
+epoch 1/10  loss=0.01195 (kd=0.00546 hard=0.02708) [263s]
+epoch 2/10  loss=0.00531 (kd=0.00201 hard=0.01300) [200s]
+epoch 3/10  loss=0.00480 (kd=0.00174 hard=0.01195) [190s]
+epoch 4/10  loss=0.00460 (kd=0.00163 hard=0.01154) [197s]
+epoch 5/10  loss=0.00451 (kd=0.00159 hard=0.01133) [189s]
+epoch 6/10  loss=0.00446 (kd=0.00156 hard=0.01122) [194s]
+epoch 7/10  loss=0.00442 (kd=0.00154 hard=0.01114) [193s]
+epoch 8/10  loss=0.00438 (kd=0.00152 hard=0.01106) [196s]
+epoch 9/10  loss=0.00436 (kd=0.00151 hard=0.01101) [194s]
+epoch 10/10  loss=0.00433 (kd=0.00149 hard=0.01094) [193s]
+logged as experiment #037 in EXPERIMENT_LOG.md
+<<< [09:24:04] finished: attn2_sigma20
+==== PHASE 2 COMPLETE: 09:24:04 ====
+==== FINAL SEQUENCE STARTED: 07-17 09:25:41 ====
+>>> [09:25:41] starting: enc3_res2
+epoch 1/10  loss=0.00820 (kd=0.00395 hard=0.01813) [270s]
+epoch 2/10  loss=0.00378 (kd=0.00176 hard=0.00851) [205s]
+epoch 3/10  loss=0.00345 (kd=0.00153 hard=0.00792) [201s]
+epoch 4/10  loss=0.00330 (kd=0.00143 hard=0.00765) [206s]
+epoch 5/10  loss=0.00321 (kd=0.00136 hard=0.00753) [203s]
+epoch 6/10  loss=0.00312 (kd=0.00128 hard=0.00741) [202s]
+epoch 7/10  loss=0.00306 (kd=0.00124 hard=0.00732) [201s]
+epoch 8/10  loss=0.00301 (kd=0.00121 hard=0.00721) [202s]
+epoch 9/10  loss=0.00297 (kd=0.00118 hard=0.00714) [203s]
+epoch 10/10  loss=0.00296 (kd=0.00116 hard=0.00714) [200s]
+logged as experiment #038 in EXPERIMENT_LOG.md
+<<< [10:01:05] finished: enc3_res2
+>>> [10:01:05] starting: flagship_v2_res2
+epoch 1/20  loss=0.00409 (kd=0.00182 hard=0.00937) [1030s]
+epoch 2/20  loss=0.00296 (kd=0.00116 hard=0.00717) [961s]
+epoch 3/20  loss=0.00288 (kd=0.00110 hard=0.00704) [958s]
+epoch 4/20  loss=0.00283 (kd=0.00106 hard=0.00697) [962s]
+epoch 5/20  loss=0.00281 (kd=0.00104 hard=0.00694) [965s]
+epoch 6/20  loss=0.00278 (kd=0.00101 hard=0.00691) [964s]
+epoch 7/20  loss=0.00277 (kd=0.00100 hard=0.00689) [963s]
+epoch 8/20  loss=0.00276 (kd=0.00099 hard=0.00687) [967s]
+epoch 9/20  loss=0.00274 (kd=0.00098 hard=0.00686) [966s]
+epoch 10/20  loss=0.00274 (kd=0.00097 hard=0.00685) [958s]
+epoch 11/20  loss=0.00273 (kd=0.00097 hard=0.00684) [968s]
+epoch 12/20  loss=0.00272 (kd=0.00096 hard=0.00683) [1001s]
+epoch 13/20  loss=0.00271 (kd=0.00095 hard=0.00682) [1245s]
+epoch 14/20  loss=0.00271 (kd=0.00095 hard=0.00681) [1112s]
+epoch 15/20  loss=0.00270 (kd=0.00094 hard=0.00680) [1242s]
+epoch 16/20  loss=0.00269 (kd=0.00094 hard=0.00678) [1311s]
+epoch 17/20  loss=0.00265 (kd=0.00091 hard=0.00670) [1673s]
+epoch 18/20  loss=0.00261 (kd=0.00089 hard=0.00662) [1366s]
+epoch 19/20  loss=0.00260 (kd=0.00088 hard=0.00661) [1350s]
+epoch 20/20  loss=0.00259 (kd=0.00088 hard=0.00658) [1294s]
+logged as experiment #039 in EXPERIMENT_LOG.md
+<<< [16:12:34] finished: flagship_v2_res2
+>>> [16:12:34] K-NET eval of flagship_v2_res2
+teacher 373,495 | student 60,659
+=== STEAD (in-domain) ===
+Loading SeisBench dataset 'STEAD' (downloads on first use)...
+teacher {'detection_recall': 1.0, 'P_mae_ms': 22.3, 'S_mae_ms': 173.2}
+student {'detection_recall': 1.0, 'P_mae_ms': 21.9, 'S_mae_ms': 144.9}
+=== K-NET (cross-domain) ===
+K-NET: 942 complete records (of 942 groups) in E:\seisbench\knet_extracted\selecteddata\knet\ascii
+teacher {'detection_rate': 1.0, 'mean_peak_prob': 0.9999}
+student {'detection_rate': 1.0, 'mean_peak_prob': 0.9897}
+    "teacher": {
+      "detection_recall": 1.0,
+    "student": {
+      "detection_recall": 1.0,
+    "teacher": {
+      "detection_rate": 1.0,
+    "student": {
+      "detection_rate": 1.0,
+==== FINAL SEQUENCE COMPLETE: 16:15:01 ====

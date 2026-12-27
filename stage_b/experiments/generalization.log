@@ -1,0 +1,348 @@
+==== GENERALIZATION CAMPAIGN: 07-17 13:56:27 ====
+>>> waiting for flagship_v2_res2...
+>>> flagship_v2 done
+>>> waiting for dataset downloads...
+>>> downloads done
+>>> [16:12:34] training flagship_v3_enc3res2
+epoch 1/20  loss=0.00445 (kd=0.00202 hard=0.01012) [1230s]
+epoch 2/20  loss=0.00304 (kd=0.00122 hard=0.00728) [1141s]
+epoch 3/20  loss=0.00292 (kd=0.00113 hard=0.00710) [1147s]
+epoch 4/20  loss=0.00286 (kd=0.00108 hard=0.00701) [1175s]
+epoch 5/20  loss=0.00282 (kd=0.00105 hard=0.00696) [1157s]
+epoch 6/20  loss=0.00280 (kd=0.00104 hard=0.00693) [1162s]
+epoch 7/20  loss=0.00278 (kd=0.00102 hard=0.00690) [1125s]
+epoch 8/20  loss=0.00277 (kd=0.00101 hard=0.00688) [1140s]
+epoch 9/20  loss=0.00276 (kd=0.00100 hard=0.00687) [1129s]
+epoch 10/20  loss=0.00275 (kd=0.00099 hard=0.00686) [1131s]
+epoch 11/20  loss=0.00275 (kd=0.00099 hard=0.00685) [1133s]
+epoch 12/20  loss=0.00274 (kd=0.00098 hard=0.00684) [1137s]
+epoch 13/20  loss=0.00274 (kd=0.00098 hard=0.00684) [1135s]
+epoch 14/20  loss=0.00273 (kd=0.00098 hard=0.00683) [1122s]
+epoch 15/20  loss=0.00273 (kd=0.00097 hard=0.00682) [1132s]
+epoch 16/20  loss=0.00272 (kd=0.00097 hard=0.00682) [1124s]
+epoch 17/20  loss=0.00272 (kd=0.00097 hard=0.00681) [1124s]
+epoch 18/20  loss=0.00272 (kd=0.00097 hard=0.00681) [1129s]
+epoch 19/20  loss=0.00272 (kd=0.00097 hard=0.00680) [1121s]
+epoch 20/20  loss=0.00271 (kd=0.00096 hard=0.00680) [1067s]
+logged as experiment #040 in EXPERIMENT_LOG.md
+>>> [22:32:37] multi-domain eval: flagship_full
+=== STEAD (USA (broadband)) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 37.8,
+    "S_mae_ms": 150.0
+    "detection_recall": 1.0,
+    "P_mae_ms": 43.7,
+    "S_mae_ms": 98.7
+=== Iquique (Chile) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 664.3,
+    "S_mae_ms": 865.7
+    "detection_recall": 1.0,
+    "P_mae_ms": 232.6,
+    "S_mae_ms": 288.5
+=== ETHZ (Switzerland) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 426.1,
+    "S_mae_ms": 257.0
+    "detection_recall": 1.0,
+    "P_mae_ms": 3424.6,
+    "S_mae_ms": 483.7
+=== GEOFON (Global) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 10603.7,
+    "S_mae_ms": 246.0
+    "detection_recall": 1.0,
+    "P_mae_ms": 22341.6,
+    "S_mae_ms": 233.7
+=== InstanceCounts (Italy) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 682.6,
+    "S_mae_ms": 937.1
+    "detection_recall": 0.9961,
+    "P_mae_ms": 727.7,
+    "S_mae_ms": 1103.3
+=== K-NET (Japan, unlabeled) ===
+    "detection_rate": 1.0,
+    "detection_rate": 1.0,
+=== CROSS-DOMAIN COMBINED (macro-avg over unseen labeled domains) ===
+    "P_mae_ms": 3094.18,
+    "S_mae_ms": 576.45,
+    "detection_recall": 1.0
+    "P_mae_ms": 6681.62,
+    "S_mae_ms": 527.3,
+    "detection_recall": 1.0
+>>> [22:36:26] multi-domain eval: flagship_v2_res2
+=== STEAD (USA (broadband)) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 34.8,
+    "S_mae_ms": 151.7
+    "detection_recall": 1.0,
+    "P_mae_ms": 36.5,
+    "S_mae_ms": 102.9
+=== Iquique (Chile) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 610.8,
+    "S_mae_ms": 791.5
+    "detection_recall": 0.9972,
+    "P_mae_ms": 518.0,
+    "S_mae_ms": 985.2
+=== ETHZ (Switzerland) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 487.2,
+    "S_mae_ms": 293.6
+    "detection_recall": 0.9969,
+    "P_mae_ms": 2770.7,
+    "S_mae_ms": 1165.2
+=== GEOFON (Global) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 10600.8,
+    "S_mae_ms": 250.0
+    "detection_recall": 1.0,
+    "P_mae_ms": 19947.7,
+    "S_mae_ms": 329.7
+=== InstanceCounts (Italy) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 754.2,
+    "S_mae_ms": 707.1
+    "detection_recall": 0.9899,
+    "P_mae_ms": 882.4,
+    "S_mae_ms": 1478.6
+=== K-NET (Japan, unlabeled) ===
+    "detection_rate": 1.0,
+    "detection_rate": 1.0,
+=== CROSS-DOMAIN COMBINED (macro-avg over unseen labeled domains) ===
+    "P_mae_ms": 3113.25,
+    "S_mae_ms": 510.55,
+    "detection_recall": 1.0
+    "P_mae_ms": 6029.7,
+    "S_mae_ms": 989.67,
+    "detection_recall": 1.0
+>>> [22:39:30] multi-domain eval: flagship_v3_enc3res2
+=== STEAD (USA (broadband)) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 23.7,
+    "S_mae_ms": 157.9
+    "detection_recall": 1.0,
+    "P_mae_ms": 58.7,
+    "S_mae_ms": 98.5
+=== Iquique (Chile) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 548.8,
+    "S_mae_ms": 717.3
+    "detection_recall": 1.0,
+    "P_mae_ms": 755.5,
+    "S_mae_ms": 223.8
+=== ETHZ (Switzerland) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 430.8,
+    "S_mae_ms": 247.6
+    "detection_recall": 1.0,
+    "P_mae_ms": 7828.0,
+    "S_mae_ms": 725.5
+=== GEOFON (Global) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 10721.4,
+    "S_mae_ms": 242.7
+    "detection_recall": 1.0,
+    "P_mae_ms": 26009.4,
+    "S_mae_ms": 293.7
+=== InstanceCounts (Italy) ===
+    "detection_recall": 1.0,
+    "P_mae_ms": 804.9,
+    "S_mae_ms": 820.5
+    "detection_recall": 0.9901,
+    "P_mae_ms": 3034.3,
+    "S_mae_ms": 1094.0
+=== K-NET (Japan, unlabeled) ===
+    "detection_rate": 1.0,
+    "detection_rate": 1.0,
+=== CROSS-DOMAIN COMBINED (macro-avg over unseen labeled domains) ===
+    "P_mae_ms": 3126.47,
+    "S_mae_ms": 507.02,
+    "detection_recall": 1.0
+    "P_mae_ms": 9406.8,
+    "S_mae_ms": 584.25,
+    "detection_recall": 1.0
+==== GENERALIZATION CAMPAIGN COMPLETE: 22:42:42 ====
+>>> [22:42:44] night: training flagship_v2_seed7 (winner reliability repeat)
+epoch 1/20  loss=0.00413 (kd=0.00185 hard=0.00945) [1264s]
+epoch 2/20  loss=0.00297 (kd=0.00116 hard=0.00719) [924s]
+epoch 3/20  loss=0.00288 (kd=0.00109 hard=0.00706) [928s]
+epoch 4/20  loss=0.00283 (kd=0.00105 hard=0.00698) [918s]
+epoch 5/20  loss=0.00280 (kd=0.00103 hard=0.00694) [928s]
+epoch 6/20  loss=0.00278 (kd=0.00101 hard=0.00691) [922s]
+epoch 7/20  loss=0.00277 (kd=0.00100 hard=0.00689) [928s]
+epoch 8/20  loss=0.00276 (kd=0.00100 hard=0.00687) [989s]
+epoch 9/20  loss=0.00275 (kd=0.00099 hard=0.00686) [1097s]
+epoch 10/20  loss=0.00274 (kd=0.00098 hard=0.00685) [1044s]
+epoch 11/20  loss=0.00273 (kd=0.00098 hard=0.00683) [932s]
+epoch 12/20  loss=0.00272 (kd=0.00097 hard=0.00682) [925s]
+epoch 13/20  loss=0.00271 (kd=0.00096 hard=0.00680) [927s]
+epoch 14/20  loss=0.00269 (kd=0.00095 hard=0.00676) [925s]
+epoch 15/20  loss=0.00265 (kd=0.00092 hard=0.00667) [927s]
+epoch 16/20  loss=0.00262 (kd=0.00091 hard=0.00662) [923s]
+epoch 17/20  loss=0.00261 (kd=0.00090 hard=0.00659) [925s]
+epoch 18/20  loss=0.00260 (kd=0.00089 hard=0.00658) [924s]
+epoch 19/20  loss=0.00259 (kd=0.00089 hard=0.00657) [924s]
+epoch 20/20  loss=0.00259 (kd=0.00089 hard=0.00656) [924s]
+logged as experiment #041 in EXPERIMENT_LOG.md
+<<< [04:03:11] finished: flagship_v2_seed7
+=== STEAD (USA (broadband)) ===
+=== Iquique (Chile) ===
+=== ETHZ (Switzerland) ===
+=== GEOFON (Global) ===
+=== InstanceCounts (Italy) ===
+=== K-NET (Japan, unlabeled) ===
+=== CROSS-DOMAIN COMBINED (macro-avg over unseen labeled domains) ===
+NIGHT-2 COMPLETE
+>>> [04:08:57] night: training flagship_v2_nokd (full-scale KD control)
+epoch 1/20  loss=0.00823 (kd=0.00331 hard=0.00823) [994s]
+epoch 2/20  loss=0.00543 (kd=0.00287 hard=0.00543) [929s]
+epoch 3/20  loss=0.00525 (kd=0.00287 hard=0.00525) [930s]
+epoch 4/20  loss=0.00514 (kd=0.00286 hard=0.00514) [927s]
+epoch 5/20  loss=0.00508 (kd=0.00286 hard=0.00508) [929s]
+epoch 6/20  loss=0.00504 (kd=0.00286 hard=0.00504) [925s]
+epoch 7/20  loss=0.00501 (kd=0.00286 hard=0.00501) [923s]
+epoch 8/20  loss=0.00498 (kd=0.00287 hard=0.00498) [926s]
+epoch 9/20  loss=0.00495 (kd=0.00287 hard=0.00495) [930s]
+epoch 10/20  loss=0.00494 (kd=0.00287 hard=0.00494) [928s]
+epoch 11/20  loss=0.00492 (kd=0.00287 hard=0.00492) [929s]
+epoch 12/20  loss=0.00491 (kd=0.00287 hard=0.00491) [933s]
+epoch 13/20  loss=0.00490 (kd=0.00287 hard=0.00490) [928s]
+epoch 14/20  loss=0.00489 (kd=0.00287 hard=0.00489) [932s]
+epoch 15/20  loss=0.00488 (kd=0.00286 hard=0.00488) [928s]
+epoch 16/20  loss=0.00487 (kd=0.00286 hard=0.00487) [931s]
+epoch 17/20  loss=0.00486 (kd=0.00287 hard=0.00486) [929s]
+epoch 18/20  loss=0.00485 (kd=0.00287 hard=0.00485) [928s]
+epoch 19/20  loss=0.00485 (kd=0.00286 hard=0.00485) [931s]
+epoch 20/20  loss=0.00484 (kd=0.00287 hard=0.00484) [930s]
+logged as experiment #042 in EXPERIMENT_LOG.md
+<<< [09:20:06] finished: flagship_v2_nokd
+NIGHT-3 COMPLETE — ALL EXPERIMENTS DONE
+>>> [09:22:14] multidomain eval: flagship_v2_nokd
+=== STEAD (USA (broadband)) ===
+=== Iquique (Chile) ===
+=== ETHZ (Switzerland) ===
+=== GEOFON (Global) ===
+=== InstanceCounts (Italy) ===
+=== K-NET (Japan, unlabeled) ===
+=== CROSS-DOMAIN COMBINED (macro-avg over unseen labeled domains) ===
+>>> [09:25:46] night: training flagship_v2_seed123 (3rd seed of winner)
+epoch 1/20  loss=0.00427 (kd=0.00193 hard=0.00973) [1245s]
+epoch 2/20  loss=0.00300 (kd=0.00118 hard=0.00725) [931s]
+epoch 3/20  loss=0.00290 (kd=0.00111 hard=0.00710) [919s]
+epoch 4/20  loss=0.00285 (kd=0.00107 hard=0.00702) [911s]
+epoch 5/20  loss=0.00282 (kd=0.00104 hard=0.00697) [1075s]
+epoch 6/20  loss=0.00280 (kd=0.00102 hard=0.00695) [1096s]
+epoch 7/20  loss=0.00278 (kd=0.00100 hard=0.00692) [1082s]
+epoch 8/20  loss=0.00277 (kd=0.00099 hard=0.00690) [1101s]
+epoch 9/20  loss=0.00276 (kd=0.00099 hard=0.00689) [1088s]
+epoch 10/20  loss=0.00275 (kd=0.00098 hard=0.00687) [1088s]
+epoch 11/20  loss=0.00274 (kd=0.00097 hard=0.00687) [1088s]
+epoch 12/20  loss=0.00274 (kd=0.00097 hard=0.00686) [1090s]
+epoch 13/20  loss=0.00273 (kd=0.00096 hard=0.00685) [1078s]
+epoch 14/20  loss=0.00273 (kd=0.00096 hard=0.00684) [1055s]
+epoch 15/20  loss=0.00272 (kd=0.00096 hard=0.00683) [1052s]
+epoch 16/20  loss=0.00272 (kd=0.00096 hard=0.00683) [1053s]
+epoch 17/20  loss=0.00271 (kd=0.00095 hard=0.00682) [1054s]
+epoch 18/20  loss=0.00270 (kd=0.00095 hard=0.00681) [1083s]
+epoch 19/20  loss=0.00270 (kd=0.00094 hard=0.00680) [1043s]
+epoch 20/20  loss=0.00270 (kd=0.00094 hard=0.00679) [1058s]
+logged as experiment #043 in EXPERIMENT_LOG.md
+NIGHT-4 COMPLETE — FULL CAMPAIGN DONE
+>>> [07-18 15:21:19] FINAL 500K RUN starting
+epoch 1/12  loss=0.00342 (kd=0.00142 hard=0.00809) [7593s]
+epoch 2/12  loss=0.00277 (kd=0.00100 hard=0.00690) [5918s]
+epoch 3/12  loss=0.00274 (kd=0.00097 hard=0.00686) [6147s]
+epoch 4/12  loss=0.00271 (kd=0.00095 hard=0.00683) [5664s]
+epoch 5/12  loss=0.00263 (kd=0.00090 hard=0.00666) [5288s]
+epoch 6/12  loss=0.00259 (kd=0.00088 hard=0.00658) [5307s]
+epoch 7/12  loss=0.00257 (kd=0.00087 hard=0.00656) [5226s]
+epoch 8/12  loss=0.00257 (kd=0.00086 hard=0.00655) [5062s]
+epoch 9/12  loss=0.00256 (kd=0.00086 hard=0.00654) [5595s]
+epoch 10/12  loss=0.00256 (kd=0.00085 hard=0.00654) [5437s]
+epoch 11/12  loss=0.00255 (kd=0.00085 hard=0.00653) [5360s]
+epoch 12/12  loss=0.00255 (kd=0.00085 hard=0.00652) [5299s]
+logged as experiment #044 in EXPERIMENT_LOG.md
+<<< [07-19 10:13:35] finished: flagship_final_500k
+>>> multidomain + K-NET eval of the 500K model
+=== STEAD (USA (broadband)) ===
+=== Iquique (Chile) ===
+=== ETHZ (Switzerland) ===
+=== GEOFON (Global) ===
+=== InstanceCounts (Italy) ===
+=== K-NET (Japan, unlabeled) ===
+=== CROSS-DOMAIN COMBINED (macro-avg over unseen labeled domains) ===
+PROJECT TRAINING COMPLETE — 500K MODEL + CROSS-DOMAIN DONE
+>>> [10:21:25] accuracy metrics: flagship_final_500k
+  "precision": 0.6395,
+  "recall": 1.0,
+  "f1": 0.7801,
+  "false_alarm_rate": 0.5637,
+  "P_within_100ms_pct": 96.4,
+  "P_within_500ms_pct": 98.6,
+  "S_within_100ms_pct": 68.5,
+  "S_within_500ms_pct": 94.4
+  "precision": 0.6757,
+  "recall": 1.0,
+  "f1": 0.8065,
+  "false_alarm_rate": 0.48,
+  "P_within_100ms_pct": 96.8,
+  "P_within_500ms_pct": 98.9,
+  "S_within_100ms_pct": 81.4,
+  "S_within_500ms_pct": 96.9
+>>> [10:22:28] accuracy metrics: flagship_v2_res2
+  "precision": 0.6395,
+  "recall": 1.0,
+  "f1": 0.7801,
+  "false_alarm_rate": 0.5637,
+  "P_within_100ms_pct": 96.9,
+  "P_within_500ms_pct": 98.9,
+  "S_within_100ms_pct": 69.2,
+  "S_within_500ms_pct": 94.0
+  "precision": 0.6723,
+  "recall": 1.0,
+  "f1": 0.804,
+  "false_alarm_rate": 0.4875,
+  "P_within_100ms_pct": 95.6,
+  "P_within_500ms_pct": 98.4,
+  "S_within_100ms_pct": 80.2,
+  "S_within_500ms_pct": 97.2
+>>> [10:23:32] training teacher_scale_kd
+student parameters: 333,299 (1.1x smaller)
+epoch 1/20  loss=0.00876 (kd=0.00463 hard=0.01841) [1219s]
+epoch 2/20  loss=0.00396 (kd=0.00145 hard=0.00983) [1078s]
+epoch 3/20  loss=0.00302 (kd=0.00102 hard=0.00768) [1068s]
+epoch 4/20  loss=0.00277 (kd=0.00095 hard=0.00701) [1069s]
+epoch 5/20  loss=0.00268 (kd=0.00093 hard=0.00678) [1071s]
+epoch 6/20  loss=0.00265 (kd=0.00091 hard=0.00669) [1072s]
+epoch 7/20  loss=0.00263 (kd=0.00090 hard=0.00665) [1075s]
+epoch 8/20  loss=0.00261 (kd=0.00090 hard=0.00662) [1071s]
+epoch 9/20  loss=0.00261 (kd=0.00089 hard=0.00661) [1082s]
+epoch 10/20  loss=0.00260 (kd=0.00089 hard=0.00659) [1158s]
+epoch 11/20  loss=0.00259 (kd=0.00088 hard=0.00658) [1137s]
+epoch 12/20  loss=0.00259 (kd=0.00088 hard=0.00657) [1106s]
+epoch 13/20  loss=0.00258 (kd=0.00088 hard=0.00656) [1120s]
+epoch 14/20  loss=0.00258 (kd=0.00087 hard=0.00654) [1116s]
+epoch 15/20  loss=0.00257 (kd=0.00087 hard=0.00654) [1101s]
+epoch 16/20  loss=0.00257 (kd=0.00087 hard=0.00654) [1109s]
+epoch 17/20  loss=0.00257 (kd=0.00087 hard=0.00652) [1114s]
+epoch 18/20  loss=0.00256 (kd=0.00087 hard=0.00652) [1117s]
+epoch 19/20  loss=0.00256 (kd=0.00087 hard=0.00652) [1529s]
+epoch 20/20  loss=0.00256 (kd=0.00086 hard=0.00651) [1147s]
+logged as experiment #045 in EXPERIMENT_LOG.md
+NIGHT-6 COMPLETE — ALL OPEN QUESTIONS ANSWERED
+>>> [16:42:59] threshold sweep
+=== student ===
+  BEST F1: thr=0.9 (P=0.9988 R=1.0 F1=0.9994)
+=== teacher ===
+  BEST F1: thr=0.9 (P=0.7018 R=1.0 F1=0.8247)
+>>> [16:43:50] quantization
+!!! quant FAILED
+NIGHT-7 COMPLETE — ALL DONE
+
+>>> [CORRECTION] The "!!! quant FAILED" above was the automatic night7 attempt, which
+>>> hit a known TFLite+LSTM limitation (TensorListReserve not lowerable). quantize.py was
+>>> then patched (SELECT_TF_OPS + _experimental_lower_tensor_list_ops=False) and re-run
+>>> manually — SUCCESS. Results in experiments/quantization_flagship_final_500k.json and
+>>> FINDINGS.md §9b. The failure marker above is obsolete.

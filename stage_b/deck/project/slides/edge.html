@@ -1,0 +1,11 @@
+<section id="edge">
+<p class="eyebrow">פריסה</p>
+<h2>מוכן לקצה כבר בלי קוונטיזציה, ורץ באתר חי</h2>
+<div class="cards3">
+<div class="card"><h3>קוונטיזציה</h3><p class="txt">הדיוק נשמר ב-fp32, fp16 ו-int8, אבל הקובץ לא קטן (~2.2 MB): ה-BiLSTM מחייב מסלול float32 ב-TFLite. ממילא 0.39 MB מספיק.</p></div>
+<div class="card"><h3>מהירות</h3><p class="txt">7.6 ms לקטע ב-CPU מול 13.0 למורה, ופי 6.8 ב-GPU (1.5 מול 10.2 ms). גודל קובץ: 0.39 MB מול 4.85.</p></div>
+<div class="card"><h3>EQT-Live</h3><p class="txt">אתר שמריץ מורה ותלמיד זה לצד זה על נתונים סייסמיים אמיתיים (USGS, IRIS), על Google Cloud Run. מריץ את #055.</p></div>
+</div>
+<p class="small">eqt-live-6nkkumst7q-uc.a.run.app</p>
+<aside>הקוונטיזציה נבדקה על #050; הארכיטקטורה של #055 זהה. באתר: #055 והמורה המתוקן (הוחלף ב-10 בדצמבר). רעיון מ-XiaoNet: ייצוא ל-ONNX קיצר אצלם זמן ריצה על Raspberry Pi מ-6.6 ל-0.7 ms.</aside>
+</section>

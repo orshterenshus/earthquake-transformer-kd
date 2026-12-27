@@ -1,0 +1,32 @@
+{
+  "student_model": "experiments/flagship_final_500k/student_model.h5",
+  "n_events": 800,
+  "n_noise": 800,
+  "det_threshold": 0.3,
+  "teacher": {
+    "precision": 0.6531,
+    "recall": 1.0,
+    "f1": 0.7901,
+    "false_alarm_rate": 0.5312,
+    "P_mae_ms": 22.1,
+    "S_mae_ms": 83.8,
+    "P_within_100ms_pct": 97.2,
+    "P_within_500ms_pct": 98.9,
+    "S_within_100ms_pct": 80.5,
+    "S_within_500ms_pct": 98.0,
+    "cpu_ms_per_trace": 12.57
+  },
+  "student": {
+    "precision": 0.6873,
+    "recall": 1.0,
+    "f1": 0.8147,
+    "false_alarm_rate": 0.455,
+    "P_mae_ms": 22.3,
+    "S_mae_ms": 95.1,
+    "P_within_100ms_pct": 97.4,
+    "P_within_500ms_pct": 99.0,
+    "S_within_100ms_pct": 80.2,
+    "S_within_500ms_pct": 97.8,
+    "cpu_ms_per_trace": 7.64
+  }
+}
