@@ -17,7 +17,7 @@ All students were trained **only on STEAD**; every other dataset is a held-out t
 
 **Reference points used throughout:**
 - **Teacher** = pretrained EQTransformer (original model), run deterministically with E,N,Z input:
-  **373,495 params · 4.85 MB · ~12 ms/trace (GPU)**
+  **373,495 params · 4.85 MB file (1.81 MB without optimizer state) · ~12 ms/trace (GPU)**
 - **Screening scale** = STEAD 20K samples / 10 epochs (fast comparisons; run-to-run variance ±20 ms — see §6)
 - **Full scale** = STEAD 100K / 20 epochs · **Final scale** = STEAD 500K / 12 epochs
 - **Held-out test set** = 800 events + 800 noise traces drawn from the held-out pool (seed 999).
@@ -276,7 +276,7 @@ where P mostly sits on whole-second marks.
 | Metric | Teacher | Student #055 | Note |
 |---|---|---|---|
 | Parameters | 373,495 | 60,659 | **6.16× fewer** |
-| File size (.h5) | 4.85 MB | 0.39 MB | −92% |
+| File size (.h5, without optimizer state) | 1.81 MB | 0.39 MB | −78% (the published teacher file is 4.85 MB because it also stores optimizer state) |
 | Inference — CPU | 13.0 ms/trace | 7.6 ms/trace | 1.7× faster |
 | Inference — GPU (RTX 3090, batch 100) | 10.2 ms/trace | 1.5 ms/trace | 6.8× faster |
 | Detection recall, STEAD (thr 0.3) | 100% | 100% | equal |
@@ -293,6 +293,20 @@ where P mostly sits on whole-second marks.
 | Detection recall, GEOFON (teleseismic) | **100%** | 73.7% | student's main weakness; run-dependent (repeat: 57.1%, §0i) |
 | False events on noise, EQT event rule (§7e) | 50.5% | **0.25%** | recall 100% vs 99.6% |
 | Best F1, threshold sweep (§9a) | 0.804 | **0.9975** | student thr 0.9: recall 100%, FA 0.5% |
+
+**Teacher's training data (checked 2026-12-29).** The teacher was trained on STEAD by its authors. By
+their published test list (SeisBench `split == "test"`), 724 of our 800 STEAD test events were outside
+their test set, so the teacher had probably seen them. Repeated on 800 events and 800 noise traces held
+out for both models (`scripts/eval_teacher_unseen.py`, `experiments/teacher_unseen.json`):
+
+| Metric | Teacher | Student #055 |
+|---|---|---|
+| P within ±0.1 s, rolled | 64.4% | 91.1% |
+| P within ±0.1 s, as stored | 97.1% | 90.9% |
+| S within ±0.1 s, as stored | 77.9% | 80.1% |
+| False events, event rule | 54.4% | 0.1% |
+
+The conclusions do not change.
 
 Files: `experiments/shift_robustness_flagship_shiftaug_scratch_500k.json`,
 `crossdomain_flagship_shiftaug_scratch_500k.json`, `accuracy_flagship_shiftaug_scratch_500k.json`,

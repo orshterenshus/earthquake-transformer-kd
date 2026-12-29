@@ -94,13 +94,15 @@ into the same `SEISBENCH_CACHE_ROOT`. The `eqt-kd` environment then reads the ca
 ### Train the submitted model (#055)
 
 ```bash
-python scripts/train.py --config config/flagship_shiftaug_scratch_500k.yaml
+copy config\flagship_shiftaug_scratch_500k.yaml config\my_run.yaml
+:: in my_run.yaml set experiment_name: my_run, so the submitted model is not overwritten
+python scripts/train.py --config config/my_run.yaml
 ```
 
 About 20 hours on an RTX 3090 (500,000 traces × 12 epochs). Output goes to
-`experiments/flagship_shiftaug_scratch_500k/` (`student_model.h5`, `history.json`, `evaluation.json`),
-and a row is appended to `EXPERIMENT_LOG.md`. The distiller saves only the final model, so an
-interrupted run restarts from the beginning.
+`experiments/my_run/` (`student_model.h5`, `history.json`, `evaluation.json`),
+and a row is appended to `EXPERIMENT_LOG.md`. A checkpoint is saved after every epoch, so
+running the same command again after an interruption continues from the last completed epoch.
 
 ### Reproduce the result tables
 

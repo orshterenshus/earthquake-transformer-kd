@@ -78,7 +78,8 @@ See `requirements.txt` for exact versions and the SeisBench/Windows download not
 conda activate eqt
 cd stage_b
 # reproduce the recommended model (#055) in one run (~20 h on an RTX 3090):
-python scripts/train.py --config config/flagship_shiftaug_scratch_500k.yaml
+# (copy the config and change experiment_name first, otherwise the submitted model is overwritten)
+python scripts/train.py --config config/my_run.yaml
 ```
 
 Outputs land in `experiments/<experiment_name>/`:
@@ -89,12 +90,14 @@ automatically to `EXPERIMENT_LOG.md`.
 
 The recommended model is the **61K-parameter** student
 `experiments/flagship_shiftaug_scratch_500k/student_model.h5` (experiment #055), trained from
-scratch with the shift-augmented recipe. Measured on data no model saw in training, against the
-original EQTransformer (the teacher):
+scratch with the shift-augmented recipe. Measured against the original EQTransformer (the teacher)
+on data the student never saw. The teacher's authors trained it on STEAD, so it had probably seen most
+of the STEAD test events; on traces held out for both models the result is the same (FINDINGS §1,
+`scripts/eval_teacher_unseen.py`):
 
 | | Teacher | Student #055 |
 |---|---|---|
-| Parameters / file | 373,495 · 4.85 MB | 60,659 · 0.39 MB (6.16× fewer) |
+| Parameters / file | 373,495 · 1.81 MB (4.85 MB as published, with optimizer state) | 60,659 · 0.39 MB (6.16× fewer) |
 | Time per 60 s trace, CPU / GPU | 13.0 / 10.2 ms | 7.6 / 1.5 ms |
 | P picks within 0.1 s, STEAD with the arrival at an arbitrary position | 65% | **91%** |
 | P picks within 0.1 s, Chile / Switzerland / Italy | 21 / 36 / 31% | **61 / 85 / 69%** |
@@ -142,6 +145,7 @@ Full analysis of all 55 experiments, including two audits of the evaluation pipe
 | `scripts/shift_robustness.py` | P/S accuracy on held-out STEAD as stored and with arrivals moved to arbitrary positions (`--students …`) |
 | `scripts/eval_accuracy.py` | precision / recall / F1 / pick-success-% / CPU latency |
 | `scripts/eqt_style_detection.py` | false alarms and recall under EQTransformer's own event rule |
+| `scripts/eval_teacher_unseen.py` | both models on STEAD traces that neither was trained on |
 | `scripts/threshold_sweep.py` | precision-recall curve vs detection threshold |
 | `scripts/eval_knet.py` | K-NET cross-domain (detection + teacher-student agreement) |
 | `scripts/quantize.py` | TFLite fp16/int8 size + accuracy |

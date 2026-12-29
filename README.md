@@ -1,6 +1,6 @@
 # Compressing the Earthquake Transformer via Knowledge Distillation
 
-**Final Project – Phase A (61998) | Braude College of Engineering**
+**Capstone Project – Phase A (61998) and Phase B (61999) | Braude College of Engineering**
 Software Engineering Department
 
 Project code: 26-2-R-3
@@ -29,7 +29,7 @@ probability curves of the original EQTransformer **teacher** model.
 | Path | Description |
 |------|-------------|
 | `stage_b/` | Phase B: the distillation framework, trained models, results and findings |
-| `docs/` | Phase A project book and presentation |
+| `docs/` | Project books (Phase A and Phase B) and Phase A presentation |
 | `EQTransformer test run/` | Phase A baseline run of the original EQTransformer |
 
 ## Phase B: results
@@ -38,6 +38,7 @@ The submitted model (#055) has **60,659 parameters**, 6.16x fewer than the origi
 99.5-100% of events. Its main weakness is distant (teleseismic) events: 74% detected at threshold 0.3,
 and 57% when the training was repeated.
 
+- Project book: [`docs/Project_Book_Phase_B.pdf`](docs/Project_Book_Phase_B.pdf)
 - Start here: [`stage_b/README.md`](stage_b/README.md)
 - Install and run the demo: [`stage_b/INSTALL.md`](stage_b/INSTALL.md)
 - Findings: [English](stage_b/FINDINGS.md) · [Hebrew](stage_b/FINDINGS_HE.md) · [how the research progressed (Hebrew)](stage_b/STORY_HE.md)
